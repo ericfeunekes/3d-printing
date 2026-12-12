@@ -6,7 +6,7 @@ Eric's workspace for printable designs, CAD sources, build experiments and the e
 
 | Project | Current state |
 |---|---|
-| [Air-vortex cannon](projects/air-vortex-cannon/README.md) | Revision C conditional prototype, with [five-plate Bambu 3MF and separate fit coupon](projects/air-vortex-cannon/design-c/manufacturing/README.md). Not physically printed or qualified. |
+| [Air-vortex cannon](projects/air-vortex-cannon/README.md) | [Run the fit checks in order](projects/air-vortex-cannon/original-build/README.md#tests-in-order) · [Assemble the toy](projects/air-vortex-cannon/original-build/README.md#assembly). Four PETG plates for the X2D, four light rubber bands and a bag. Physical trials pending. |
 
 Each build has one folder under `projects/` and an owning README that identifies its current design, source attribution, files to manufacture and actual print/test status. Earlier versions stay clearly identified as history.
 
