@@ -1,0 +1,68 @@
+{
+  "pitch 0.0 degrees, rise 0.0 mm": {
+    "pivot": [
+      0.0,
+      0.0,
+      13.75
+    ],
+    "slide_to_guide_overlap_mm3": 0.0,
+    "stations": {
+      "bottom-front-tongue-local": {
+        "final_contact_normal_offset_mm": 6.399999618413858,
+        "overlap_at_6p13_mm3": 12.851982202529433
+      },
+      "bottom-middle-tongue-local": {
+        "final_contact_normal_offset_mm": 6.399999618413858,
+        "overlap_at_6p13_mm3": 12.851982202529433
+      },
+      "bottom-rear-tongue-local": {
+        "final_contact_normal_offset_mm": 6.399999618413858,
+        "overlap_at_6p13_mm3": 12.851982202529433
+      }
+    }
+  },
+  "pitch 0.0 degrees, rise 0.19 mm": {
+    "pivot": [
+      0.0,
+      0.0,
+      13.75
+    ],
+    "slide_to_guide_overlap_mm3": 0.0,
+    "stations": {
+      "bottom-front-tongue-local": {
+        "final_contact_normal_offset_mm": 6.209999618353322,
+        "overlap_at_6p13_mm3": 3.8079819488519884
+      },
+      "bottom-middle-tongue-local": {
+        "final_contact_normal_offset_mm": 6.209999618353322,
+        "overlap_at_6p13_mm3": 3.8079819488519884
+      },
+      "bottom-rear-tongue-local": {
+        "final_contact_normal_offset_mm": 6.209999618353322,
+        "overlap_at_6p13_mm3": 3.8079819488519884
+      }
+    }
+  },
+  "pitch -0.45 degrees, rise 0.29 mm": {
+    "pivot": [
+      0.0,
+      0.0,
+      13.75
+    ],
+    "slide_to_guide_overlap_mm3": 0.0,
+    "stations": {
+      "bottom-front-tongue-local": {
+        "final_contact_normal_offset_mm": 6.1367529447888955,
+        "overlap_at_6p13_mm3": 0.020350013289675773
+      },
+      "bottom-middle-tongue-local": {
+        "final_contact_normal_offset_mm": 6.1367529447888955,
+        "overlap_at_6p13_mm3": 0.020350013289675773
+      },
+      "bottom-rear-tongue-local": {
+        "final_contact_normal_offset_mm": 6.1367529447888955,
+        "overlap_at_6p13_mm3": 0.020350013289675773
+      }
+    }
+  }
+}

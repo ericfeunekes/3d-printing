@@ -1,0 +1,1475 @@
+{
+  "units": "cubic millimetres",
+  "rigid_parts": 29,
+  "pairs": 406,
+  "schematic_flexible_pieces": 5,
+  "reporting_threshold_mm3": 1e-05,
+  "replaced_nodes": [
+    "c-shell-7",
+    "c-shell-8",
+    "stock-1",
+    "stock-11",
+    "stock-12",
+    "stock-13",
+    "stock-4",
+    "stock-5"
+  ],
+  "combined_bearing_seat_sections": [
+    {
+      "site": "bottom-front",
+      "washer_to_land_mm": 0.6312862780067245,
+      "land_above_key_tip_mm": 0.16871372199327617,
+      "minimum_area_either_side_mm2": 1.3354339670762805,
+      "total_area_range_mm2": [
+        15.029873331839468,
+        22.133117580430337
+      ],
+      "cases": [
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            5.277564769915394,
+            9.96833879889023
+          ],
+          "total_mm2": 15.245903568805623
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            4.423501834134643,
+            11.040093679318325
+          ],
+          "total_mm2": 15.463595513452969
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            5.277564769915394,
+            9.96833879889023
+          ],
+          "total_mm2": 15.245903568805623
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            9.9683387988902,
+            5.277564769915394
+          ],
+          "total_mm2": 15.245903568805593
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            11.040093679318339,
+            4.423501834134644
+          ],
+          "total_mm2": 15.463595513452983
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            9.9683387988902,
+            5.277564769915394
+          ],
+          "total_mm2": 15.245903568805593
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            2.8109660920800725,
+            13.35379071268509
+          ],
+          "total_mm2": 16.16475680476516
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            1.3354339670762876,
+            15.969960691487067
+          ],
+          "total_mm2": 17.305394658563355
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            2.8109660920800725,
+            13.35379071268509
+          ],
+          "total_mm2": 16.16475680476516
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            13.353790712685095,
+            2.810966092080072
+          ],
+          "total_mm2": 16.16475680476517
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            15.969960691487042,
+            1.3354339670762805
+          ],
+          "total_mm2": 17.305394658563323
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            13.353790712685095,
+            2.810966092080072
+          ],
+          "total_mm2": 16.16475680476517
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            8.068840820641999,
+            13.391623853058427
+          ],
+          "total_mm2": 21.460464673700425
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            7.06868149625669,
+            14.583057445814227
+          ],
+          "total_mm2": 21.651738942070917
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            8.068840820641999,
+            13.391623853058427
+          ],
+          "total_mm2": 21.460464673700425
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            13.3916238530584,
+            8.068840820642002
+          ],
+          "total_mm2": 21.4604646737004
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            14.583057445814232,
+            7.068681496256694
+          ],
+          "total_mm2": 21.651738942070928
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            13.3916238530584,
+            8.068840820642002
+          ],
+          "total_mm2": 21.4604646737004
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            5.128276495417744,
+            16.97511054866854
+          ],
+          "total_mm2": 22.103387044086283
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            3.236160301103987,
+            18.89695727932635
+          ],
+          "total_mm2": 22.133117580430337
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            5.128276495417744,
+            16.97511054866854
+          ],
+          "total_mm2": 22.103387044086283
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            16.975110548668532,
+            5.128276495417737
+          ],
+          "total_mm2": 22.10338704408627
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            18.896957279326333,
+            3.2361603011039897
+          ],
+          "total_mm2": 22.133117580430323
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            16.975110548668532,
+            5.128276495417737
+          ],
+          "total_mm2": 22.10338704408627
+        }
+      ]
+    },
+    {
+      "site": "bottom-middle",
+      "washer_to_land_mm": 0.6312862780067245,
+      "land_above_key_tip_mm": 0.16871372199327617,
+      "minimum_area_either_side_mm2": 1.3354339670762805,
+      "total_area_range_mm2": [
+        15.029873331839468,
+        22.133117580430337
+      ],
+      "cases": [
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            5.277564769915394,
+            9.96833879889023
+          ],
+          "total_mm2": 15.245903568805623
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            4.423501834134643,
+            11.040093679318325
+          ],
+          "total_mm2": 15.463595513452969
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            5.277564769915394,
+            9.96833879889023
+          ],
+          "total_mm2": 15.245903568805623
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            9.9683387988902,
+            5.277564769915394
+          ],
+          "total_mm2": 15.245903568805593
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            11.040093679318339,
+            4.423501834134644
+          ],
+          "total_mm2": 15.463595513452983
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            9.9683387988902,
+            5.277564769915394
+          ],
+          "total_mm2": 15.245903568805593
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            2.8109660920800725,
+            13.35379071268509
+          ],
+          "total_mm2": 16.16475680476516
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            1.3354339670762876,
+            15.969960691487067
+          ],
+          "total_mm2": 17.305394658563355
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            2.8109660920800725,
+            13.35379071268509
+          ],
+          "total_mm2": 16.16475680476516
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            7.514936665919727,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029873331839468
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            13.353790712685095,
+            2.810966092080072
+          ],
+          "total_mm2": 16.16475680476517
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            15.969960691487042,
+            1.3354339670762805
+          ],
+          "total_mm2": 17.305394658563323
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            13.353790712685095,
+            2.810966092080072
+          ],
+          "total_mm2": 16.16475680476517
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            8.068840820641999,
+            13.391623853058427
+          ],
+          "total_mm2": 21.460464673700425
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            7.06868149625669,
+            14.583057445814227
+          ],
+          "total_mm2": 21.651738942070917
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            8.068840820641999,
+            13.391623853058427
+          ],
+          "total_mm2": 21.460464673700425
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            13.3916238530584,
+            8.068840820642002
+          ],
+          "total_mm2": 21.4604646737004
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            14.583057445814232,
+            7.068681496256694
+          ],
+          "total_mm2": 21.651738942070928
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            13.3916238530584,
+            8.068840820642002
+          ],
+          "total_mm2": 21.4604646737004
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            5.128276495417744,
+            16.97511054866854
+          ],
+          "total_mm2": 22.103387044086283
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            3.236160301103987,
+            18.89695727932635
+          ],
+          "total_mm2": 22.133117580430337
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            5.128276495417744,
+            16.97511054866854
+          ],
+          "total_mm2": 22.103387044086283
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            10.63508926613845,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270178532276923
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            16.975110548668532,
+            5.128276495417737
+          ],
+          "total_mm2": 22.10338704408627
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            18.896957279326333,
+            3.2361603011039897
+          ],
+          "total_mm2": 22.133117580430323
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            16.975110548668532,
+            5.128276495417737
+          ],
+          "total_mm2": 22.10338704408627
+        }
+      ]
+    },
+    {
+      "site": "bottom-rear",
+      "washer_to_land_mm": 0.6427717668040351,
+      "land_above_key_tip_mm": 0.15722823319596557,
+      "minimum_area_either_side_mm2": 1.3354329138675851,
+      "total_area_range_mm2": [
+        15.029871529447885,
+        22.13311615343261
+      ],
+      "cases": [
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            7.514934863528143,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029871529447885
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            7.514934863528143,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029871529447885
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            5.277563148117139,
+            9.96833879889023
+          ],
+          "total_mm2": 15.245901947007368
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            4.423500297027561,
+            11.040093679318325
+          ],
+          "total_mm2": 15.463593976345887
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            5.277563148117139,
+            9.96833879889023
+          ],
+          "total_mm2": 15.245901947007368
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            7.514934863528143,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029871529447885
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            9.968336844545616,
+            5.277564769915394
+          ],
+          "total_mm2": 15.24590161446101
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            11.040091668709668,
+            4.423501834134644
+          ],
+          "total_mm2": 15.463593502844311
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 0.44,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            9.968336844545616,
+            5.277564769915394
+          ],
+          "total_mm2": 15.24590161446101
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            7.514934863528143,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029871529447885
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            2.8109647568728833,
+            13.35379071268509
+          ],
+          "total_mm2": 16.164755469557974
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            1.3354329138675851,
+            15.969960691487067
+          ],
+          "total_mm2": 17.305393605354652
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            2.8109647568728833,
+            13.35379071268509
+          ],
+          "total_mm2": 16.164755469557974
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            7.514934863528143,
+            7.514936665919741
+          ],
+          "total_mm2": 15.029871529447885
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            13.353788595618312,
+            2.810966092080072
+          ],
+          "total_mm2": 16.164754687698384
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            15.969958471346938,
+            1.3354339670762805
+          ],
+          "total_mm2": 17.30539243842322
+        },
+        {
+          "diameter": 11.3,
+          "bore": 4.48,
+          "offset": 1.0,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            13.353788595618312,
+            2.810966092080072
+          ],
+          "total_mm2": 16.164754687698384
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            10.635087223321232,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270176489459704
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            10.635087223321232,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270176489459704
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            8.068838934620377,
+            13.391623853058427
+          ],
+          "total_mm2": 21.460462787678804
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            7.0686796823855245,
+            14.583057445814227
+          ],
+          "total_mm2": 21.651737128199752
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            8.068838934620377,
+            13.391623853058427
+          ],
+          "total_mm2": 21.460462787678804
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            10.635087223321232,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270176489459704
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            13.391621674547254,
+            8.068840820642002
+          ],
+          "total_mm2": 21.460462495189255
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            14.583055216732161,
+            7.068681496256694
+          ],
+          "total_mm2": 21.651736712988857
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 0.44,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            13.391621674547254,
+            8.068840820642002
+          ],
+          "total_mm2": 21.460462495189255
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 0.0,
+          "areas_each_side_mm2": [
+            10.635087223321232,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270176489459704
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 0.7853981633974483,
+          "areas_each_side_mm2": [
+            5.128274849518657,
+            16.97511054866854
+          ],
+          "total_mm2": 22.103385398187196
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 1.5707963267948966,
+          "areas_each_side_mm2": [
+            3.23615887410626,
+            18.89695727932635
+          ],
+          "total_mm2": 22.13311615343261
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 2.356194490192345,
+          "areas_each_side_mm2": [
+            5.128274849518657,
+            16.97511054866854
+          ],
+          "total_mm2": 22.103385398187196
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 3.141592653589793,
+          "areas_each_side_mm2": [
+            10.635087223321232,
+            10.635089266138472
+          ],
+          "total_mm2": 21.270176489459704
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 3.9269908169872414,
+          "areas_each_side_mm2": [
+            16.975108222730263,
+            5.128276495417737
+          ],
+          "total_mm2": 22.103384718148
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 4.71238898038469,
+          "areas_each_side_mm2": [
+            18.89695485922589,
+            3.2361603011039897
+          ],
+          "total_mm2": 22.13311516032988
+        },
+        {
+          "diameter": 12,
+          "bore": 4.3,
+          "offset": 1.0,
+          "angle_rad": 5.497787143782138,
+          "areas_each_side_mm2": [
+            16.975108222730263,
+            5.128276495417737
+          ],
+          "total_mm2": 22.103384718148
+        }
+      ]
+    }
+  ],
+  "original_rigid_overlaps": [
+    {
+      "pair": [
+        "bottom-front--M4-nyloc-envelope-reference",
+        "bottom-front--outer-M4-wide-washer-reference"
+      ],
+      "volume_mm3": 1.6043092100496526e-05
+    },
+    {
+      "pair": [
+        "bottom-front--M4-nyloc-envelope-reference",
+        "bottom-front--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 1.814414196506854e-05
+    },
+    {
+      "pair": [
+        "bottom-front--conforming-keyed-adapter",
+        "bottom-front--inner-M5-wide-washer-reference"
+      ],
+      "volume_mm3": 8.662471137814755e-05
+    },
+    {
+      "pair": [
+        "bottom-front--inner-M5-wide-washer-reference",
+        "bottom-front--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 4.166592529104234e-05
+    },
+    {
+      "pair": [
+        "bottom-middle--M4-nyloc-envelope-reference",
+        "bottom-middle--outer-M4-wide-washer-reference"
+      ],
+      "volume_mm3": 3.411013048740314e-05
+    },
+    {
+      "pair": [
+        "bottom-middle--M4-nyloc-envelope-reference",
+        "bottom-middle--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 8.304082925739019e-05
+    },
+    {
+      "pair": [
+        "bottom-middle--conforming-keyed-adapter",
+        "bottom-middle--inner-M5-wide-washer-reference"
+      ],
+      "volume_mm3": 0.0001749985786971564
+    },
+    {
+      "pair": [
+        "bottom-middle--inner-M5-wide-washer-reference",
+        "bottom-middle--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 2.4800116840791206e-05
+    },
+    {
+      "pair": [
+        "bottom-rear--M4-nyloc-envelope-reference",
+        "bottom-rear--outer-M4-wide-washer-reference"
+      ],
+      "volume_mm3": 4.431935428402869e-05
+    },
+    {
+      "pair": [
+        "bottom-rear--M4-nyloc-envelope-reference",
+        "bottom-rear--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 8.702270916233542e-05
+    },
+    {
+      "pair": [
+        "bottom-rear--conforming-keyed-adapter",
+        "bottom-rear--inner-M5-wide-washer-reference"
+      ],
+      "volume_mm3": 0.00022443017786370441
+    },
+    {
+      "pair": [
+        "bottom-rear--inner-M5-wide-washer-reference",
+        "bottom-rear--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 3.584921295350884e-05
+    },
+    {
+      "pair": [
+        "bottom-rear--outer-M4-wide-washer-reference",
+        "bottom-rear--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 1.0417694572744154e-05
+    },
+    {
+      "pair": [
+        "c-shell-6",
+        "stock-11"
+      ],
+      "volume_mm3": 23.14705567969215
+    },
+    {
+      "pair": [
+        "c-shell-6",
+        "stock-3"
+      ],
+      "volume_mm3": 0.00028178496760487864
+    },
+    {
+      "pair": [
+        "c-shell-7",
+        "c-shell-8"
+      ],
+      "volume_mm3": 4.55853049239393
+    },
+    {
+      "pair": [
+        "c-shell-7",
+        "stock-13"
+      ],
+      "volume_mm3": 18.64965852147561
+    },
+    {
+      "pair": [
+        "c-shell-7",
+        "stock-3"
+      ],
+      "volume_mm3": 8.836574605302474
+    },
+    {
+      "pair": [
+        "c-shell-7",
+        "stock-4"
+      ],
+      "volume_mm3": 1.9656944459059216
+    },
+    {
+      "pair": [
+        "c-shell-8",
+        "stock-12"
+      ],
+      "volume_mm3": 20.297868152132356
+    },
+    {
+      "pair": [
+        "c-shell-8",
+        "stock-3"
+      ],
+      "volume_mm3": 9.440838815576713
+    },
+    {
+      "pair": [
+        "c-shell-8",
+        "stock-4"
+      ],
+      "volume_mm3": 2.147381887904835
+    },
+    {
+      "pair": [
+        "stock-1",
+        "stock-2"
+      ],
+      "volume_mm3": 0.16202328287118703
+    },
+    {
+      "pair": [
+        "stock-1",
+        "stock-3"
+      ],
+      "volume_mm3": 5.454085286262955
+    },
+    {
+      "pair": [
+        "stock-11",
+        "stock-3"
+      ],
+      "volume_mm3": 1.689905687415393
+    },
+    {
+      "pair": [
+        "stock-12",
+        "stock-3"
+      ],
+      "volume_mm3": 1.6114943093301717
+    },
+    {
+      "pair": [
+        "stock-13",
+        "stock-3"
+      ],
+      "volume_mm3": 1.5795080570102402
+    },
+    {
+      "pair": [
+        "stock-17",
+        "stock-5"
+      ],
+      "volume_mm3": 1.0127760307923175
+    }
+  ],
+  "combined_rigid_overlaps": [
+    {
+      "pair": [
+        "bottom-front--M4-nyloc-envelope-reference",
+        "bottom-front--outer-M4-wide-washer-reference"
+      ],
+      "volume_mm3": 1.6043092100496526e-05
+    },
+    {
+      "pair": [
+        "bottom-front--M4-nyloc-envelope-reference",
+        "bottom-front--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 1.814414196506854e-05
+    },
+    {
+      "pair": [
+        "bottom-front--conforming-keyed-adapter",
+        "bottom-front--inner-M5-wide-washer-reference"
+      ],
+      "volume_mm3": 8.662471137814755e-05
+    },
+    {
+      "pair": [
+        "bottom-front--inner-M5-wide-washer-reference",
+        "bottom-front--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 4.166592529104234e-05
+    },
+    {
+      "pair": [
+        "bottom-middle--M4-nyloc-envelope-reference",
+        "bottom-middle--outer-M4-wide-washer-reference"
+      ],
+      "volume_mm3": 3.411013048740314e-05
+    },
+    {
+      "pair": [
+        "bottom-middle--M4-nyloc-envelope-reference",
+        "bottom-middle--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 8.304082925739019e-05
+    },
+    {
+      "pair": [
+        "bottom-middle--conforming-keyed-adapter",
+        "bottom-middle--inner-M5-wide-washer-reference"
+      ],
+      "volume_mm3": 0.0001749985786971564
+    },
+    {
+      "pair": [
+        "bottom-middle--inner-M5-wide-washer-reference",
+        "bottom-middle--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 2.4800116840791206e-05
+    },
+    {
+      "pair": [
+        "bottom-rear--M4-nyloc-envelope-reference",
+        "bottom-rear--outer-M4-wide-washer-reference"
+      ],
+      "volume_mm3": 4.431935428290328e-05
+    },
+    {
+      "pair": [
+        "bottom-rear--M4-nyloc-envelope-reference",
+        "bottom-rear--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 8.702270918009145e-05
+    },
+    {
+      "pair": [
+        "bottom-rear--conforming-keyed-adapter",
+        "bottom-rear--inner-M5-wide-washer-reference"
+      ],
+      "volume_mm3": 0.00022443017759708457
+    },
+    {
+      "pair": [
+        "bottom-rear--inner-M5-wide-washer-reference",
+        "bottom-rear--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 3.5849212944815225e-05
+    },
+    {
+      "pair": [
+        "bottom-rear--outer-M4-wide-washer-reference",
+        "bottom-rear--shoulder-bolt-reference"
+      ],
+      "volume_mm3": 1.0417694572984836e-05
+    },
+    {
+      "pair": [
+        "stock-17",
+        "stock-5"
+      ],
+      "volume_mm3": 0.018254784359024556
+    }
+  ]
+}

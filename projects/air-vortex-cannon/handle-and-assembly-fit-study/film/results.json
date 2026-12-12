@@ -1,0 +1,321 @@
+{
+  "units": "mm",
+  "source_sha256": {
+    "source/egordv/obj_10_BackClampRing4.STEP.stl": "5985bc5e332f4624099fe0991d4211561a55bf9b29edb6318dfe4be6c0604165",
+    "design-c/joints/reinforced-shells/lower-only-shell-7-assembled.stl": "1b9a62fcea3e1fc66acc4e4632e265320423186b8056c1b5cbc8e653dde6b3b6",
+    "source/egordv/obj_17_PinchRing3.STEP.stl": "7a67a6f98de4beac895d72c23829696a502c99ee2d551405100425c751454d87",
+    "source/egordv/obj_5_PinchRingCap3.STEP.stl": "a15af26acfaa94e5bd40de9bf2ef993d77dfaaefa0f6c17a463fe8aafc64c48d",
+    "source/egordv/obj_9_RubberBandCarabiner01.STEP.stl": "b678e3e389772d2e39a221e3536d7cc44c5cb8ee792061f6677f72016dc95427"
+  },
+  "sampling": "Rim and centre 36 azimuths at 10-degree spacing; centre axial step 0.05 mm plus near-face probes. Clip directional sample step 0.01 mm. All rigid nominal geometry.",
+  "assumed_film": "15, 25, 50 micrometres per local ply; 1, 2, 4 plies. No measured bag. Thickness range informed by https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32015L0720",
+  "bare_rim_radial_gap_mm": [
+    0.099965,
+    0.100032
+  ],
+  "lip_radius_mm": [
+    120.58296,
+    120.583281
+  ],
+  "maximum_bead_radius_mm": 121.813675,
+  "rim": [
+    {
+      "ply_mm": 0.015,
+      "plies": 1,
+      "gap_by_relative_radial_error_mm": {
+        "-0.1": 0.18496,
+        "0": 0.08496,
+        "0.1": -0.01504
+      },
+      "concentric_bead_overlap_if_film_on_lip_mm": 1.24571,
+      "full_bead_circumference_contraction_pct": 1.0226,
+      "full_bore_circumference_expansion_pct": 1.0331
+    },
+    {
+      "ply_mm": 0.015,
+      "plies": 2,
+      "gap_by_relative_radial_error_mm": {
+        "-0.1": 0.16996,
+        "0": 0.06996,
+        "0.1": -0.03004
+      },
+      "concentric_bead_overlap_if_film_on_lip_mm": 1.26071,
+      "full_bead_circumference_contraction_pct": 1.035,
+      "full_bore_circumference_expansion_pct": 1.0455
+    },
+    {
+      "ply_mm": 0.015,
+      "plies": 4,
+      "gap_by_relative_radial_error_mm": {
+        "-0.1": 0.13996,
+        "0": 0.03996,
+        "0.1": -0.06004
+      },
+      "concentric_bead_overlap_if_film_on_lip_mm": 1.29071,
+      "full_bead_circumference_contraction_pct": 1.0596,
+      "full_bore_circumference_expansion_pct": 1.0704
+    },
+    {
+      "ply_mm": 0.025,
+      "plies": 1,
+      "gap_by_relative_radial_error_mm": {
+        "-0.1": 0.17496,
+        "0": 0.07496,
+        "0.1": -0.02504
+      },
+      "concentric_bead_overlap_if_film_on_lip_mm": 1.25571,
+      "full_bead_circumference_contraction_pct": 1.0308,
+      "full_bore_circumference_expansion_pct": 1.0414
+    },
+    {
+      "ply_mm": 0.025,
+      "plies": 2,
+      "gap_by_relative_radial_error_mm": {
+        "-0.1": 0.14996,
+        "0": 0.04996,
+        "0.1": -0.05004
+      },
+      "concentric_bead_overlap_if_film_on_lip_mm": 1.28071,
+      "full_bead_circumference_contraction_pct": 1.0514,
+      "full_bore_circumference_expansion_pct": 1.0621
+    },
+    {
+      "ply_mm": 0.025,
+      "plies": 4,
+      "gap_by_relative_radial_error_mm": {
+        "-0.1": 0.09996,
+        "0": -4e-05,
+        "0.1": -0.10004
+      },
+      "concentric_bead_overlap_if_film_on_lip_mm": 1.33071,
+      "full_bead_circumference_contraction_pct": 1.0924,
+      "full_bore_circumference_expansion_pct": 1.1036
+    },
+    {
+      "ply_mm": 0.05,
+      "plies": 1,
+      "gap_by_relative_radial_error_mm": {
+        "-0.1": 0.14996,
+        "0": 0.04996,
+        "0.1": -0.05004
+      },
+      "concentric_bead_overlap_if_film_on_lip_mm": 1.28071,
+      "full_bead_circumference_contraction_pct": 1.0514,
+      "full_bore_circumference_expansion_pct": 1.0621
+    },
+    {
+      "ply_mm": 0.05,
+      "plies": 2,
+      "gap_by_relative_radial_error_mm": {
+        "-0.1": 0.09996,
+        "0": -4e-05,
+        "0.1": -0.10004
+      },
+      "concentric_bead_overlap_if_film_on_lip_mm": 1.33071,
+      "full_bead_circumference_contraction_pct": 1.0924,
+      "full_bore_circumference_expansion_pct": 1.1036
+    },
+    {
+      "ply_mm": 0.05,
+      "plies": 4,
+      "gap_by_relative_radial_error_mm": {
+        "-0.1": -4e-05,
+        "0": -0.10004,
+        "0.1": -0.20004
+      },
+      "concentric_bead_overlap_if_film_on_lip_mm": 1.43071,
+      "full_bead_circumference_contraction_pct": 1.1745,
+      "full_bore_circumference_expansion_pct": 1.1865
+    }
+  ],
+  "centre": [
+    {
+      "axial_film_stack_mm": 0,
+      "worst_sampled_overlap_mm": 0.49848,
+      "peak_overlap_by_hypothetical_45deg_cap_entrance_chamfer_mm": {
+        "0.25": 0.24725,
+        "0.4": 0.09725,
+        "0.5": 0.00115
+      },
+      "male_height_of_worst_mm": 0.0002,
+      "worst_azimuth_deg": 150.173,
+      "worst_above_3mm_height_mm": 0.001,
+      "projection_remaining_beyond_cap_entrance_mm": 6.55,
+      "extra_radial_film_if_wrapped_on_snap_mm": 0,
+      "sampled_overlap_with_equal_radial_film_mm": 0.49848
+    },
+    {
+      "axial_film_stack_mm": 0.015,
+      "worst_sampled_overlap_mm": 0.39482,
+      "peak_overlap_by_hypothetical_45deg_cap_entrance_chamfer_mm": {
+        "0.25": 0.1436,
+        "0.4": 0.00475,
+        "0.5": 0.00115
+      },
+      "male_height_of_worst_mm": 0.0152,
+      "worst_azimuth_deg": 150.173,
+      "worst_above_3mm_height_mm": 0.00101,
+      "projection_remaining_beyond_cap_entrance_mm": 6.535,
+      "extra_radial_film_if_wrapped_on_snap_mm": 0.015,
+      "sampled_overlap_with_equal_radial_film_mm": 0.40982
+    },
+    {
+      "axial_film_stack_mm": 0.025,
+      "worst_sampled_overlap_mm": 0.34723,
+      "peak_overlap_by_hypothetical_45deg_cap_entrance_chamfer_mm": {
+        "0.25": 0.09598,
+        "0.4": 0.00475,
+        "0.5": 0.00115
+      },
+      "male_height_of_worst_mm": 0.0252,
+      "worst_azimuth_deg": 200.173,
+      "worst_above_3mm_height_mm": 0.00101,
+      "projection_remaining_beyond_cap_entrance_mm": 6.525,
+      "extra_radial_film_if_wrapped_on_snap_mm": 0.025,
+      "sampled_overlap_with_equal_radial_film_mm": 0.37223
+    },
+    {
+      "axial_film_stack_mm": 0.03,
+      "worst_sampled_overlap_mm": 0.33382,
+      "peak_overlap_by_hypothetical_45deg_cap_entrance_chamfer_mm": {
+        "0.25": 0.08258,
+        "0.4": 0.00475,
+        "0.5": 0.00115
+      },
+      "male_height_of_worst_mm": 0.0302,
+      "worst_azimuth_deg": 200.173,
+      "worst_above_3mm_height_mm": 0.001,
+      "projection_remaining_beyond_cap_entrance_mm": 6.52,
+      "extra_radial_film_if_wrapped_on_snap_mm": 0.03,
+      "sampled_overlap_with_equal_radial_film_mm": 0.36382
+    },
+    {
+      "axial_film_stack_mm": 0.05,
+      "worst_sampled_overlap_mm": 0.28446,
+      "peak_overlap_by_hypothetical_45deg_cap_entrance_chamfer_mm": {
+        "0.25": 0.04319,
+        "0.4": 0.00476,
+        "0.5": 0.00208
+      },
+      "male_height_of_worst_mm": 0.0502,
+      "worst_azimuth_deg": 200.173,
+      "worst_above_3mm_height_mm": 0.00208,
+      "projection_remaining_beyond_cap_entrance_mm": 6.5,
+      "extra_radial_film_if_wrapped_on_snap_mm": 0.05,
+      "sampled_overlap_with_equal_radial_film_mm": 0.33446
+    },
+    {
+      "axial_film_stack_mm": 0.06,
+      "worst_sampled_overlap_mm": 0.26614,
+      "peak_overlap_by_hypothetical_45deg_cap_entrance_chamfer_mm": {
+        "0.25": 0.03295,
+        "0.4": 0.00323,
+        "0.5": 0.00323
+      },
+      "male_height_of_worst_mm": 0.0602,
+      "worst_azimuth_deg": 200.173,
+      "worst_above_3mm_height_mm": 0.00323,
+      "projection_remaining_beyond_cap_entrance_mm": 6.49,
+      "extra_radial_film_if_wrapped_on_snap_mm": 0.06,
+      "sampled_overlap_with_equal_radial_film_mm": 0.32614
+    },
+    {
+      "axial_film_stack_mm": 0.1,
+      "worst_sampled_overlap_mm": 0.20321,
+      "peak_overlap_by_hypothetical_45deg_cap_entrance_chamfer_mm": {
+        "0.25": 0.02651,
+        "0.4": 0.02651,
+        "0.5": 0.02651
+      },
+      "male_height_of_worst_mm": 0.1002,
+      "worst_azimuth_deg": 200.173,
+      "worst_above_3mm_height_mm": 0.02651,
+      "projection_remaining_beyond_cap_entrance_mm": 6.45,
+      "extra_radial_film_if_wrapped_on_snap_mm": 0.1,
+      "sampled_overlap_with_equal_radial_film_mm": 0.30321
+    },
+    {
+      "axial_film_stack_mm": 0.2,
+      "worst_sampled_overlap_mm": 0.1028,
+      "peak_overlap_by_hypothetical_45deg_cap_entrance_chamfer_mm": {
+        "0.25": 0.07562,
+        "0.4": 0.07562,
+        "0.5": 0.07562
+      },
+      "male_height_of_worst_mm": 0.2002,
+      "worst_azimuth_deg": 200.173,
+      "worst_above_3mm_height_mm": 0.07562,
+      "projection_remaining_beyond_cap_entrance_mm": 6.35,
+      "extra_radial_film_if_wrapped_on_snap_mm": 0.2,
+      "sampled_overlap_with_equal_radial_film_mm": 0.3028
+    }
+  ],
+  "clip_gate": [
+    {
+      "z_mm": 0.12,
+      "min_sampled_Y_opening_mm": 0.36955,
+      "x_mm": 357.93,
+      "residual_by_Y_growth_per_face_mm": {
+        "0": 0.36955,
+        "0.05": 0.26955,
+        "0.1": 0.16955,
+        "0.15": 0.06955,
+        "0.2": -0.03045
+      }
+    },
+    {
+      "z_mm": 0.51,
+      "min_sampled_Y_opening_mm": 0.36955,
+      "x_mm": 357.93,
+      "residual_by_Y_growth_per_face_mm": {
+        "0": 0.36955,
+        "0.05": 0.26955,
+        "0.1": 0.16955,
+        "0.15": 0.06955,
+        "0.2": -0.03045
+      }
+    },
+    {
+      "z_mm": 1.501,
+      "min_sampled_Y_opening_mm": 0.36955,
+      "x_mm": 357.93,
+      "residual_by_Y_growth_per_face_mm": {
+        "0": 0.36955,
+        "0.05": 0.26955,
+        "0.1": 0.16955,
+        "0.15": 0.06955,
+        "0.2": -0.03045
+      }
+    },
+    {
+      "z_mm": 2.49,
+      "min_sampled_Y_opening_mm": 0.36955,
+      "x_mm": 357.93,
+      "residual_by_Y_growth_per_face_mm": {
+        "0": 0.36955,
+        "0.05": 0.26955,
+        "0.1": 0.16955,
+        "0.15": 0.06955,
+        "0.2": -0.03045
+      }
+    },
+    {
+      "z_mm": 2.88,
+      "min_sampled_Y_opening_mm": 0.36955,
+      "x_mm": 357.93,
+      "residual_by_Y_growth_per_face_mm": {
+        "0": 0.36955,
+        "0.05": 0.26955,
+        "0.1": 0.16955,
+        "0.15": 0.06955,
+        "0.2": -0.03045
+      }
+    }
+  ],
+  "interpretation": [
+    "Seated radial surplus is a wrinkling/fit budget only. It does not determine slip, seal or pull-off force. Friction, pressure and film edge geometry are unknown.",
+    "Two limiting concentric insertion conditions: bead contracts with rigid shell, or shell expands with rigid bead. Actual shared deflection/tilt/ovalization changes local strain and force.",
+    "Positive centre overlap is directional radial accommodation by the flexible assembly. Film-face gap and optional bore wrapping are separate assumptions; no film stress or snap load computed.",
+    "Clip closure model applies symmetric source-Y surface growth. A negative residual predicts local geometric bridging at this sample under that bias; orientation-specific process effects, gate stiffness, real band routing and abrasion are unmeasured."
+  ]
+}

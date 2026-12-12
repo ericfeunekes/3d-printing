@@ -1,0 +1,182 @@
+[
+  {
+    "seated_export": {
+      "file": "top-front-seated-flex-pin-local.stl",
+      "frame": "pin-local millimetres. Apply joint pin_local_to_assembly then registered stock-pin matrix.",
+      "shell_intersection_world_mm3": 0.0,
+      "rail_intersection_world_mm3": 0.0,
+      "solid_count": 1
+    },
+    "seat_halfspace_order": [
+      "negative local X",
+      "positive local X"
+    ],
+    "id": "top-front",
+    "minimum_seated_tip_translation_each_mm": [
+      0.021240234375,
+      0.42285156250000006
+    ],
+    "rounded_seated_exemplar_each_mm": [
+      0.03,
+      0.43
+    ],
+    "minimum_through_throat_each_mm_conservative": [
+      0.9247070312500001,
+      0.9254394531250001
+    ],
+    "rounded_insertion_exemplar_each_mm": [
+      0.93,
+      0.94
+    ],
+    "remaining_return_per_arm_mm": [
+      0.9,
+      0.51
+    ],
+    "whole_flex_checks": {
+      "shell_seated": 0.0,
+      "rail_seated": 0.0,
+      "arm0_reverse_travel_vs_rail_volume": {
+        "0": 0.0,
+        "0.05": 0.07806452109861862,
+        "0.1": 0.23943008116931394,
+        "0.25": 0.7235109578979628,
+        "0.5": 1.5302627136815354,
+        "1.0": 3.143602117797878
+      },
+      "arm1_reverse_travel_vs_rail_volume": {
+        "0": 0.0,
+        "0.05": 0.08293483251625633,
+        "0.1": 0.24488027517960478,
+        "0.25": 0.7306950649971525,
+        "0.5": 1.5403189213809483,
+        "1.0": 3.1593461429023706
+      },
+      "insert_shank_swept_projected_rail_mm3": 0.0,
+      "insert_shank_swept_projected_shell_mm3": 0.0,
+      "insert_barbs_swept_projected_rail_mm3": 0.0,
+      "insert_barbs_swept_projected_shell_mm3": 0.0,
+      "reopening_max_shell_or_rail_overlap_mm3": 0.0,
+      "insert_root_swept_projected_max_0p02mm_slab_overlap_mm3": 0.0
+    }
+  },
+  {
+    "seated_export": {
+      "file": "top-middle-seated-flex-pin-local.stl",
+      "frame": "pin-local millimetres. Apply joint pin_local_to_assembly then registered stock-pin matrix.",
+      "shell_intersection_world_mm3": 0.0,
+      "rail_intersection_world_mm3": 0.0,
+      "solid_count": 1
+    },
+    "seat_halfspace_order": [
+      "negative local X",
+      "positive local X"
+    ],
+    "id": "top-middle",
+    "minimum_seated_tip_translation_each_mm": [
+      0.12841796875,
+      0.29165039062500003
+    ],
+    "rounded_seated_exemplar_each_mm": [
+      0.14,
+      0.3
+    ],
+    "minimum_through_throat_each_mm_conservative": [
+      0.8055175781249999,
+      0.80625
+    ],
+    "rounded_insertion_exemplar_each_mm": [
+      0.82,
+      0.82
+    ],
+    "remaining_return_per_arm_mm": [
+      0.6799999999999999,
+      0.52
+    ],
+    "whole_flex_checks": {
+      "shell_seated": 0.0,
+      "rail_seated": 0.0,
+      "arm0_reverse_travel_vs_rail_volume": {
+        "0": 0.0,
+        "0.05": 0.07329518882369786,
+        "0.1": 0.2380046005753852,
+        "0.25": 0.7321170923359867,
+        "0.5": 1.5555883881598296,
+        "1.0": 3.2023674160744684
+      },
+      "arm1_reverse_travel_vs_rail_volume": {
+        "0": 0.0,
+        "0.05": 0.08391344619517986,
+        "0.1": 0.24981679901658194,
+        "0.25": 0.7475052865808164,
+        "0.5": 1.5769185311872544,
+        "1.0": 3.235524132419884
+      },
+      "insert_shank_swept_projected_rail_mm3": 0.0,
+      "insert_shank_swept_projected_shell_mm3": 0.0,
+      "insert_barbs_swept_projected_rail_mm3": 0.0,
+      "insert_barbs_swept_projected_shell_mm3": 0.0,
+      "reopening_max_shell_or_rail_overlap_mm3": 0.0,
+      "insert_root_swept_projected_max_0p02mm_slab_overlap_mm3": 0.0
+    }
+  },
+  {
+    "seated_export": {
+      "file": "top-rear-seated-flex-pin-local.stl",
+      "frame": "pin-local millimetres. Apply joint pin_local_to_assembly then registered stock-pin matrix.",
+      "shell_intersection_world_mm3": 0.0,
+      "rail_intersection_world_mm3": 0.0,
+      "solid_count": 1
+    },
+    "seat_halfspace_order": [
+      "negative local X",
+      "positive local X"
+    ],
+    "id": "top-rear",
+    "minimum_seated_tip_translation_each_mm": [
+      0.153125,
+      0.36635742187500003
+    ],
+    "rounded_seated_exemplar_each_mm": [
+      0.16,
+      0.38
+    ],
+    "minimum_through_throat_each_mm_conservative": [
+      0.8938476562500001,
+      0.8941894531250001
+    ],
+    "rounded_insertion_exemplar_each_mm": [
+      0.9,
+      0.9
+    ],
+    "remaining_return_per_arm_mm": [
+      0.74,
+      0.52
+    ],
+    "whole_flex_checks": {
+      "shell_seated": 0.0,
+      "rail_seated": 0.0,
+      "arm0_reverse_travel_vs_rail_volume": {
+        "0": 0.0,
+        "0.05": 0.014402863139478592,
+        "0.1": 0.07672556537061151,
+        "0.25": 0.509145139134763,
+        "0.5": 1.2525192505392644,
+        "1.0": 2.739106401523236
+      },
+      "arm1_reverse_travel_vs_rail_volume": {
+        "0": 0.0,
+        "0.05": 0.010026729381952825,
+        "0.1": 0.06401130905396875,
+        "0.25": 0.48108531073652244,
+        "0.5": 1.2118799199170607,
+        "1.0": 2.6732443165674318
+      },
+      "insert_shank_swept_projected_rail_mm3": 0.0,
+      "insert_shank_swept_projected_shell_mm3": 0.0,
+      "insert_barbs_swept_projected_rail_mm3": 0.0,
+      "insert_barbs_swept_projected_shell_mm3": 0.0,
+      "reopening_max_shell_or_rail_overlap_mm3": 0.0,
+      "insert_root_swept_projected_max_0p02mm_slab_overlap_mm3": 0.0
+    }
+  }
+]

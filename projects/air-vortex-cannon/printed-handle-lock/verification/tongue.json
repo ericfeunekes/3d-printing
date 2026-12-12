@@ -1,0 +1,117 @@
+{
+  "intersection_threshold_mm3": 1e-05,
+  "sha256": {
+    "combined-fit-study.glb": "be625bd3b752ba684c9d7a37c9b78196ae0488dedfd57d9dbaaec5aa1ee22cee",
+    "lower-assembly.json": "a929c43cb72985358db654601949dcae3e858ff9305faa5b6aebcae9e5b92949",
+    "registered.json": "2dc22469b2d0315940f7816e7d19c6ad7327865884b5a8c36703a3e288c48f0f",
+    "rear-collar-relieved-world-mm.stl": "46cac508b1361d9949b81e2aeff1ac972f4a387005c7d127cdcc181c953364c5",
+    "bottom-front-tongue-local.stl": "4d96aa98c46f3fdcc3b62d3f9940c5bbf49e87b6ef3a12256458f28a3d993773",
+    "bottom-middle-tongue-local.stl": "e8f7233d6bccd0cadbee3fa03f89726085a6cb88f355d3247b2df1cd3f913288",
+    "bottom-rear-tongue-local.stl": "7294e8b114f98cd65b6ac5b2cb71cb370a7af357756d509287961a8bb143d220"
+  },
+  "checks": [
+    {
+      "test": "control: thin obstruction between disjoint endpoints",
+      "expected": "blocked",
+      "intersection_mm3": 0.064,
+      "passed": true
+    },
+    {
+      "test": "control: through-hole preserved along translation",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 1.5
+    },
+    {
+      "test": "control: full containment without intersecting surfaces",
+      "expected": "blocked",
+      "intersection_mm3": 0.001,
+      "passed": true
+    },
+    {
+      "test": "bottom-front tongue 35 mm radial installation through assembled shell",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1636039
+    },
+    {
+      "test": "bottom-front tongue entire entry from rear opening",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-front entire stock handle 100 mm approach over tongue",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1583544
+    },
+    {
+      "test": "bottom-front seated tongue against shell",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1636039
+    },
+    {
+      "test": "bottom-middle tongue 35 mm radial installation through assembled shell",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1530974
+    },
+    {
+      "test": "bottom-middle tongue entire entry from rear opening",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-middle entire stock handle 100 mm approach over tongue",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.2143088
+    },
+    {
+      "test": "bottom-middle seated tongue against shell",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1530974
+    },
+    {
+      "test": "bottom-rear tongue 35 mm radial installation through assembled shell",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1619405
+    },
+    {
+      "test": "bottom-rear tongue entire entry from rear opening",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-rear entire stock handle 100 mm approach over tongue",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.3
+    },
+    {
+      "test": "bottom-rear seated tongue against shell",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1619405
+    }
+  ]
+}

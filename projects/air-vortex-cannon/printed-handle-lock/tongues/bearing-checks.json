@@ -1,0 +1,138 @@
+[
+  {
+    "station": "bottom-front",
+    "file_sha256": "4d96aa98c46f3fdcc3b62d3f9940c5bbf49e87b6ef3a12256458f28a3d993773",
+    "at_rest_overlap_mm3": 0.0,
+    "at_rest_minimum_gap_mm": 0.1636038974016258,
+    "normal_travel_to_intersection_mm": [
+      0.16424713134765628,
+      0.16424746513366703
+    ],
+    "overlap_local_bounds": null,
+    "grid_pitch_mm": 0.1,
+    "all": {
+      "projected_area_mm2": 535.0400000000001,
+      "quantile_gap_mm": [
+        0.16426309175424958,
+        0.19332315760400387,
+        0.23443196155062118,
+        0.2524326859507876,
+        0.25875711719847905
+      ],
+      "area_within_point_one_mm_of_first_contact_mm2": 535.0400000000001
+    },
+    "front_half": {
+      "projected_area_mm2": 267.52000000000004,
+      "quantile_gap_mm": [
+        0.16457113416892666,
+        0.19786361880151435,
+        0.23505278459269396,
+        0.25235724161276746,
+        0.25764047582234584
+      ],
+      "area_within_point_one_mm_of_first_contact_mm2": 267.52000000000004
+    },
+    "rear_half": {
+      "projected_area_mm2": 267.52000000000004,
+      "quantile_gap_mm": [
+        0.16426309175424958,
+        0.1894180679307028,
+        0.23397694200867347,
+        0.25250161402921484,
+        0.25875711719847905
+      ],
+      "area_within_point_one_mm_of_first_contact_mm2": 267.52000000000004
+    }
+  },
+  {
+    "station": "bottom-middle",
+    "file_sha256": "e8f7233d6bccd0cadbee3fa03f89726085a6cb88f355d3247b2df1cd3f913288",
+    "at_rest_overlap_mm3": 0.0,
+    "at_rest_minimum_gap_mm": 0.15309743108066579,
+    "normal_travel_to_intersection_mm": [
+      0.15379595756530767,
+      0.1537962913513184
+    ],
+    "overlap_local_bounds": null,
+    "grid_pitch_mm": 0.1,
+    "all": {
+      "projected_area_mm2": 535.0400000000001,
+      "quantile_gap_mm": [
+        0.15419914597736506,
+        0.17729117564547203,
+        0.21241883731088373,
+        0.2521499333563313,
+        0.25905095832479486
+      ],
+      "area_within_point_one_mm_of_first_contact_mm2": 520.8700000000001
+    },
+    "front_half": {
+      "projected_area_mm2": 267.52000000000004,
+      "quantile_gap_mm": [
+        0.15419914597736506,
+        0.1770829533184765,
+        0.21172096898069515,
+        0.2521552175537854,
+        0.2588492361611512
+      ],
+      "area_within_point_one_mm_of_first_contact_mm2": 260.32000000000005
+    },
+    "rear_half": {
+      "projected_area_mm2": 267.52000000000004,
+      "quantile_gap_mm": [
+        0.15619655168788737,
+        0.17754347786653374,
+        0.21319510674631537,
+        0.2521463508907094,
+        0.25905095832479486
+      ],
+      "area_within_point_one_mm_of_first_contact_mm2": 260.55000000000007
+    }
+  },
+  {
+    "station": "bottom-rear",
+    "file_sha256": "7294e8b114f98cd65b6ac5b2cb71cb370a7af357756d509287961a8bb143d220",
+    "at_rest_overlap_mm3": 0.0,
+    "at_rest_minimum_gap_mm": 0.16194054205026248,
+    "normal_travel_to_intersection_mm": [
+      0.16257619857788086,
+      0.1625765323638916
+    ],
+    "overlap_local_bounds": null,
+    "grid_pitch_mm": 0.1,
+    "all": {
+      "projected_area_mm2": 535.0400000000001,
+      "quantile_gap_mm": [
+        0.16334795002371116,
+        0.18878263737535395,
+        0.20000011289097996,
+        0.24888571505382376,
+        0.25980307235424105
+      ],
+      "area_within_point_one_mm_of_first_contact_mm2": 535.0400000000001
+    },
+    "front_half": {
+      "projected_area_mm2": 267.52000000000004,
+      "quantile_gap_mm": [
+        0.19999627284112864,
+        0.19999763481354854,
+        0.1999997134349254,
+        0.20000156884670411,
+        0.2000035621853018
+      ],
+      "area_within_point_one_mm_of_first_contact_mm2": 267.52000000000004
+    },
+    "rear_half": {
+      "projected_area_mm2": 267.52000000000004,
+      "quantile_gap_mm": [
+        0.16334795002371116,
+        0.18386572787454097,
+        0.2133162596035567,
+        0.2510932200855173,
+        0.25980307235424105
+      ],
+      "area_within_point_one_mm_of_first_contact_mm2": 267.52000000000004
+    },
+    "relieved_shell_sha256": "46cac508b1361d9949b81e2aeff1ac972f4a387005c7d127cdcc181c953364c5"
+  }
+]

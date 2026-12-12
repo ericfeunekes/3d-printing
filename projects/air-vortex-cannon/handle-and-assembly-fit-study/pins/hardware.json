@@ -1,0 +1,158 @@
+{
+  "scene_nodes": 34,
+  "components": {
+    "bottom-front": {
+      "shoulder-bolt-reference": {
+        "node": "bottom-front--shoulder-bolt-reference",
+        "triangles_glb": 1916,
+        "triangles_assembled_stl": 1916,
+        "max_bounds_delta_mm": 7.105427357601002e-15
+      },
+      "inner-M5-wide-washer-reference": {
+        "node": "bottom-front--inner-M5-wide-washer-reference",
+        "triangles_glb": 1264,
+        "triangles_assembled_stl": 1264,
+        "max_bounds_delta_mm": 0.0
+      },
+      "outer-M4-wide-washer-reference": {
+        "node": "bottom-front--outer-M4-wide-washer-reference",
+        "triangles_glb": 1264,
+        "triangles_assembled_stl": 1264,
+        "max_bounds_delta_mm": 8.881784197001252e-16
+      },
+      "M4-nyloc-envelope-reference": {
+        "node": "bottom-front--M4-nyloc-envelope-reference",
+        "triangles_glb": 656,
+        "triangles_assembled_stl": 656,
+        "max_bounds_delta_mm": 0.0
+      }
+    },
+    "bottom-middle": {
+      "shoulder-bolt-reference": {
+        "node": "bottom-middle--shoulder-bolt-reference",
+        "triangles_glb": 1916,
+        "triangles_assembled_stl": 1916,
+        "max_bounds_delta_mm": 0.0
+      },
+      "inner-M5-wide-washer-reference": {
+        "node": "bottom-middle--inner-M5-wide-washer-reference",
+        "triangles_glb": 1264,
+        "triangles_assembled_stl": 1264,
+        "max_bounds_delta_mm": 2.842170943040401e-14
+      },
+      "outer-M4-wide-washer-reference": {
+        "node": "bottom-middle--outer-M4-wide-washer-reference",
+        "triangles_glb": 1264,
+        "triangles_assembled_stl": 1264,
+        "max_bounds_delta_mm": 8.881784197001252e-16
+      },
+      "M4-nyloc-envelope-reference": {
+        "node": "bottom-middle--M4-nyloc-envelope-reference",
+        "triangles_glb": 656,
+        "triangles_assembled_stl": 656,
+        "max_bounds_delta_mm": 2.842170943040401e-14
+      }
+    },
+    "bottom-rear": {
+      "shoulder-bolt-reference": {
+        "node": "bottom-rear--shoulder-bolt-reference",
+        "triangles_glb": 1916,
+        "triangles_assembled_stl": 1916,
+        "max_bounds_delta_mm": 2.842170943040401e-14
+      },
+      "inner-M5-wide-washer-reference": {
+        "node": "bottom-rear--inner-M5-wide-washer-reference",
+        "triangles_glb": 1264,
+        "triangles_assembled_stl": 1264,
+        "max_bounds_delta_mm": 0.0
+      },
+      "outer-M4-wide-washer-reference": {
+        "node": "bottom-rear--outer-M4-wide-washer-reference",
+        "triangles_glb": 1264,
+        "triangles_assembled_stl": 1264,
+        "max_bounds_delta_mm": 2.842170943040401e-14
+      },
+      "M4-nyloc-envelope-reference": {
+        "node": "bottom-rear--M4-nyloc-envelope-reference",
+        "triangles_glb": 656,
+        "triangles_assembled_stl": 656,
+        "max_bounds_delta_mm": 0.0
+      }
+    }
+  },
+  "local_bolt_z_sections": {
+    "-3.75": [
+      {
+        "count": 316,
+        "across_x_mm": 9.0,
+        "across_y_mm": 8.998221397399902
+      },
+      {
+        "count": 12,
+        "across_x_mm": 2.886751413345337,
+        "across_y_mm": 2.5
+      }
+    ],
+    "-2.5": [
+      {
+        "count": 316,
+        "across_x_mm": 9.0,
+        "across_y_mm": 8.998221397399902
+      },
+      {
+        "count": 12,
+        "across_x_mm": 2.886751413345337,
+        "across_y_mm": 2.5
+      }
+    ],
+    "-1.49": [
+      {
+        "count": 316,
+        "across_x_mm": 9.0,
+        "across_y_mm": 8.998221397399902
+      }
+    ],
+    "-0.1": [
+      {
+        "count": 316,
+        "across_x_mm": 9.0,
+        "across_y_mm": 8.998221397399902
+      }
+    ],
+    "0.1": [
+      {
+        "count": 316,
+        "across_x_mm": 5.0,
+        "across_y_mm": 4.999011516571045
+      }
+    ],
+    "19.9": [
+      {
+        "count": 316,
+        "across_x_mm": 5.0,
+        "across_y_mm": 4.999011516571045
+      }
+    ],
+    "20.1": [
+      {
+        "count": 316,
+        "across_x_mm": 4.0,
+        "across_y_mm": 3.999209403991699
+      }
+    ],
+    "24": [
+      {
+        "count": 316,
+        "across_x_mm": 4.0,
+        "across_y_mm": 3.999209403991699
+      }
+    ],
+    "27.9": [
+      {
+        "count": 316,
+        "across_x_mm": 4.0,
+        "across_y_mm": 3.999209403991699
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "nominal_shell_gap_goal": 0.02,
+    "minimum_pair_axial_shifts_toward_outlet": {
+      "6-8": 0.09852275848388672,
+      "8-7": 0.2132028579711914
+    },
+    "rear_total_shift": 0.3117256164550781,
+    "upper_min_additional_shift_to_clear_rear_rim": 0.13169860839843747,
+    "minimum_upper_shift_toward_outlet": 0.4434242248535156,
+    "front_upper_slot_mismatch": -0.5435847027504155,
+    "remaining_front_shank_one_sided_datum_allowance_after_centering": 0.07820764862479224
+  },
+  {
+    "nominal_shell_gap_goal": 0.03,
+    "minimum_pair_axial_shifts_toward_outlet": {
+      "6-8": 0.20408134460449218,
+      "8-7": 0.31869020462036135
+    },
+    "rear_total_shift": 0.5227715492248535,
+    "upper_min_additional_shift_to_clear_rear_rim": 0.13169860839843747,
+    "minimum_upper_shift_toward_outlet": 0.654470157623291,
+    "front_upper_slot_mismatch": -0.7536617297843407,
+    "remaining_front_shank_one_sided_datum_allowance_after_centering": -0.026830864892170347
+  },
+  {
+    "nominal_shell_gap_goal": 0.05,
+    "minimum_pair_axial_shifts_toward_outlet": {
+      "6-8": 0.415198802947998,
+      "8-7": 0.5296651840209959
+    },
+    "rear_total_shift": 0.9448639869689939,
+    "upper_min_additional_shift_to_clear_rear_rim": 0.13169860839843747,
+    "minimum_upper_shift_toward_outlet": 1.0765625953674314,
+    "front_upper_slot_mismatch": -1.1738163534298063,
+    "remaining_front_shank_one_sided_datum_allowance_after_centering": -0.23690817671490316
+  },
+  {
+    "nominal_shell_gap_goal": 0.1,
+    "minimum_pair_axial_shifts_toward_outlet": {
+      "6-8": 0.9429917335510254,
+      "8-7": 1.0571022033691402
+    },
+    "rear_total_shift": 2.0000939369201656,
+    "upper_min_additional_shift_to_clear_rear_rim": 0.13169860839843747,
+    "minimum_upper_shift_toward_outlet": 2.131792545318603,
+    "front_upper_slot_mismatch": -2.2242017733882404,
+    "remaining_front_shank_one_sided_datum_allowance_after_centering": -0.7621008866941202
+  }
+]

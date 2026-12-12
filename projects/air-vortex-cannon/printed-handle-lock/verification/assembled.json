@@ -1,0 +1,406 @@
+{
+  "intersection_threshold_mm3": 1e-05,
+  "sha256": {
+    "combined-fit-study.glb": "be625bd3b752ba684c9d7a37c9b78196ae0488dedfd57d9dbaaec5aa1ee22cee",
+    "lower-assembly.json": "a929c43cb72985358db654601949dcae3e858ff9305faa5b6aebcae9e5b92949",
+    "registered.json": "2dc22469b2d0315940f7816e7d19c6ad7327865884b5a8c36703a3e288c48f0f",
+    "rear-collar-relieved-world-mm.stl": "46cac508b1361d9949b81e2aeff1ac972f4a387005c7d127cdcc181c953364c5",
+    "bottom-front-tongue-local.stl": "4d96aa98c46f3fdcc3b62d3f9940c5bbf49e87b6ef3a12256458f28a3d993773",
+    "bottom-middle-tongue-local.stl": "e8f7233d6bccd0cadbee3fa03f89726085a6cb88f355d3247b2df1cd3f913288",
+    "bottom-rear-tongue-local.stl": "7294e8b114f98cd65b6ac5b2cb71cb370a7af357756d509287961a8bb143d220",
+    "guide_negative.stl": "54a6031ea59895e9e3bd0d1c7ef61e506f10044bb425ab76539d718326c98ee1",
+    "guide_positive.stl": "a3c4e070b6bc1c66290599b8791a8528e07e32109809e1d45ecddf56673058f6",
+    "guide_positive_install.stl": "3fa3cf21d0885555623114afe36c33bf493e66a3deb199ebc6e38846eec94597",
+    "slider_relaxed.stl": "031fe04d54ec2a1af3ae99400cf8d40a16c19634ad0be12ca9194ea1ccdd3253",
+    "slider_pressed.stl": "67beeadb70564879bd4ede04f2b8b2d7be5217ab48d7a7bafc8407cb22059f6f",
+    "handle-with-guides-world-mm.stl": "8e64a1693fcf781dd4a49a03864cc98570d0ae79033fc1f6f87f1b8520468fef",
+    "make_latch.py": "0219738dcc9d6e63e51eef6eb1d345c255ba4416fa8e5039679baaf173b7a08a"
+  },
+  "checks": [
+    {
+      "test": "control: thin obstruction between disjoint endpoints",
+      "expected": "blocked",
+      "intersection_mm3": 0.064,
+      "passed": true
+    },
+    {
+      "test": "control: through-hole preserved along translation",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 1.5
+    },
+    {
+      "test": "control: full containment without intersecting surfaces",
+      "expected": "blocked",
+      "intersection_mm3": 0.001,
+      "passed": true
+    },
+    {
+      "test": "bottom-front full deformation bound, at slider stroke 0 mm vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "bottom-front full deformation bound, at slider stroke 6 mm vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1999981
+    },
+    {
+      "test": "bottom-front actual fused handle+open sliders 100 mm approach over tongue",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1583514
+    },
+    {
+      "test": "bottom-front closed slider vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "bottom-front open slider vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0
+    },
+    {
+      "test": "bottom-front pressed 0\u20136 continuous sweep vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "bottom-front relaxed 6\u201316 continuous sweep vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0
+    },
+    {
+      "test": "bottom-front unpressed release stopped within 1 mm in fused handle",
+      "expected": "blocked",
+      "intersection_mm3": 3.4817733,
+      "passed": true
+    },
+    {
+      "test": "bottom-front keeper stops extraction beyond 16 mm in fused handle",
+      "expected": "blocked",
+      "intersection_mm3": 2.1547197,
+      "passed": true
+    },
+    {
+      "test": "bottom-front locked handle-withdrawal 1 mm blocked by tongue",
+      "expected": "blocked",
+      "intersection_mm3": 23.8000007,
+      "passed": true
+    },
+    {
+      "test": "bottom-front bar slides toward tongue but blocks with handle 2 mm short of seating",
+      "expected": "blocked",
+      "intersection_mm3": 71.400002,
+      "passed": true
+    },
+    {
+      "test": "bottom-middle full deformation bound, at slider stroke 0 mm vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "bottom-middle full deformation bound, at slider stroke 6 mm vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1999967
+    },
+    {
+      "test": "bottom-middle actual fused handle+open sliders 100 mm approach over tongue",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.2143058
+    },
+    {
+      "test": "bottom-middle closed slider vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "bottom-middle open slider vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0
+    },
+    {
+      "test": "bottom-middle pressed 0\u20136 continuous sweep vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "bottom-middle relaxed 6\u201316 continuous sweep vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0
+    },
+    {
+      "test": "bottom-middle unpressed release stopped within 1 mm in fused handle",
+      "expected": "blocked",
+      "intersection_mm3": 3.481779,
+      "passed": true
+    },
+    {
+      "test": "bottom-middle keeper stops extraction beyond 16 mm in fused handle",
+      "expected": "blocked",
+      "intersection_mm3": 2.1547163,
+      "passed": true
+    },
+    {
+      "test": "bottom-middle locked handle-withdrawal 1 mm blocked by tongue",
+      "expected": "blocked",
+      "intersection_mm3": 23.8000007,
+      "passed": true
+    },
+    {
+      "test": "bottom-middle bar slides toward tongue but blocks with handle 2 mm short of seating",
+      "expected": "blocked",
+      "intersection_mm3": 71.400002,
+      "passed": true
+    },
+    {
+      "test": "bottom-rear full deformation bound, at slider stroke 0 mm vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "bottom-rear full deformation bound, at slider stroke 6 mm vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1999947
+    },
+    {
+      "test": "bottom-rear actual fused handle+open sliders 100 mm approach over tongue",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.3
+    },
+    {
+      "test": "bottom-rear closed slider vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "bottom-rear open slider vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0
+    },
+    {
+      "test": "bottom-rear pressed 0\u20136 continuous sweep vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "bottom-rear relaxed 6\u201316 continuous sweep vs fused handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0
+    },
+    {
+      "test": "bottom-rear unpressed release stopped within 1 mm in fused handle",
+      "expected": "blocked",
+      "intersection_mm3": 3.4817879,
+      "passed": true
+    },
+    {
+      "test": "bottom-rear keeper stops extraction beyond 16 mm in fused handle",
+      "expected": "blocked",
+      "intersection_mm3": 2.1547213,
+      "passed": true
+    },
+    {
+      "test": "bottom-rear locked handle-withdrawal 1 mm blocked by tongue",
+      "expected": "blocked",
+      "intersection_mm3": 23.8000007,
+      "passed": true
+    },
+    {
+      "test": "bottom-rear bar slides toward tongue but blocks with handle 2 mm short of seating",
+      "expected": "blocked",
+      "intersection_mm3": 71.400002,
+      "passed": true
+    },
+    {
+      "test": "bottom-front bench handle-first: insert from rear past hardware already fitted",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-front bench handle-first: place tongue past hardware already fitted",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1583514
+    },
+    {
+      "test": "bottom-front bench handle-first: seat flange on nested shells",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1636039
+    },
+    {
+      "test": "bottom-front sliding bar: first 6 mm pressed vs fixed body/other stations",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-front sliding bar: next 10 mm relaxed vs fixed body/other stations",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-front slider can close when 8 mm outside tongue (false lock control)",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 1.6000004
+    },
+    {
+      "test": "bottom-middle bench handle-first: insert from rear past hardware already fitted",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-middle bench handle-first: place tongue past hardware already fitted",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.2143058
+    },
+    {
+      "test": "bottom-middle bench handle-first: seat flange on nested shells",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1530974
+    },
+    {
+      "test": "bottom-middle sliding bar: first 6 mm pressed vs fixed body/other stations",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-middle sliding bar: next 10 mm relaxed vs fixed body/other stations",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-middle slider can close when 8 mm outside tongue (false lock control)",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 1.6000004
+    },
+    {
+      "test": "bottom-rear bench handle-first: insert from rear past hardware already fitted",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-rear bench handle-first: place tongue past hardware already fitted",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.3
+    },
+    {
+      "test": "bottom-rear bench handle-first: seat flange on nested shells",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.1619405
+    },
+    {
+      "test": "bottom-rear sliding bar: first 6 mm pressed vs fixed body/other stations",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-rear sliding bar: next 10 mm relaxed vs fixed body/other stations",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-rear slider can close when 8 mm outside tongue (false lock control)",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 1.6000004
+    },
+    {
+      "test": "c-shell-6 entire open handle approach, 100 mm",
+      "passed": true,
+      "midpoint_evaluations": 13,
+      "clearance_lower_bound_mm": 0.0386304,
+      "unresolved_intervals_mm": []
+    },
+    {
+      "test": "c-shell-7 entire open handle approach, 100 mm",
+      "passed": true,
+      "midpoint_evaluations": 25,
+      "clearance_lower_bound_mm": 0.0060937,
+      "unresolved_intervals_mm": []
+    },
+    {
+      "test": "c-shell-8 entire open handle approach, 100 mm",
+      "passed": true,
+      "midpoint_evaluations": 21,
+      "clearance_lower_bound_mm": 0.0293634,
+      "unresolved_intervals_mm": []
+    }
+  ]
+}

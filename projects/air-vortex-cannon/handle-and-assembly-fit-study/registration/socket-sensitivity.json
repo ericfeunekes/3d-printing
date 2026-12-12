@@ -1,0 +1,90 @@
+{
+  "front-middle": [
+    {
+      "relative_xy_eccentricity_mm": 0,
+      "relative_socket_z_mm": 0,
+      "minimum_gap_over_directions": 0.15865024171175454,
+      "maximum_intersection_over_directions_mm3": 0.0
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.1,
+      "relative_socket_z_mm": 0,
+      "minimum_gap_over_directions": 0.0952188712291902,
+      "maximum_intersection_over_directions_mm3": 0.0
+    },
+    {
+      "relative_xy_eccentricity_mm": 0,
+      "relative_socket_z_mm": 0.1,
+      "minimum_gap_over_directions": 0.08136938850999868,
+      "maximum_intersection_over_directions_mm3": 0.0
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.1,
+      "relative_socket_z_mm": 0.1,
+      "minimum_gap_over_directions": 0.017946757509825304,
+      "maximum_intersection_over_directions_mm3": 0.0
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.1,
+      "relative_socket_z_mm": 0.15,
+      "minimum_gap_over_directions": 0.0,
+      "maximum_intersection_over_directions_mm3": 8.11704223627948
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.15,
+      "relative_socket_z_mm": 0.1,
+      "minimum_gap_over_directions": 0.0,
+      "maximum_intersection_over_directions_mm3": 3.6254326660508864
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.2,
+      "relative_socket_z_mm": 0.1,
+      "minimum_gap_over_directions": 0.0,
+      "maximum_intersection_over_directions_mm3": 20.051508098106556
+    }
+  ],
+  "middle-rear": [
+    {
+      "relative_xy_eccentricity_mm": 0,
+      "relative_socket_z_mm": 0,
+      "minimum_gap_over_directions": 0.15878830580992384,
+      "maximum_intersection_over_directions_mm3": 0.0
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.1,
+      "relative_socket_z_mm": 0,
+      "minimum_gap_over_directions": 0.09527338656310796,
+      "maximum_intersection_over_directions_mm3": 0.0
+    },
+    {
+      "relative_xy_eccentricity_mm": 0,
+      "relative_socket_z_mm": 0.1,
+      "minimum_gap_over_directions": 0.08155004324144455,
+      "maximum_intersection_over_directions_mm3": 0.0
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.1,
+      "relative_socket_z_mm": 0.1,
+      "minimum_gap_over_directions": 0.01803512399465965,
+      "maximum_intersection_over_directions_mm3": 0.0
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.1,
+      "relative_socket_z_mm": 0.15,
+      "minimum_gap_over_directions": 0.0,
+      "maximum_intersection_over_directions_mm3": 7.873511143950924
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.15,
+      "relative_socket_z_mm": 0.1,
+      "minimum_gap_over_directions": 0.0,
+      "maximum_intersection_over_directions_mm3": 3.5251242114691292
+    },
+    {
+      "relative_xy_eccentricity_mm": 0.2,
+      "relative_socket_z_mm": 0.1,
+      "minimum_gap_over_directions": 0.0,
+      "maximum_intersection_over_directions_mm3": 19.58133175102315
+    }
+  ]
+}

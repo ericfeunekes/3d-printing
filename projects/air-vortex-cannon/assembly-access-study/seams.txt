@@ -1,0 +1,24 @@
+November registered poses, world mm. SHA256 and axial placement:
+design-c/joints/reinforced-shells/lower-only-shell-6-assembled.stl a5a8bee7d52a524769c5a9cd3ebffd9d86bca00822911af0bba2cf26f787d3a7 dZ=+0.000
+handle-and-assembly-fit-study/registration/socket-relief-middle.stl 88d4c3200e0e21b09353bd61526268924aee30cde7f62a112d143e5d2e173b54 dZ=+0.000
+handle-and-assembly-fit-study/registration/socket-relief-rear.stl fb21c7e8d8338095b488c31fe4672280c89806ed04dd1c01e8b241ee3a44a594 dZ=-0.120
+Positive travel moves the entering shell rearward from its seated pose. Angles from +X toward +Y.
+Shared material and overlap interval sampled on 0.01 mm grids in Z and travel. Radius mismatch at 30 deg on 0.001 mm grids.
+front fixed, middle moving
+    1 deg | seated radial gap 0.250 | peak shared 1.896 at +2.79, Z 86.91 | offsets with overlap +0.21 to +3.66
+   30 deg | seated radial gap 0.250 | peak shared 1.897 at +2.79, Z 86.91 | offsets with overlap +0.21 to +3.66
+    peak lip outer radius minus socket inner radius 2.904 at +3.179, Z 87.179 (101.877 minus 98.973)
+    axial mesh extents cease to overlap at +3.667
+   56 deg | seated radial gap 0.250 | peak shared 1.896 at +2.79, Z 87.14 | offsets with overlap +0.21 to +3.66
+  137 deg | seated radial gap 0.250 | peak shared 1.895 at +2.80, Z 87.00 | offsets with overlap +0.21 to +3.66
+  216 deg | seated radial gap 0.250 | peak shared 1.894 at +2.79, Z 87.14 | offsets with overlap +0.21 to +3.66
+  309 deg | seated radial gap 0.250 | peak shared 1.895 at +2.79, Z 86.91 | offsets with overlap +0.21 to +3.66
+middle fixed, rear moving
+    1 deg | seated radial gap 0.250 | peak shared 1.902 at +2.79, Z 174.03 | offsets with overlap +0.21 to +3.34
+   30 deg | seated radial gap 0.250 | peak shared 1.903 at +2.79, Z 173.86 | offsets with overlap +0.21 to +3.34
+    peak lip outer radius minus socket inner radius 2.502 at +2.868, Z 173.748 (114.701 minus 112.199)
+    axial mesh extents cease to overlap at +3.341
+   56 deg | seated radial gap 0.250 | peak shared 1.902 at +2.79, Z 173.79 | offsets with overlap +0.21 to +3.34
+  137 deg | seated radial gap 0.250 | peak shared 1.902 at +2.79, Z 173.79 | offsets with overlap +0.21 to +3.34
+  216 deg | seated radial gap 0.250 | peak shared 1.903 at +2.28, Z 173.76 | offsets with overlap +0.21 to +3.34
+  309 deg | seated radial gap 0.250 | peak shared 1.902 at +2.79, Z 173.79 | offsets with overlap +0.21 to +3.34

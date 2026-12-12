@@ -1,0 +1,25 @@
+{
+  "intersection_threshold_mm3": 1e-05,
+  "sha256": {},
+  "checks": [
+    {
+      "test": "control: thin obstruction between disjoint endpoints",
+      "expected": "blocked",
+      "intersection_mm3": 0.064,
+      "passed": true
+    },
+    {
+      "test": "control: through-hole preserved along translation",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 1.5
+    },
+    {
+      "test": "control: full containment without intersecting surfaces",
+      "expected": "blocked",
+      "intersection_mm3": 0.001,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "nominal_face_gap_mm": 0.05000000000001137,
+  "cap_base_assembly_z_mm": 261.9396408081055,
+  "source_geometry": {
+    "source/egordv/obj_5_PinchRingCap3.STEP.stl": "a15af26acfaa94e5bd40de9bf2ef993d77dfaaefa0f6c17a463fe8aafc64c48d",
+    "source/egordv/obj_17_PinchRing3.STEP.stl": "7a67a6f98de4beac895d72c23829696a502c99ee2d551405100425c751454d87"
+  },
+  "pose_record": "assembly-study/full-stock-assembly.json#source_to_assembly",
+  "export_file": "centre-cap-0p50x45-rest-world-mm.stl",
+  "export_sha256": "655277258bbbd7b20019222f8a2d10970c21124f9ecd2866d63a082c1fec8d39",
+  "closed_export_manifold": "NoError",
+  "components": 1,
+  "cutter_ends_at_z_mm": 262.4396408081055,
+  "stock_and_export_genus": [
+    2,
+    2
+  ],
+  "triangles_export": 76304,
+  "measured_removed_solid": {
+    "volume_mm3": 5.6451983412094275,
+    "bounds_mm": [
+      -7.500000041967765,
+      -7.500000041967765,
+      261.9396407661377,
+      7.500000041967761,
+      7.500000041967763,
+      262.4396408081055
+    ]
+  },
+  "volume_added_above_cutter_by_export_mm3": 0.0022282401803240016,
+  "volume_removed_above_cutter_by_export_mm3": 0.00627547427907472,
+  "original_volume_mm3": 10600.087539278087,
+  "roundtrip_volume_mm3": 10594.44253837518,
+  "return_stroke": [
+    {
+      "cap_axial_offset_from_seated_mm": 0,
+      "stock_overlap_mm3": 1.0126740151299938,
+      "candidate_overlap_mm3": 0.01825285975274725,
+      "candidate_overlap_above_relief_zone_mm3": 0.018245818811283097
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 0.05,
+      "stock_overlap_mm3": 0.7152841147498494,
+      "candidate_overlap_mm3": 0.053374132474352125,
+      "candidate_overlap_above_relief_zone_mm3": 0.053367014937999654
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 0.1,
+      "stock_overlap_mm3": 0.5792631857122689,
+      "candidate_overlap_mm3": 0.15126121698584602,
+      "candidate_overlap_above_relief_zone_mm3": 0.1512540330057755
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 0.2,
+      "stock_overlap_mm3": 0.6904472850244762,
+      "candidate_overlap_mm3": 0.5381013112863019,
+      "candidate_overlap_above_relief_zone_mm3": 0.53809399022527
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 0.3,
+      "stock_overlap_mm3": 1.2258249892172814,
+      "candidate_overlap_mm3": 1.1890514640941718,
+      "candidate_overlap_above_relief_zone_mm3": 1.189044042219754
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 0.5,
+      "stock_overlap_mm3": 3.089529249536676,
+      "candidate_overlap_mm3": 3.085532164555286,
+      "candidate_overlap_above_relief_zone_mm3": 3.0855245549366415
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 0.75,
+      "stock_overlap_mm3": 5.126431803235448,
+      "candidate_overlap_mm3": 5.122283508673418,
+      "candidate_overlap_above_relief_zone_mm3": 5.122275696345246
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 1,
+      "stock_overlap_mm3": 6.567506203767063,
+      "candidate_overlap_mm3": 6.563259263637836,
+      "candidate_overlap_above_relief_zone_mm3": 6.5632514087179965
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 1.5,
+      "stock_overlap_mm3": 7.699281678011524,
+      "candidate_overlap_mm3": 7.6948901104316265,
+      "candidate_overlap_above_relief_zone_mm3": 7.6948821186184
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 2,
+      "stock_overlap_mm3": 7.695270010695786,
+      "candidate_overlap_mm3": 7.690943783179296,
+      "candidate_overlap_above_relief_zone_mm3": 7.690935777111717
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 2.5,
+      "stock_overlap_mm3": 7.692023654433939,
+      "candidate_overlap_mm3": 7.68775667865172,
+      "candidate_overlap_above_relief_zone_mm3": 7.687748427364678
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 3,
+      "stock_overlap_mm3": 7.689409366666453,
+      "candidate_overlap_mm3": 7.685253674297232,
+      "candidate_overlap_above_relief_zone_mm3": 7.685246017697051
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 3.5,
+      "stock_overlap_mm3": 7.687341748312994,
+      "candidate_overlap_mm3": 7.6833777593711945,
+      "candidate_overlap_above_relief_zone_mm3": 7.683370719944084
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 4,
+      "stock_overlap_mm3": 7.685832373109201,
+      "candidate_overlap_mm3": 7.636272037015385,
+      "candidate_overlap_above_relief_zone_mm3": 7.613096742589278
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 4.5,
+      "stock_overlap_mm3": 7.617063864576003,
+      "candidate_overlap_mm3": 6.076739978972896,
+      "candidate_overlap_above_relief_zone_mm3": 5.27978311034312
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 5,
+      "stock_overlap_mm3": 5.289879041639161,
+      "candidate_overlap_mm3": 2.232453926870053,
+      "candidate_overlap_above_relief_zone_mm3": 1.0906898359444281
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 5.5,
+      "stock_overlap_mm3": 1.097247146017011,
+      "candidate_overlap_mm3": 0.0,
+      "candidate_overlap_above_relief_zone_mm3": 0.0
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 6,
+      "stock_overlap_mm3": 0.0,
+      "candidate_overlap_mm3": 0.0,
+      "candidate_overlap_above_relief_zone_mm3": 0.0
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 6.5,
+      "stock_overlap_mm3": 0.0,
+      "candidate_overlap_mm3": 0.0,
+      "candidate_overlap_above_relief_zone_mm3": 0.0
+    },
+    {
+      "cap_axial_offset_from_seated_mm": 7,
+      "stock_overlap_mm3": 0.0,
+      "candidate_overlap_mm3": 0.0,
+      "candidate_overlap_above_relief_zone_mm3": 0.0
+    }
+  ],
+  "scope": "Straight concentric separation at sampled offsets, rigid triangles and fixed nominal rest pose. Interference on withdrawal records a geometric catch. It does not establish force, viable flexure, film retention or printed durability."
+}

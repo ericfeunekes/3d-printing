@@ -1,0 +1,356 @@
+{
+  "intersection_threshold_mm3": 1e-05,
+  "sha256": {
+    "combined-fit-study.glb": "be625bd3b752ba684c9d7a37c9b78196ae0488dedfd57d9dbaaec5aa1ee22cee",
+    "lower-assembly.json": "a929c43cb72985358db654601949dcae3e858ff9305faa5b6aebcae9e5b92949",
+    "registered.json": "2dc22469b2d0315940f7816e7d19c6ad7327865884b5a8c36703a3e288c48f0f",
+    "rear-collar-relieved-world-mm.stl": "46cac508b1361d9949b81e2aeff1ac972f4a387005c7d127cdcc181c953364c5",
+    "bottom-front-tongue-local.stl": "4d96aa98c46f3fdcc3b62d3f9940c5bbf49e87b6ef3a12256458f28a3d993773",
+    "bottom-middle-tongue-local.stl": "e8f7233d6bccd0cadbee3fa03f89726085a6cb88f355d3247b2df1cd3f913288",
+    "bottom-rear-tongue-local.stl": "7294e8b114f98cd65b6ac5b2cb71cb370a7af357756d509287961a8bb143d220",
+    "guide_negative.stl": "54a6031ea59895e9e3bd0d1c7ef61e506f10044bb425ab76539d718326c98ee1",
+    "guide_positive.stl": "a3c4e070b6bc1c66290599b8791a8528e07e32109809e1d45ecddf56673058f6",
+    "guide_positive_install.stl": "3fa3cf21d0885555623114afe36c33bf493e66a3deb199ebc6e38846eec94597",
+    "slider_relaxed.stl": "031fe04d54ec2a1af3ae99400cf8d40a16c19634ad0be12ca9194ea1ccdd3253",
+    "slider_pressed.stl": "67beeadb70564879bd4ede04f2b8b2d7be5217ab48d7a7bafc8407cb22059f6f"
+  },
+  "checks": [
+    {
+      "test": "control: thin obstruction between disjoint endpoints",
+      "expected": "blocked",
+      "intersection_mm3": 0.064,
+      "passed": true
+    },
+    {
+      "test": "control: through-hole preserved along translation",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 1.5
+    },
+    {
+      "test": "control: full containment without intersecting surfaces",
+      "expected": "blocked",
+      "intersection_mm3": 0.001,
+      "passed": true
+    },
+    {
+      "test": "relaxed lock (zero stroke) with guides",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "fully pressed at zero stroke with guides",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "unpressed slider resists 1 mm release stroke",
+      "expected": "blocked",
+      "intersection_mm3": 3.4817742,
+      "passed": true
+    },
+    {
+      "test": "unpressed slider resists 1 mm closing overtravel",
+      "expected": "blocked",
+      "intersection_mm3": 5.4202975,
+      "passed": true
+    },
+    {
+      "test": "pressed slider full first 6 mm release stroke",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0500002
+    },
+    {
+      "test": "relaxed slider remaining 10 mm open stroke",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.0
+    },
+    {
+      "test": "open 1 mm beyond keeper",
+      "expected": "blocked",
+      "intersection_mm3": 2.1547195,
+      "passed": true
+    },
+    {
+      "test": "relaxed slider entry from +80 mm to +20 mm",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.3499999
+    },
+    {
+      "test": "resting keeper blocks initial insertion without flex",
+      "expected": "blocked",
+      "intersection_mm3": 1.2459186,
+      "passed": true
+    },
+    {
+      "test": "keeper displaced, +20 to +16 initial insertion",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.3499999
+    },
+    {
+      "test": "closed bar retained by front tongue roof on 1 mm withdrawal",
+      "expected": "blocked",
+      "intersection_mm3": 23.8000007,
+      "passed": true
+    },
+    {
+      "test": "bottom-front tongue vs seated bar",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-front tongue vs open bar",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-front tongue vs first 6 mm release",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-front tongue vs remaining release",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-front negative guide foot enters original handle material for union",
+      "expected": "blocked",
+      "intersection_mm3": 20.8475407,
+      "passed": true
+    },
+    {
+      "test": "bottom-front tongue vs negative guide foot",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.4999998
+    },
+    {
+      "test": "bottom-front positive guide foot enters original handle material for union",
+      "expected": "blocked",
+      "intersection_mm3": 20.8513906,
+      "passed": true
+    },
+    {
+      "test": "bottom-front tongue vs positive guide foot",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.4999998
+    },
+    {
+      "test": "bottom-front initial keeper flex envelope endpoint vs stock handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-front initial keeper flex envelope endpoint vs shells",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-front full incoming slider vs existing remote handle geometry",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.9312844
+    },
+    {
+      "test": "bottom-front full incoming slider vs shell geometry",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-middle tongue vs seated bar",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-middle tongue vs open bar",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-middle tongue vs first 6 mm release",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-middle tongue vs remaining release",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-middle negative guide foot enters original handle material for union",
+      "expected": "blocked",
+      "intersection_mm3": 20.8475441,
+      "passed": true
+    },
+    {
+      "test": "bottom-middle tongue vs negative guide foot",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.4999998
+    },
+    {
+      "test": "bottom-middle positive guide foot enters original handle material for union",
+      "expected": "blocked",
+      "intersection_mm3": 20.8513942,
+      "passed": true
+    },
+    {
+      "test": "bottom-middle tongue vs positive guide foot",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.4999998
+    },
+    {
+      "test": "bottom-middle initial keeper flex envelope endpoint vs stock handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-middle initial keeper flex envelope endpoint vs shells",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-middle full incoming slider vs existing remote handle geometry",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.9312836
+    },
+    {
+      "test": "bottom-middle full incoming slider vs shell geometry",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-rear tongue vs seated bar",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-rear tongue vs open bar",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-rear tongue vs first 6 mm release",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-rear tongue vs remaining release",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.499849
+    },
+    {
+      "test": "bottom-rear negative guide foot enters original handle material for union",
+      "expected": "blocked",
+      "intersection_mm3": 20.5360833,
+      "passed": true
+    },
+    {
+      "test": "bottom-rear tongue vs negative guide foot",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.4999998
+    },
+    {
+      "test": "bottom-rear positive guide foot enters original handle material for union",
+      "expected": "blocked",
+      "intersection_mm3": 20.5389223,
+      "passed": true
+    },
+    {
+      "test": "bottom-rear tongue vs positive guide foot",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.4999998
+    },
+    {
+      "test": "bottom-rear initial keeper flex envelope endpoint vs stock handle",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-rear initial keeper flex envelope endpoint vs shells",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    },
+    {
+      "test": "bottom-rear full incoming slider vs existing remote handle geometry",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 0.9427689
+    },
+    {
+      "test": "bottom-rear full incoming slider vs shell geometry",
+      "expected": "clear",
+      "intersection_mm3": 0.0,
+      "passed": true,
+      "gap_mm_capped_2": 2.0
+    }
+  ]
+}

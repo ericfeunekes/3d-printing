@@ -1,0 +1,65 @@
+CAD envelope checks, dimensions in mm; clear = no mesh surface hit.
+Rear closure/film/bands omitted. Wera-sized L-key uses 2.9 mm square stock
+envelopes with 112 mm long span and 18 mm short span, held in one orientation.
+Screw/nut exempt within the socket and ring. Wrench turn sampled every 5 degrees.
+Slider replaces station hardware. Grip radius < 1 enters assumed holding-hand ellipsoid.
+bottom-front
+  key short leg: entry clear | engage clear
+  key long leg: entry clear | engage clear
+  key hand: entry clear | engage clear
+  key forearm: entry clear | engage clear
+  left fingertips: entry clear | placement clear
+  right fingertips: entry clear | placement clear
+  placement palm: entry clear | placement clear
+  placement forearm: entry clear | placement clear
+  socket: axial approach clear
+  driver grip: axial approach clear
+  driver hand: axial approach clear
+  wrench ring: entry/reindex clear | seven turn poses clear
+  wrench stem: entry/reindex clear | seven turn poses clear
+  wrench hand: entry/reindex clear | seven turn poses clear
+  tongue extension: clear | normalized grip radius 1.639
+  handle approach relative to 13.2 mm tongue: clear
+  crossbar travel: clear | normalized grip radius 1.750
+  thumb tab travel: clear | normalized grip radius 1.752
+  outside finger: clear | normalized grip radius 1.566
+bottom-middle
+  key short leg: entry clear | engage clear
+  key long leg: entry clear | engage clear
+  key hand: entry clear | engage clear
+  key forearm: entry clear | engage clear
+  left fingertips: entry clear | placement clear
+  right fingertips: entry clear | placement clear
+  placement palm: entry clear | placement clear
+  placement forearm: entry clear | placement clear
+  socket: axial approach clear
+  driver grip: axial approach stock-4
+  driver hand: axial approach stock-4
+  wrench ring: entry/reindex clear | seven turn poses clear
+  wrench stem: entry/reindex clear | seven turn poses clear
+  wrench hand: entry/reindex clear | seven turn poses clear
+  tongue extension: clear | normalized grip radius 0.994
+  handle approach relative to 13.2 mm tongue: clear
+  crossbar travel: clear | normalized grip radius 1.110
+  thumb tab travel: clear | normalized grip radius 1.122
+  outside finger: clear | normalized grip radius 0.899
+bottom-rear
+  key short leg: entry clear | engage clear
+  key long leg: entry clear | engage clear
+  key hand: entry clear | engage clear
+  key forearm: entry clear | engage clear
+  left fingertips: entry clear | placement clear
+  right fingertips: entry clear | placement clear
+  placement palm: entry clear | placement clear
+  placement forearm: entry clear | placement clear
+  socket: axial approach clear
+  driver grip: axial approach clear
+  driver hand: axial approach clear
+  wrench ring: entry/reindex clear | seven turn poses clear
+  wrench stem: entry/reindex clear | seven turn poses clear
+  wrench hand: entry/reindex clear | seven turn poses clear
+  tongue extension: clear | normalized grip radius 2.279
+  handle approach relative to 13.2 mm tongue: clear
+  crossbar travel: clear | normalized grip radius 2.392
+  thumb tab travel: clear | normalized grip radius 2.388
+  outside finger: clear | normalized grip radius 2.212

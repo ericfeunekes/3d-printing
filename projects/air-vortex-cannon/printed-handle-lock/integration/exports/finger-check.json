@@ -1,0 +1,198 @@
+{
+  "24.5": {
+    "top_locked_z": 24.14971923828125,
+    "top_pressed_z": 21.973175048828125,
+    "bottom_z": 3.0302791595458984,
+    "collision_volumes_by_site": {
+      "bottom-front": [
+        2.49859,
+        51.71205,
+        51.76662,
+        121.73487
+      ],
+      "bottom-middle": [
+        2.49858,
+        51.71204,
+        51.7666,
+        145.99452
+      ],
+      "bottom-rear": [
+        2.49859,
+        51.71214,
+        51.76671,
+        158.63253
+      ]
+    }
+  },
+  "30.0": {
+    "top_locked_z": 23.49285888671875,
+    "top_pressed_z": 20.791173934936523,
+    "bottom_z": 3.6871395111083984,
+    "collision_volumes_by_site": {
+      "bottom-front": [
+        0.0,
+        15.4254,
+        15.4254,
+        0.81121
+      ],
+      "bottom-middle": [
+        0.0,
+        15.42538,
+        15.42538,
+        10.91909
+      ],
+      "bottom-rear": [
+        0.0,
+        15.42541,
+        15.42541,
+        19.75623
+      ]
+    }
+  },
+  "32.0": {
+    "top_locked_z": 22.634912490844727,
+    "top_pressed_z": 19.933135986328125,
+    "bottom_z": 4.545085906982422,
+    "collision_volumes_by_site": {
+      "bottom-front": [
+        0.0,
+        1.31411,
+        1.31411,
+        0.0
+      ],
+      "bottom-middle": [
+        0.0,
+        1.3141,
+        1.3141,
+        0.0
+      ],
+      "bottom-rear": [
+        0.0,
+        1.31411,
+        1.31411,
+        0.0
+      ]
+    }
+  },
+  "33.0": {
+    "top_locked_z": 21.99910545349121,
+    "top_pressed_z": 19.297290802001953,
+    "bottom_z": 5.1808929443359375,
+    "collision_volumes_by_site": {
+      "bottom-front": [
+        0.0,
+        0.0202,
+        0.0202,
+        0.0
+      ],
+      "bottom-middle": [
+        0.0,
+        0.0202,
+        0.0202,
+        0.0
+      ],
+      "bottom-rear": [
+        0.0,
+        0.0202,
+        0.0202,
+        0.0
+      ]
+    }
+  },
+  "34.0": {
+    "top_locked_z": 21.146055221557617,
+    "top_pressed_z": 18.44422721862793,
+    "bottom_z": 6.033945083618164,
+    "collision_volumes_by_site": {
+      "bottom-front": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottom-middle": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottom-rear": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "paired": {
+    "(-1.7, 34.0, 2.3, 32.0)": {
+      "fingertip_to_fingertip_max_overlap_mm3": 0.0,
+      "finger_to_fixed_volumes_mm3": {
+        "bottom-front": [
+          0.0,
+          0.576536,
+          0.576536,
+          0.0
+        ],
+        "bottom-middle": [
+          0.0,
+          0.576534,
+          0.576534,
+          0.0
+        ],
+        "bottom-rear": [
+          0.0,
+          0.57654,
+          0.57654,
+          0.0
+        ]
+      }
+    },
+    "(-1.7, 34.5, 2.3, 32.0)": {
+      "fingertip_to_fingertip_max_overlap_mm3": 0.09796361455315224,
+      "finger_to_fixed_volumes_mm3": {
+        "bottom-front": [
+          0.0,
+          0.242182,
+          0.240585,
+          0.0
+        ],
+        "bottom-middle": [
+          0.0,
+          0.242183,
+          0.240587,
+          0.0
+        ],
+        "bottom-rear": [
+          0.0,
+          0.242185,
+          0.240589,
+          0.0
+        ]
+      }
+    },
+    "(0.0, 34.0, 2.7, 32.0)": {
+      "fingertip_to_fingertip_max_overlap_mm3": 0.0,
+      "finger_to_fixed_volumes_mm3": {
+        "bottom-front": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bottom-middle": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bottom-rear": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

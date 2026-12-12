@@ -1,0 +1,2843 @@
+{
+  "description": "Unloaded rigid static seating of a non-clamping, positively captured lower handle. Closure means inward metal-stack translation relative to stationary receiver/key, no torque, deformation, strength or life prediction.",
+  "input_sha256": {
+    "assembly-study/parts/assembled-04.stl": "339923301e0b5a525255d817a2e8989c3c8d23a276f83c3cc3d6a42dee27ae0d",
+    "design-c/joints/lower-assembly.json": "a929c43cb72985358db654601949dcae3e858ff9305faa5b6aebcae9e5b92949"
+  },
+  "params": {
+    "local_pad_extent_x_mm": [
+      -6.0,
+      6.0
+    ],
+    "local_pad_abs_y_mm": [
+      4.2,
+      6.6
+    ],
+    "local_pad_z_mm": [
+      10.0,
+      11.04
+    ],
+    "key_tip_unmodified_z_mm": 10.9
+  },
+  "geometry_audit": {
+    "reopened_faces": 181066,
+    "reopened_watertight": true,
+    "reopened_single_solid": true,
+    "source_volume_mm3": 91431.48042396545,
+    "ideal_added_mm3": 53.675505372535554,
+    "ideal_source_removed_mm3": -4.1756927408177866e-11,
+    "reopened_source_removed_mm3": 9.746141638669497e-05,
+    "reopened_source_added_mm3": 53.67585909117179,
+    "reopened_ideal_symmetric_difference_mm3": 0.00048439604071496244
+  },
+  "sites": {
+    "bottom-front": {
+      "source_overlap_mm3_per_pad": [
+        21.221840463674894,
+        21.221833344037666
+      ],
+      "added_material_mm3": 17.4603261922872,
+      "pad_key_insertion_sweep_overlap_mm3": 0.0,
+      "pad_to_swept_key_lateral_gap_per_side_mm": 0.5,
+      "reopened_handle_installed_adapter_overlap_mm3": 0.0,
+      "pad_shell_overlap_mm3": 0.0,
+      "nominal_radial_approach_to_first_contact_mm": 0.6600000000000019,
+      "key_tip_recess_at_lands_mm": 0.1399999999999988,
+      "proposed_shorter_key_tip_recess_mm": 0.4599999999999991,
+      "checks": [
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.478641547607436e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.478641547607436e-05,
+          "after_0_01mm_intersection_mm3": 0.1503135197725562,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029873335708011
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.44,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.627538770229393e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.627538770229393e-05,
+          "after_0_01mm_intersection_mm3": 0.15031500874482648,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029873335712418
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.3111269837220809,
+            0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.6066941986160195e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.6066941986160195e-05,
+          "after_0_01mm_intersection_mm3": 0.15247510263362807,
+          "planar_support_mm2_per_side": [
+            5.279498659548072,
+            9.970771612445791
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.24590356916419
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            2.694222958124177e-17,
+            0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.5213112180195114e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.5213112180195114e-05,
+          "after_0_01mm_intersection_mm3": 0.15465116830191875,
+          "planar_support_mm2_per_side": [
+            4.425332089388577,
+            11.04261801788295
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.463595518973854
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.31112698372208086,
+            0.3111269837220809
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.3930953313598754e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.3930953313598754e-05,
+          "after_0_01mm_intersection_mm3": 0.15247296664221596,
+          "planar_support_mm2_per_side": [
+            5.279498659548068,
+            9.970771612445795
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245903568890236
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.44,
+            5.388445916248354e-17
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.329744291929402e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.329744291929402e-05,
+          "after_0_01mm_intersection_mm3": 0.15031203080006972,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.02987333571504
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.311126983722081,
+            -0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.3930953330654692e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.3930953330654692e-05,
+          "after_0_01mm_intersection_mm3": 0.1524729666422154,
+          "planar_support_mm2_per_side": [
+            9.970771612445787,
+            5.2794986595480715
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245903568888474
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -8.08266887437253e-17,
+            -0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.5213112097407272e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.5213112097407272e-05,
+          "after_0_01mm_intersection_mm3": 0.15465116830187087,
+          "planar_support_mm2_per_side": [
+            11.04261801788294,
+            4.425332089388578
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.463595518977346
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.31112698372208086,
+            -0.311126983722081
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.6066941942580553e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.6066941942580553e-05,
+          "after_0_01mm_intersection_mm3": 0.15247510263355343,
+          "planar_support_mm2_per_side": [
+            9.970771612445795,
+            5.279498659548064
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245903569161085
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            1.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.817044344890155e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.817044344890155e-05,
+          "after_0_01mm_intersection_mm3": 0.15031690380055637,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029873335710747
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.8476467047399877e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.8476467047399877e-05,
+          "after_0_01mm_intersection_mm3": 0.16166604443484303,
+          "planar_support_mm2_per_side": [
+            2.8125165629771214,
+            13.35651324804852
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164756796779564
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            6.123233995736766e-17,
+            1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.702630569872755e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.702630569872755e-05,
+          "after_0_01mm_intersection_mm3": 0.17307097164527577,
+          "planar_support_mm2_per_side": [
+            1.3366353136159688,
+            15.972472377686268
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 17.305394533957703
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.33496224236017e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.33496224236017e-05,
+          "after_0_01mm_intersection_mm3": 0.16166089733225145,
+          "planar_support_mm2_per_side": [
+            2.81251656297712,
+            13.35651324804853
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164754770982782
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -1.0,
+            1.2246467991473532e-16
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.140680142624565e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.140680142624565e-05,
+          "after_0_01mm_intersection_mm3": 0.15031013574431062,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632272
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029872894288436
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.7071067811865477,
+            -0.7071067811865474
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.3349622311939007e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.3349622311939007e-05,
+          "after_0_01mm_intersection_mm3": 0.16166089733233205,
+          "planar_support_mm2_per_side": [
+            13.356513248048525,
+            2.8125165629771254
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.16475477100201
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -1.8369701987210297e-16,
+            -1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.7026305755129995e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.7026305755129995e-05,
+          "after_0_01mm_intersection_mm3": 0.17307097164522792,
+          "planar_support_mm2_per_side": [
+            15.972472377686266,
+            1.3366353136159697
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 17.30539453394728
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.7071067811865474,
+            -0.7071067811865477
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.847646701770678e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.847646701770678e-05,
+          "after_0_01mm_intersection_mm3": 0.16166604443478477,
+          "planar_support_mm2_per_side": [
+            13.356513248048532,
+            2.8125165629771205
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164756796776704
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.092563852074951e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.092563852074951e-05,
+          "after_0_01mm_intersection_mm3": 0.2127227108763338,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270178523781304
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.44,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.303282233583962e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.303282233583962e-05,
+          "after_0_01mm_intersection_mm3": 0.21272481806003993,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270178523770408
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.3111269837220809,
+            0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.2616176166953822e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.2616176166953822e-05,
+          "after_0_01mm_intersection_mm3": 0.21462726281695443,
+          "planar_support_mm2_per_side": [
+            8.071272004464136,
+            13.394547151879191
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.46046466407875
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            2.694222958124177e-17,
+            0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.1302301114682742e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.1302301114682742e-05,
+          "after_0_01mm_intersection_mm3": 0.21653869039245116,
+          "planar_support_mm2_per_side": [
+            7.071008492243078,
+            14.586078995062593
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651738809133647
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.31112698372208086,
+            0.3111269837220809
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.9615011313507552e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.9615011313507552e-05,
+          "after_0_01mm_intersection_mm3": 0.21462425614913233,
+          "planar_support_mm2_per_side": [
+            8.071272004464129,
+            13.394547151879197
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.46046411378188
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.44,
+            5.388445916248354e-17
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.8821741119614146e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.882174111981006e-05,
+          "after_0_01mm_intersection_mm3": 0.21272060369220006,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270178195108045
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.311126983722081,
+            -0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.9615011458296244e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.9615011458296244e-05,
+          "after_0_01mm_intersection_mm3": 0.21462425614928127,
+          "planar_support_mm2_per_side": [
+            13.394547151879191,
+            8.071272004464134
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460464113782294
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -8.08266887437253e-17,
+            -0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.1302301142989126e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.1302301193496468e-05,
+          "after_0_01mm_intersection_mm3": 0.21653869039238993,
+          "planar_support_mm2_per_side": [
+            14.586078995062593,
+            7.071008492243078
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651738809124694
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.31112698372208086,
+            -0.311126983722081
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.2616176156150967e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.2616176156150967e-05,
+          "after_0_01mm_intersection_mm3": 0.21462726281712413,
+          "planar_support_mm2_per_side": [
+            13.3945471518792,
+            8.071272004464127
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460464664096797
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            1.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.5714692805047514e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.5714692805047514e-05,
+          "after_0_01mm_intersection_mm3": 0.21272749993062146,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.27017852378164
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.526437656048869e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.526437656048869e-05,
+          "after_0_01mm_intersection_mm3": 0.22105913474771693,
+          "planar_support_mm2_per_side": [
+            5.130354190144568,
+            16.977684678183756
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103387037115642
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            6.123233995736766e-17,
+            1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.179336543499913e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.179336543499913e-05,
+          "after_0_01mm_intersection_mm3": 0.22135295033325456,
+          "planar_support_mm2_per_side": [
+            3.237920980265721,
+            18.899119558610764
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.133115696781953
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.8306744961458268e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.8306744961458268e-05,
+          "after_0_01mm_intersection_mm3": 0.22105209669558146,
+          "planar_support_mm2_per_side": [
+            5.130354190144566,
+            16.97768467818377
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103378995062002
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -1.0,
+            1.2246467991473532e-16
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.618954051372291e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.618954051372291e-05,
+          "after_0_01mm_intersection_mm3": 0.21271792182164456,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270173228113084
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.7071067811865477,
+            -0.7071067811865474
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.8306744912229648e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.8306744912229648e-05,
+          "after_0_01mm_intersection_mm3": 0.22105209669558173,
+          "planar_support_mm2_per_side": [
+            16.977684678183753,
+            5.130354190144572
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10337899506695
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -1.8369701987210297e-16,
+            -1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.179336532969283e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.179336532969283e-05,
+          "after_0_01mm_intersection_mm3": 0.2213529503332454,
+          "planar_support_mm2_per_side": [
+            18.899119558610757,
+            3.2379209802657214
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.13311569679157
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.7071067811865474,
+            -0.7071067811865477
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.52643764342152e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.52643764342152e-05,
+          "after_0_01mm_intersection_mm3": 0.2210591347476646,
+          "planar_support_mm2_per_side": [
+            16.97768467818376,
+            5.1303541901445655
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10338703712304
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.092563852074951e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.092563852074951e-05,
+          "after_0_01mm_intersection_mm3": 0.2127227108763338,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270178523781304
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.44,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.303282233583962e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.303282233583962e-05,
+          "after_0_01mm_intersection_mm3": 0.21272481806003482,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270178523769896
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.3111269837220809,
+            0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.2616176166953822e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.2616176166953822e-05,
+          "after_0_01mm_intersection_mm3": 0.21462726281694594,
+          "planar_support_mm2_per_side": [
+            8.071272004464136,
+            13.394547151879191
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.4604646640779
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            2.694222958124177e-17,
+            0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.1302301114682742e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.1302301114682742e-05,
+          "after_0_01mm_intersection_mm3": 0.21653869039245116,
+          "planar_support_mm2_per_side": [
+            7.071008492243078,
+            14.586078995062593
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651738809133647
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.31112698372208086,
+            0.3111269837220809
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.9615011313507552e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.9615011313507552e-05,
+          "after_0_01mm_intersection_mm3": 0.2146242561491178,
+          "planar_support_mm2_per_side": [
+            8.071272004464129,
+            13.394547151879197
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.46046411378043
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.44,
+            5.388445916248354e-17
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.882174111981006e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.882174111981006e-05,
+          "after_0_01mm_intersection_mm3": 0.2127206036921776,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.27017819510578
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.311126983722081,
+            -0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.9615011458296244e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.9615011458296244e-05,
+          "after_0_01mm_intersection_mm3": 0.21462425614930014,
+          "planar_support_mm2_per_side": [
+            13.394547151879191,
+            8.071272004464134
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460464113784184
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -8.08266887437253e-17,
+            -0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.1302301142989126e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.1302301193534198e-05,
+          "after_0_01mm_intersection_mm3": 0.21653869039238993,
+          "planar_support_mm2_per_side": [
+            14.586078995062593,
+            7.071008492243078
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651738809124694
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.31112698372208086,
+            -0.311126983722081
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.2616176156150967e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.2616176156150967e-05,
+          "after_0_01mm_intersection_mm3": 0.2146272628170961,
+          "planar_support_mm2_per_side": [
+            13.3945471518792,
+            8.071272004464127
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460464664093994
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            1.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.5714692805047514e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.5714692805047514e-05,
+          "after_0_01mm_intersection_mm3": 0.21272749993062146,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.27017852378164
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.526437656048869e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.526437656048869e-05,
+          "after_0_01mm_intersection_mm3": 0.22105913474772224,
+          "planar_support_mm2_per_side": [
+            5.130354190144568,
+            16.977684678183756
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10338703711617
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            6.123233995736766e-17,
+            1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.179336543499913e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.179336543499913e-05,
+          "after_0_01mm_intersection_mm3": 0.22135295033325494,
+          "planar_support_mm2_per_side": [
+            3.237920980265721,
+            18.899119558610764
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.133115696781992
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.8306744961458268e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.8306744961458268e-05,
+          "after_0_01mm_intersection_mm3": 0.22105209669558146,
+          "planar_support_mm2_per_side": [
+            5.130354190144566,
+            16.97768467818377
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103378995062002
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -1.0,
+            1.2246467991473532e-16
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.618954051372291e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.618954051372291e-05,
+          "after_0_01mm_intersection_mm3": 0.21271792182164456,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270173228113084
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.7071067811865477,
+            -0.7071067811865474
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.8306744912229648e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.8306744912229648e-05,
+          "after_0_01mm_intersection_mm3": 0.22105209669558398,
+          "planar_support_mm2_per_side": [
+            16.977684678183753,
+            5.130354190144572
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103378995067175
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -1.8369701987210297e-16,
+            -1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.179336532969283e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.1793365278612597e-05,
+          "after_0_01mm_intersection_mm3": 0.2213529503332527,
+          "planar_support_mm2_per_side": [
+            18.899119558610757,
+            3.2379209802657214
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.1331156967923
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.7071067811865474,
+            -0.7071067811865477
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.52643764342152e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.52643764342152e-05,
+          "after_0_01mm_intersection_mm3": 0.2210591347476646,
+          "planar_support_mm2_per_side": [
+            16.97768467818376,
+            5.1303541901445655
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10338703712304
+        }
+      ]
+    },
+    "bottom-middle": {
+      "source_overlap_mm3_per_pad": [
+        20.911021035432114,
+        20.911001427742786
+      ],
+      "added_material_mm3": 18.081977536824862,
+      "pad_key_insertion_sweep_overlap_mm3": 0.0,
+      "pad_to_swept_key_lateral_gap_per_side_mm": 0.5,
+      "reopened_handle_installed_adapter_overlap_mm3": 0.0,
+      "pad_shell_overlap_mm3": 0.0,
+      "nominal_radial_approach_to_first_contact_mm": 0.6600000000000019,
+      "key_tip_recess_at_lands_mm": 0.1399999999999988,
+      "proposed_shorter_key_tip_recess_mm": 0.4599999999999991,
+      "checks": [
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.9708682134937093e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.9708682134937093e-05,
+          "after_0_01mm_intersection_mm3": 0.15031838174445866,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029867306232372
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.44,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.69664571092639e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.696645713538438e-05,
+          "after_0_01mm_intersection_mm3": 0.15031548428524752,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029851782813823
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.3111269837220809,
+            0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.8061208854845377e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.8061208854845377e-05,
+          "after_0_01mm_intersection_mm3": 0.15247688823153208,
+          "planar_support_mm2_per_side": [
+            5.279498659548072,
+            9.970771612445791
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245882702267723
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            2.694222958124177e-17,
+            0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.034845159392548e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.034845159392548e-05,
+          "after_0_01mm_intersection_mm3": 0.15465617057729902,
+          "planar_support_mm2_per_side": [
+            4.425332089388577,
+            11.04261801788295
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.46358221257051
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.31112698372208086,
+            0.3111269837220809
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.204535525478522e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.204535525478522e-05,
+          "after_0_01mm_intersection_mm3": 0.15248104475412735,
+          "planar_support_mm2_per_side": [
+            5.279498659548068,
+            9.970771612445795
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245899939887256
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.44,
+            5.388445916248354e-17
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.2551486848868685e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.2551486848868685e-05,
+          "after_0_01mm_intersection_mm3": 0.15032127920340085,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029872771655198
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.311126983722081,
+            -0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.2045355253344957e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.2045355253344957e-05,
+          "after_0_01mm_intersection_mm3": 0.15248104475406457,
+          "planar_support_mm2_per_side": [
+            9.970771612445787,
+            5.2794986595480715
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245899939881122
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -8.08266887437253e-17,
+            -0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.0348451508515237e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.0348451508515237e-05,
+          "after_0_01mm_intersection_mm3": 0.154656170577311,
+          "planar_support_mm2_per_side": [
+            11.04261801788294,
+            4.425332089388578
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.463582212580246
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.31112698372208086,
+            -0.311126983722081
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.806120881315369e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.806120881315369e-05,
+          "after_0_01mm_intersection_mm3": 0.1524768882314552,
+          "planar_support_mm2_per_side": [
+            9.970771612445795,
+            5.279498659548064
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245882702264204
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            1.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.368723526549891e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.368723526549891e-05,
+          "after_0_01mm_intersection_mm3": 0.15031179661015448,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029810937488898
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.6855101817648697e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.6855101817648697e-05,
+          "after_0_01mm_intersection_mm3": 0.16166369198533387,
+          "planar_support_mm2_per_side": [
+            2.8125165629771214,
+            13.35651324804852
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164683688351623
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            6.123233995736766e-17,
+            1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.3019805015583837e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.3019805015583837e-05,
+          "after_0_01mm_intersection_mm3": 0.17307656971912605,
+          "planar_support_mm2_per_side": [
+            1.3366353136159688,
+            15.972472377686268
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 17.305354991411043
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.617536792087678e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.617536792087678e-05,
+          "after_0_01mm_intersection_mm3": 0.16167370796606031,
+          "planar_support_mm2_per_side": [
+            2.81251656297712,
+            13.35651324804853
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164753259813942
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -1.0,
+            1.2246467991473532e-16
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.6233521441831592e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.6233521441831592e-05,
+          "after_0_01mm_intersection_mm3": 0.15032496687857433,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632272
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029873335713251
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.7071067811865477,
+            -0.7071067811865474
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.617533630035722e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.617533630035722e-05,
+          "after_0_01mm_intersection_mm3": 0.161673707966113,
+          "planar_support_mm2_per_side": [
+            13.356513248048525,
+            2.8125165629771254
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.16475326298126
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -1.8369701987210297e-16,
+            -1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.3019805080067697e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.3019805080067697e-05,
+          "after_0_01mm_intersection_mm3": 0.1730765697191573,
+          "planar_support_mm2_per_side": [
+            15.972472377686266,
+            1.3366353136159697
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 17.30535499140772
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.7071067811865474,
+            -0.7071067811865477
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.6855101740468664e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.6855101740468664e-05,
+          "after_0_01mm_intersection_mm3": 0.16166369198526434,
+          "planar_support_mm2_per_side": [
+            13.356513248048532,
+            2.8125165629771205
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164683688352387
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.8090733371268343e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.8090733371268343e-05,
+          "after_0_01mm_intersection_mm3": 0.2127295915070497,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270150077367845
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.44,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.4358281804735793e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.4358281804735793e-05,
+          "after_0_01mm_intersection_mm3": 0.2127254910418363,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270113276003155
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.3111269837220809,
+            0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.5721011870928506e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.5721011870928506e-05,
+          "after_0_01mm_intersection_mm3": 0.21462977626328814,
+          "planar_support_mm2_per_side": [
+            8.071272004464136,
+            13.394547151879191
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.46040552514172
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            2.694222958124177e-17,
+            0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.8696390871373948e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.8696390871373948e-05,
+          "after_0_01mm_intersection_mm3": 0.21654569445299646,
+          "planar_support_mm2_per_side": [
+            7.071008492243078,
+            14.586078995062593
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651699806212505
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.31112698372208086,
+            0.3111269837220809
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.1150569508420794e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.1150569508420794e-05,
+          "after_0_01mm_intersection_mm3": 0.21463562707466222,
+          "planar_support_mm2_per_side": [
+            8.071272004464129,
+            13.394547151879197
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.46044765051538
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.44,
+            5.388445916248354e-17
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.1993005499978365e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.1993005499978365e-05,
+          "after_0_01mm_intersection_mm3": 0.21273369197200795,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.2701698966508
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.311126983722081,
+            -0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.115056956448572e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.115056956448572e-05,
+          "after_0_01mm_intersection_mm3": 0.21463562707471504,
+          "planar_support_mm2_per_side": [
+            13.394547151879191,
+            8.071272004464134
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460447650515054
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -8.08266887437253e-17,
+            -0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.8696390899096652e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.8696390899096652e-05,
+          "after_0_01mm_intersection_mm3": 0.2165456944530977,
+          "planar_support_mm2_per_side": [
+            14.586078995062593,
+            7.071008492243078
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651699806219863
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.31112698372208086,
+            -0.311126983722081
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.5721011900870632e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.5721011900870632e-05,
+          "after_0_01mm_intersection_mm3": 0.21462977626325644,
+          "planar_support_mm2_per_side": [
+            13.3945471518792,
+            8.071272004464127
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460405525135556
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            1.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.9914009881496862e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.9914009881496862e-05,
+          "after_0_01mm_intersection_mm3": 0.21272027226788895,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270035825800743
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.3447526309087147e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.3447526309087147e-05,
+          "after_0_01mm_intersection_mm3": 0.2210559180520325,
+          "planar_support_mm2_per_side": [
+            5.130354190144568,
+            16.977684678183756
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103247052572343
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            6.123233995736766e-17,
+            1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.9739750960278358e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.9739750960278358e-05,
+          "after_0_01mm_intersection_mm3": 0.2213601101138802,
+          "planar_support_mm2_per_side": [
+            3.237920980265721,
+            18.899119558610764
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.133037036291995
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.5889571036217255e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.5889571036217255e-05,
+          "after_0_01mm_intersection_mm3": 0.22106961371737197,
+          "planar_support_mm2_per_side": [
+            5.130354190144566,
+            16.97768467818377
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103372414633572
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -1.0,
+            1.2246467991473532e-16
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.7129419681159796e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.7129419681159796e-05,
+          "after_0_01mm_intersection_mm3": 0.21273891074582998,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270178132614884
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.7071067811865477,
+            -0.7071067811865474
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.588957092569041e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.588957092569041e-05,
+          "after_0_01mm_intersection_mm3": 0.22106961371726133,
+          "planar_support_mm2_per_side": [
+            16.977684678183753,
+            5.130354190144572
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103372414633565
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -1.8369701987210297e-16,
+            -1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.973975096439771e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.973975096439771e-05,
+          "after_0_01mm_intersection_mm3": 0.22136011011391596,
+          "planar_support_mm2_per_side": [
+            18.899119558610757,
+            3.2379209802657214
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.133037036295153
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.7071067811865474,
+            -0.7071067811865477
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.344752628522786e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.344752628522786e-05,
+          "after_0_01mm_intersection_mm3": 0.2210559180519564,
+          "planar_support_mm2_per_side": [
+            16.97768467818376,
+            5.1303541901445655
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103247052567117
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.8090733371268343e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.8090733371268343e-05,
+          "after_0_01mm_intersection_mm3": 0.212729591507026,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270150077365475
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.44,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.4358281804735793e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.4358281804735793e-05,
+          "after_0_01mm_intersection_mm3": 0.21272549104181443,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270113276000966
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.3111269837220809,
+            0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.5721011870928506e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.5721011870928506e-05,
+          "after_0_01mm_intersection_mm3": 0.21462977626328117,
+          "planar_support_mm2_per_side": [
+            8.071272004464136,
+            13.394547151879191
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460405525141024
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            2.694222958124177e-17,
+            0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.8696390871373948e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.8696390871373948e-05,
+          "after_0_01mm_intersection_mm3": 0.21654569445299646,
+          "planar_support_mm2_per_side": [
+            7.071008492243078,
+            14.586078995062593
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651699806212505
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.31112698372208086,
+            0.3111269837220809
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.1150569508420794e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.1150569508420794e-05,
+          "after_0_01mm_intersection_mm3": 0.21463562707465766,
+          "planar_support_mm2_per_side": [
+            8.071272004464129,
+            13.394547151879197
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460447650514922
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.44,
+            5.388445916248354e-17
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.1993005499978365e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.1993005499978365e-05,
+          "after_0_01mm_intersection_mm3": 0.21273369197201195,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270169896651197
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.311126983722081,
+            -0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.115056956448572e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.115056956448572e-05,
+          "after_0_01mm_intersection_mm3": 0.21463562707472078,
+          "planar_support_mm2_per_side": [
+            13.394547151879191,
+            8.071272004464134
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.46044765051563
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -8.08266887437253e-17,
+            -0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.8696390899096652e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.8696390899096652e-05,
+          "after_0_01mm_intersection_mm3": 0.21654569445309976,
+          "planar_support_mm2_per_side": [
+            14.586078995062593,
+            7.071008492243078
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651699806220066
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.31112698372208086,
+            -0.311126983722081
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.5721011900870632e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.5721011900870632e-05,
+          "after_0_01mm_intersection_mm3": 0.21462977626325955,
+          "planar_support_mm2_per_side": [
+            13.3945471518792,
+            8.071272004464127
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460405525135865
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            1.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 1.991400988147347e-05,
+          "continuous_open_to_seated_intersection_mm3": 1.991400988147347e-05,
+          "after_0_01mm_intersection_mm3": 0.21272027226788895,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270035825800747
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.3447526292981188e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.3447526292981188e-05,
+          "after_0_01mm_intersection_mm3": 0.2210559180520355,
+          "planar_support_mm2_per_side": [
+            5.130354190144568,
+            16.977684678183756
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10324705257425
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            6.123233995736766e-17,
+            1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.9739750960278358e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.9739750960278358e-05,
+          "after_0_01mm_intersection_mm3": 0.2213601101138853,
+          "planar_support_mm2_per_side": [
+            3.237920980265721,
+            18.899119558610764
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.133037036292503
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.5889571036217255e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.5889571036217255e-05,
+          "after_0_01mm_intersection_mm3": 0.22106961371728048,
+          "planar_support_mm2_per_side": [
+            5.130354190144566,
+            16.97768467818377
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103372414624424
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -1.0,
+            1.2246467991473532e-16
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.7129419681159796e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.7129419681159796e-05,
+          "after_0_01mm_intersection_mm3": 0.21273891074582998,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270178132614884
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.7071067811865477,
+            -0.7071067811865474
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.588957092569041e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.588957092569041e-05,
+          "after_0_01mm_intersection_mm3": 0.2210696137172585,
+          "planar_support_mm2_per_side": [
+            16.977684678183753,
+            5.130354190144572
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10337241463328
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -1.8369701987210297e-16,
+            -1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.973975096439771e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.973975096439771e-05,
+          "after_0_01mm_intersection_mm3": 0.2213601101139059,
+          "planar_support_mm2_per_side": [
+            18.899119558610757,
+            3.2379209802657214
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.13303703629415
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.7071067811865474,
+            -0.7071067811865477
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.3447526346522673e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.3447526346522673e-05,
+          "after_0_01mm_intersection_mm3": 0.2210559180519564,
+          "planar_support_mm2_per_side": [
+            16.97768467818376,
+            5.1303541901445655
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103247052560988
+        }
+      ]
+    },
+    "bottom-rear": {
+      "source_overlap_mm3_per_pad": [
+        21.201470688277144,
+        20.569327668308212
+      ],
+      "added_material_mm3": 18.133201643414004,
+      "pad_key_insertion_sweep_overlap_mm3": 0.0,
+      "pad_to_swept_key_lateral_gap_per_side_mm": 0.5,
+      "reopened_handle_installed_adapter_overlap_mm3": 0.0,
+      "pad_shell_overlap_mm3": 0.0,
+      "nominal_radial_approach_to_first_contact_mm": 0.6600000000000019,
+      "key_tip_recess_at_lands_mm": 0.1399999999999988,
+      "proposed_shorter_key_tip_recess_mm": 0.4599999999999991,
+      "checks": [
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.242532917437242e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.242532917437242e-05,
+          "after_0_01mm_intersection_mm3": 0.15033114066683606,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029871533766167
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.44,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.371308853948195e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.371308853948195e-05,
+          "after_0_01mm_intersection_mm3": 0.15033242842625433,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029871533771486
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.3111269837220809,
+            0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.381506312868891e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.381506312868891e-05,
+          "after_0_01mm_intersection_mm3": 0.1524928345391852,
+          "planar_support_mm2_per_side": [
+            5.279498659548072,
+            9.970771612445791
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245901947605649
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            2.694222958124177e-17,
+            0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.336103858497454e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.336103858497454e-05,
+          "after_0_01mm_intersection_mm3": 0.15466930086253122,
+          "planar_support_mm2_per_side": [
+            4.425332089388577,
+            11.04261801788295
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.463593982394624
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.31112698372208086,
+            0.3111269837220809
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.1967719797840913e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.1967719797840913e-05,
+          "after_0_01mm_intersection_mm3": 0.15249098719629747,
+          "planar_support_mm2_per_side": [
+            5.279498659548068,
+            9.970771612445795
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245901947649962
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.44,
+            5.388445916248354e-17
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.113756975868097e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.113756975868097e-05,
+          "after_0_01mm_intersection_mm3": 0.15032985290774295,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.029871533798428
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.311126983722081,
+            -0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.1967719088063814e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.1967719088063814e-05,
+          "after_0_01mm_intersection_mm3": 0.15249098386491833,
+          "planar_support_mm2_per_side": [
+            9.970771612445787,
+            5.2794986595480715
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.245901614583026
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -8.08266887437253e-17,
+            -0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.336103748698102e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.336103748698102e-05,
+          "after_0_01mm_intersection_mm3": 0.15466929611647529,
+          "planar_support_mm2_per_side": [
+            11.04261801788294,
+            4.425332089388578
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.463593507898832
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.31112698372208086,
+            -0.311126983722081
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.381506237510859e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.381506237510859e-05,
+          "after_0_01mm_intersection_mm3": 0.1524928312078113,
+          "planar_support_mm2_per_side": [
+            9.970771612445795,
+            5.279498659548064
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.24590161454362
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            1.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.535205493268832e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.535205493268832e-05,
+          "after_0_01mm_intersection_mm3": 0.15033406739265578,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632274
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.02987153377231
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.709949211097172e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.709949211097172e-05,
+          "after_0_01mm_intersection_mm3": 0.16168465411416802,
+          "planar_support_mm2_per_side": [
+            2.8125165629771214,
+            13.35651324804852
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164755462205704
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            6.123233995736766e-17,
+            1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.733452278625391e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.733452278625391e-05,
+          "after_0_01mm_intersection_mm3": 0.17309127056556042,
+          "planar_support_mm2_per_side": [
+            1.3366353136159688,
+            15.972472377686268
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 17.305393604277416
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.2647945710295855e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.2647945710295855e-05,
+          "after_0_01mm_intersection_mm3": 0.16168020256773463,
+          "planar_support_mm2_per_side": [
+            2.81251656297712,
+            13.35651324804853
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164755462202436
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -1.0,
+            1.2246467991473532e-16
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 2.9498603222465344e-05,
+          "continuous_open_to_seated_intersection_mm3": 2.9498603222465344e-05,
+          "after_0_01mm_intersection_mm3": 0.15032821394127616,
+          "planar_support_mm2_per_side": [
+            7.517143671632271,
+            7.517143671632272
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 15.02987153380537
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -0.7071067811865477,
+            -0.7071067811865474
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.2647944176493114e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.2647944176493114e-05,
+          "after_0_01mm_intersection_mm3": 0.16168019473047004,
+          "planar_support_mm2_per_side": [
+            13.356513248048525,
+            2.8125165629771254
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164754678629357
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            -1.8369701987210297e-16,
+            -1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.733452028780652e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.733452028780652e-05,
+          "after_0_01mm_intersection_mm3": 0.17309125888011703,
+          "planar_support_mm2_per_side": [
+            15.972472377686266,
+            1.3366353136159697
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 17.30539243598292
+        },
+        {
+          "od_mm": 11.3,
+          "id_mm": 4.48,
+          "thickness_mm": 1.3,
+          "offset_xy_mm": [
+            0.7071067811865474,
+            -0.7071067811865477
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 3.709949039498417e-05,
+          "continuous_open_to_seated_intersection_mm3": 3.709949039498417e-05,
+          "after_0_01mm_intersection_mm3": 0.16168464627680723,
+          "planar_support_mm2_per_side": [
+            13.356513248048532,
+            2.8125165629771205
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 16.164754678641224
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.5888114958841496e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.5888114958841496e-05,
+          "after_0_01mm_intersection_mm3": 0.21274765292349584,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.2701764808537
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.44,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.771054375294823e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.771054375294823e-05,
+          "after_0_01mm_intersection_mm3": 0.21274947535224462,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270176480849166
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.3111269837220809,
+            0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.7598817474579633e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.7598817474579633e-05,
+          "after_0_01mm_intersection_mm3": 0.21465222659970742,
+          "planar_support_mm2_per_side": [
+            8.071272004464136,
+            13.394547151879191
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460462778223285
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            2.694222958124177e-17,
+            0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.67112909382094e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.67112909382094e-05,
+          "after_0_01mm_intersection_mm3": 0.2165640825295443,
+          "planar_support_mm2_per_side": [
+            7.071008492243078,
+            14.586078995062593
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651737123860606
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.31112698372208086,
+            0.3111269837220809
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.49984568520595e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.49984568520595e-05,
+          "after_0_01mm_intersection_mm3": 0.2146496262397921,
+          "planar_support_mm2_per_side": [
+            8.071272004464129,
+            13.394547151879197
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460462778294005
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.44,
+            5.388445916248354e-17
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.4065686050709364e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.4065686050709364e-05,
+          "after_0_01mm_intersection_mm3": 0.21274583049526466,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270176480921396
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.311126983722081,
+            -0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.499845634583107e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.499845634583107e-05,
+          "after_0_01mm_intersection_mm3": 0.21464962331022105,
+          "planar_support_mm2_per_side": [
+            13.394547151879191,
+            8.071272004464134
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.46046248538752
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -8.08266887437253e-17,
+            -0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.6711290101166546e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.6711290101166546e-05,
+          "after_0_01mm_intersection_mm3": 0.21656407836753716,
+          "planar_support_mm2_per_side": [
+            14.586078995062593,
+            7.071008492243078
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.6517367077436
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.31112698372208086,
+            -0.311126983722081
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.7598816683939816e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.7598816683939816e-05,
+          "after_0_01mm_intersection_mm3": 0.21465222367015566,
+          "planar_support_mm2_per_side": [
+            13.3945471518792,
+            8.071272004464127
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.46046248534717
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            1.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 5.002999841027526e-05,
+          "continuous_open_to_seated_intersection_mm3": 5.002999841027526e-05,
+          "after_0_01mm_intersection_mm3": 0.21275179480696813,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270176480855785
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 5.072915422945516e-05,
+          "continuous_open_to_seated_intersection_mm3": 5.072915422945516e-05,
+          "after_0_01mm_intersection_mm3": 0.22108458306323603,
+          "planar_support_mm2_per_side": [
+            5.130354190144568,
+            16.977684678183756
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103385390900655
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            6.123233995736766e-17,
+            1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.774981428740779e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.774981428740779e-05,
+          "after_0_01mm_intersection_mm3": 0.22137891127775283,
+          "planar_support_mm2_per_side": [
+            3.237920980265721,
+            18.899119558610764
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.13311614634654
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.4642192517409265e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.4642192517409265e-05,
+          "after_0_01mm_intersection_mm3": 0.22107849610156818,
+          "planar_support_mm2_per_side": [
+            5.130354190144566,
+            16.97768467818377
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10338539090508
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -1.0,
+            1.2246467991473532e-16
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.1746231525571416e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.1746231525571416e-05,
+          "after_0_01mm_intersection_mm3": 0.21274351104069852,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270176480917296
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -0.7071067811865477,
+            -0.7071067811865474
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.464219125106708e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.464219125106708e-05,
+          "after_0_01mm_intersection_mm3": 0.22107848930066004,
+          "planar_support_mm2_per_side": [
+            16.977684678183753,
+            5.130354190144572
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.103384710940897
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            -1.8369701987210297e-16,
+            -1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.7749812224331046e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.7749812224331046e-05,
+          "after_0_01mm_intersection_mm3": 0.22137890134518803,
+          "planar_support_mm2_per_side": [
+            18.899119558610757,
+            3.2379209802657214
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.13311515329637
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.3,
+          "thickness_mm": 1.6,
+          "offset_xy_mm": [
+            0.7071067811865474,
+            -0.7071067811865477
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 5.0729152666153416e-05,
+          "continuous_open_to_seated_intersection_mm3": 5.0729152666153416e-05,
+          "after_0_01mm_intersection_mm3": 0.22108457626211925,
+          "planar_support_mm2_per_side": [
+            16.97768467818376,
+            5.1303541901445655
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10338471094531
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.5888114958841496e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.5888114958841496e-05,
+          "after_0_01mm_intersection_mm3": 0.21274765292349584,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.2701764808537
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.44,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.771054375294823e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.771054375294823e-05,
+          "after_0_01mm_intersection_mm3": 0.2127494753522934,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270176480854047
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.3111269837220809,
+            0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.7598817474579633e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.7598817474579633e-05,
+          "after_0_01mm_intersection_mm3": 0.21465222659971323,
+          "planar_support_mm2_per_side": [
+            8.071272004464136,
+            13.394547151879191
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460462778223864
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            2.694222958124177e-17,
+            0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.67112909382094e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.67112909382094e-05,
+          "after_0_01mm_intersection_mm3": 0.2165640825295443,
+          "planar_support_mm2_per_side": [
+            7.071008492243078,
+            14.586078995062593
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.651737123860606
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.31112698372208086,
+            0.3111269837220809
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.49984568520595e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.49984568520595e-05,
+          "after_0_01mm_intersection_mm3": 0.21464962623977485,
+          "planar_support_mm2_per_side": [
+            8.071272004464129,
+            13.394547151879197
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.46046277829228
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.44,
+            5.388445916248354e-17
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.4065686050709364e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.4065686050709364e-05,
+          "after_0_01mm_intersection_mm3": 0.21274583049524676,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270176480919606
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.311126983722081,
+            -0.31112698372208086
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.499845634583107e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.499845634583107e-05,
+          "after_0_01mm_intersection_mm3": 0.2146496233102036,
+          "planar_support_mm2_per_side": [
+            13.394547151879191,
+            8.071272004464134
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460462485385776
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -8.08266887437253e-17,
+            -0.44
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.6711290101166546e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.6711290101166546e-05,
+          "after_0_01mm_intersection_mm3": 0.21656407836753716,
+          "planar_support_mm2_per_side": [
+            14.586078995062593,
+            7.071008492243078
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.6517367077436
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.31112698372208086,
+            -0.311126983722081
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.7598816683939816e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.7598816683939816e-05,
+          "after_0_01mm_intersection_mm3": 0.21465222367018133,
+          "planar_support_mm2_per_side": [
+            13.3945471518792,
+            8.071272004464127
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.460462485349737
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            1.0,
+            0.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 5.002999841027526e-05,
+          "continuous_open_to_seated_intersection_mm3": 5.002999841027526e-05,
+          "after_0_01mm_intersection_mm3": 0.21275179480696813,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.270176480855785
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.7071067811865476,
+            0.7071067811865475
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 5.072915422945516e-05,
+          "continuous_open_to_seated_intersection_mm3": 5.072915422945516e-05,
+          "after_0_01mm_intersection_mm3": 0.22108458306323586,
+          "planar_support_mm2_per_side": [
+            5.130354190144568,
+            16.977684678183756
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10338539090064
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            6.123233995736766e-17,
+            1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.774981428740779e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.774981428740779e-05,
+          "after_0_01mm_intersection_mm3": 0.2213789112777506,
+          "planar_support_mm2_per_side": [
+            3.237920980265721,
+            18.899119558610764
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.13311614634632
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.4642192517409265e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.4642192517409265e-05,
+          "after_0_01mm_intersection_mm3": 0.22107849610156818,
+          "planar_support_mm2_per_side": [
+            5.130354190144566,
+            16.97768467818377
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10338539090508
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -1.0,
+            1.2246467991473532e-16
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.1746231525571416e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.1746231525571416e-05,
+          "after_0_01mm_intersection_mm3": 0.21274351104069847,
+          "planar_support_mm2_per_side": [
+            10.637778485332664,
+            10.63777848533267
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 21.27017648091729
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -0.7071067811865477,
+            -0.7071067811865474
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.464219125106708e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.464219125106708e-05,
+          "after_0_01mm_intersection_mm3": 0.22107848930066026,
+          "planar_support_mm2_per_side": [
+            16.977684678183753,
+            5.130354190144572
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10338471094092
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            -1.8369701987210297e-16,
+            -1.0
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 4.7749812224331046e-05,
+          "continuous_open_to_seated_intersection_mm3": 4.7749812224331046e-05,
+          "after_0_01mm_intersection_mm3": 0.22137890134519744,
+          "planar_support_mm2_per_side": [
+            18.899119558610757,
+            3.2379209802657214
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.13311515329731
+        },
+        {
+          "od_mm": 12.0,
+          "id_mm": 4.48,
+          "thickness_mm": 1.9,
+          "offset_xy_mm": [
+            0.7071067811865474,
+            -0.7071067811865477
+          ],
+          "open_intersection_mm3": 0.0,
+          "seated_intersection_mm3": 5.0729152666153416e-05,
+          "continuous_open_to_seated_intersection_mm3": 5.0729152666153416e-05,
+          "after_0_01mm_intersection_mm3": 0.22108457626211925,
+          "planar_support_mm2_per_side": [
+            16.97768467818376,
+            5.1303541901445655
+          ],
+          "reopened_intersection_inferred_total_support_mm2": 22.10338471094531
+        }
+      ]
+    }
+  },
+  "output_sha256": {
+    "bottom-front-seated-witness.glb": "3c28df453d93e36789505911aa75206b5d48d93937d3c26b8e15058b5731683a",
+    "bottom-middle-seated-witness.glb": "565eca748407118aa081a754e7196c3f40fd751d5c29fb85cf1cfddf8b6d7818",
+    "bottom-rear-seated-witness.glb": "b6df491ec1178316dfb4fc7c2052ce7cae3a30fd841d813c0fe43f02b46807a8",
+    "original-handle-with-six-integral-lands-assembled-mm.stl": "cdc2326e732f3a370ee7000d1ff279c45bf077ef96c5b2515cba71511462dce4"
+  }
+}

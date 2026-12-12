@@ -1,0 +1,587 @@
+[
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": 0.0,
+    "two_lip_maxima_z_mm": [
+      10.891215206084322,
+      10.891212972650859
+    ],
+    "first_lip_to_stock_key_margin_mm": -0.008784793915678435,
+    "lower_lip_to_stock_key_margin_mm": -0.008787027349141496,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.3112129726508588,
+    "height_difference_between_lips_mm": 2.233433463061374e-06
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": -0.44,
+    "two_lip_maxima_z_mm": [
+      10.950743759416877,
+      10.731069136590236
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.0507437594168767,
+    "lower_lip_to_stock_key_margin_mm": -0.1689308634097646,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.1510691365902357,
+    "height_difference_between_lips_mm": 0.2196746228266413
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": 0.44,
+    "two_lip_maxima_z_mm": [
+      10.731070554598912,
+      10.950743759416811
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.050743759416810974,
+    "lower_lip_to_stock_key_margin_mm": -0.16892944540108878,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.1510705545989115,
+    "height_difference_between_lips_mm": 0.21967320481789976
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": -1.0,
+    "two_lip_maxima_z_mm": [
+      10.95074381537248,
+      10.527243840593874
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05074381537247952,
+    "lower_lip_to_stock_key_margin_mm": -0.3727561594061264,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": -0.0527561594061261,
+    "height_difference_between_lips_mm": 0.4234999747786059
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": 1.0,
+    "two_lip_maxima_z_mm": [
+      10.527250331387831,
+      10.950743815372444
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05074381537244399,
+    "lower_lip_to_stock_key_margin_mm": -0.37274966861216896,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": -0.052749668612168676,
+    "height_difference_between_lips_mm": 0.42349348398461295
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": 0.0,
+    "two_lip_maxima_z_mm": [
+      10.950743747346298,
+      10.950743747346213
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.050743747346297496,
+    "lower_lip_to_stock_key_margin_mm": 0.05074374734621223,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.3707437473462125,
+    "height_difference_between_lips_mm": 8.526512829121202e-14
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": -0.44,
+    "two_lip_maxima_z_mm": [
+      10.950743802030951,
+      10.858455963220946
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.050743802030950746,
+    "lower_lip_to_stock_key_margin_mm": -0.041544036779054494,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.2784559632209458,
+    "height_difference_between_lips_mm": 0.09228783881000524
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": 0.44,
+    "two_lip_maxima_z_mm": [
+      10.858458755028405,
+      10.950743802030908
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.050743802030908114,
+    "lower_lip_to_stock_key_margin_mm": -0.0415412449715955,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.2784587550284048,
+    "height_difference_between_lips_mm": 0.09228504700250362
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": -1.0,
+    "two_lip_maxima_z_mm": [
+      10.950743844137655,
+      10.654632386099198
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05074384413765465,
+    "lower_lip_to_stock_key_margin_mm": -0.24536761390080208,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.0746323860991982,
+    "height_difference_between_lips_mm": 0.29611145803845673
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": 1.0,
+    "two_lip_maxima_z_mm": [
+      10.654636546413595,
+      10.950743844137627
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.050743844137626226,
+    "lower_lip_to_stock_key_margin_mm": -0.2453634535864051,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.07463654641359518,
+    "height_difference_between_lips_mm": 0.2961072977240313
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": 0.0,
+    "two_lip_maxima_z_mm": [
+      10.950743813014096,
+      10.950743813014054
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05074381301409581,
+    "lower_lip_to_stock_key_margin_mm": 0.050743813014053174,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.37074381301405346,
+    "height_difference_between_lips_mm": 4.263256414560601e-14
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": -0.44,
+    "two_lip_maxima_z_mm": [
+      10.950743847611994,
+      10.950743760672985
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05074384761199369,
+    "lower_lip_to_stock_key_margin_mm": 0.050743760672984806,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.3707437606729851,
+    "height_difference_between_lips_mm": 8.693900888090411e-08
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": 0.44,
+    "two_lip_maxima_z_mm": [
+      10.95074376067306,
+      10.950743847611964
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05074384761196349,
+    "lower_lip_to_stock_key_margin_mm": 0.05074376067305941,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.3707437606730597,
+    "height_difference_between_lips_mm": 8.693890407585059e-08
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": -1.0,
+    "two_lip_maxima_z_mm": [
+      10.950743880412226,
+      10.83661795693434
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05074388041222555,
+    "lower_lip_to_stock_key_margin_mm": -0.0633820430656602,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.2566179569343401,
+    "height_difference_between_lips_mm": 0.11412592347788575
+  },
+  {
+    "site": "bottom-front",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": 1.0,
+    "two_lip_maxima_z_mm": [
+      10.836621120991127,
+      10.950743880412203
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05074388041220246,
+    "lower_lip_to_stock_key_margin_mm": -0.06337887900887296,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.2566211209911273,
+    "height_difference_between_lips_mm": 0.11412275942107541
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": 0.0,
+    "two_lip_maxima_z_mm": [
+      10.880437704662665,
+      10.880439263041772
+    ],
+    "first_lip_to_stock_key_margin_mm": -0.01956073695822802,
+    "lower_lip_to_stock_key_margin_mm": -0.019562295337335556,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.30043770466266473,
+    "height_difference_between_lips_mm": 1.5583791075357567e-06
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": -0.44,
+    "two_lip_maxima_z_mm": [
+      10.939970161382249,
+      10.720289821983174
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.03997016138224829,
+    "lower_lip_to_stock_key_margin_mm": -0.1797101780168262,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.14028982198317408,
+    "height_difference_between_lips_mm": 0.2196803393990745
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": 0.44,
+    "two_lip_maxima_z_mm": [
+      10.72029122358992,
+      10.93997016138215
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.03997016138214882,
+    "lower_lip_to_stock_key_margin_mm": -0.17970877641008087,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.1402912235899194,
+    "height_difference_between_lips_mm": 0.2196789377922297
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": -1.0,
+    "two_lip_maxima_z_mm": [
+      10.939970245315752,
+      10.516466415917273
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.039970245315751995,
+    "lower_lip_to_stock_key_margin_mm": -0.383533584082727,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": -0.06353358408272669,
+    "height_difference_between_lips_mm": 0.42350382939847897
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": 1.0,
+    "two_lip_maxima_z_mm": [
+      10.516469103994623,
+      10.939970245315699
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.039970245315698705,
+    "lower_lip_to_stock_key_margin_mm": -0.38353089600537693,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": -0.06353089600537665,
+    "height_difference_between_lips_mm": 0.42350114132107564
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": 0.0,
+    "two_lip_maxima_z_mm": [
+      10.939970143276359,
+      10.939970143276229
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.03997014327635817,
+    "lower_lip_to_stock_key_margin_mm": 0.0399701432762285,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.3599701432762288,
+    "height_difference_between_lips_mm": 1.2967404927621828e-13
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": -0.44,
+    "two_lip_maxima_z_mm": [
+      10.939970225303437,
+      10.847680439347501
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.039970225303436635,
+    "lower_lip_to_stock_key_margin_mm": -0.05231956065249932,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.26768043934750096,
+    "height_difference_between_lips_mm": 0.09228978595593595
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": 0.44,
+    "two_lip_maxima_z_mm": [
+      10.847679439057615,
+      10.939970225303371
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.03997022530337091,
+    "lower_lip_to_stock_key_margin_mm": -0.052320560942385796,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.2676794390576145,
+    "height_difference_between_lips_mm": 0.0922907862457567
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": -1.0,
+    "two_lip_maxima_z_mm": [
+      10.939970288463567,
+      10.643859801686409
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.039970288463566206,
+    "lower_lip_to_stock_key_margin_mm": -0.2561401983135916,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.0638598016864087,
+    "height_difference_between_lips_mm": 0.2961104867771578
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": 1.0,
+    "two_lip_maxima_z_mm": [
+      10.643859103542814,
+      10.939970288463524
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.03997028846352357,
+    "lower_lip_to_stock_key_margin_mm": -0.2561408964571861,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.06385910354281421,
+    "height_difference_between_lips_mm": 0.29611118492070965
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": 0.0,
+    "two_lip_maxima_z_mm": [
+      10.939970241778175,
+      10.93997024177811
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.03997024177817465,
+    "lower_lip_to_stock_key_margin_mm": 0.03997024177810893,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.3599702417781092,
+    "height_difference_between_lips_mm": 6.572520305780927e-14
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": -0.44,
+    "two_lip_maxima_z_mm": [
+      10.939970293675081,
+      10.939970163266409
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.03997029367508098,
+    "lower_lip_to_stock_key_margin_mm": 0.039970163266408676,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.35997016326640896,
+    "height_difference_between_lips_mm": 1.304086723052933e-07
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": 0.44,
+    "two_lip_maxima_z_mm": [
+      10.939970163266523,
+      10.939970293675035
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.039970293675034796,
+    "lower_lip_to_stock_key_margin_mm": 0.03997016326652236,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.35997016326652265,
+    "height_difference_between_lips_mm": 1.3040851243317775e-07
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": -1.0,
+    "two_lip_maxima_z_mm": [
+      10.939970342875489,
+      10.825841223551322
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.039970342875488285,
+    "lower_lip_to_stock_key_margin_mm": -0.07415877644867841,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.24584122355132187,
+    "height_difference_between_lips_mm": 0.1141291193241667
+  },
+  {
+    "site": "bottom-middle",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": 1.0,
+    "two_lip_maxima_z_mm": [
+      10.825840595320916,
+      10.939970342875455
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.039970342875454534,
+    "lower_lip_to_stock_key_margin_mm": -0.07415940467908477,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.2458405953209155,
+    "height_difference_between_lips_mm": 0.11412974755453931
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": 0.0,
+    "two_lip_maxima_z_mm": [
+      10.88064961411762,
+      10.880653078784645
+    ],
+    "first_lip_to_stock_key_margin_mm": -0.019346921215355195,
+    "lower_lip_to_stock_key_margin_mm": -0.019350385882379584,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.3006496141176207,
+    "height_difference_between_lips_mm": 3.4646670243887456e-06
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": -0.44,
+    "two_lip_maxima_z_mm": [
+      10.95871579761969,
+      10.720504861017995
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.058715797619688814,
+    "lower_lip_to_stock_key_margin_mm": -0.17949513898200564,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.14050486101799464,
+    "height_difference_between_lips_mm": 0.23821093660169446
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": 0.44,
+    "two_lip_maxima_z_mm": [
+      10.72050126500132,
+      10.91936951690863
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.01936951690862898,
+    "lower_lip_to_stock_key_margin_mm": -0.1794987349986812,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.1405012650013191,
+    "height_difference_between_lips_mm": 0.19886825190731017
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": -1.0,
+    "two_lip_maxima_z_mm": [
+      10.958716006574523,
+      10.516678008836617
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.058716006574522694,
+    "lower_lip_to_stock_key_margin_mm": -0.38332199116338295,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": -0.06332199116338266,
+    "height_difference_between_lips_mm": 0.44203799773790564
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 11.3,
+    "washer_offset_y_mm": 1.0,
+    "two_lip_maxima_z_mm": [
+      10.51668082566837,
+      10.919369752874797
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.019369752874796475,
+    "lower_lip_to_stock_key_margin_mm": -0.3833191743316302,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": -0.06331917433162992,
+    "height_difference_between_lips_mm": 0.4026889272064267
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": 0.0,
+    "two_lip_maxima_z_mm": [
+      10.958715747159584,
+      10.919369471156035
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05871574715958339,
+    "lower_lip_to_stock_key_margin_mm": 0.01936947115603438,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.33936947115603466,
+    "height_difference_between_lips_mm": 0.03934627600354901
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": -0.44,
+    "two_lip_maxima_z_mm": [
+      10.958715956544417,
+      10.8478968909345
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.058715956544416414,
+    "lower_lip_to_stock_key_margin_mm": -0.05210310906550042,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.26789689093449987,
+    "height_difference_between_lips_mm": 0.11081906560991683
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": 0.44,
+    "two_lip_maxima_z_mm": [
+      10.847892825515737,
+      10.919369697215489
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.019369697215488202,
+    "lower_lip_to_stock_key_margin_mm": -0.05210717448426294,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.26789282551573734,
+    "height_difference_between_lips_mm": 0.07147687169975114
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": -1.0,
+    "two_lip_maxima_z_mm": [
+      10.958716109705193,
+      10.644071679133539
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05871610970519292,
+    "lower_lip_to_stock_key_margin_mm": -0.25592832086646133,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.06407167913353895,
+    "height_difference_between_lips_mm": 0.31464443057165425
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 12.0,
+    "washer_offset_y_mm": 1.0,
+    "two_lip_maxima_z_mm": [
+      10.644069680367572,
+      10.919369879068034
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.01936987906803367,
+    "lower_lip_to_stock_key_margin_mm": -0.2559303196324283,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.06406968036757199,
+    "height_difference_between_lips_mm": 0.27530019870046196
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": 0.0,
+    "two_lip_maxima_z_mm": [
+      10.958715995142446,
+      10.919369746530288
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.058715995142446076,
+    "lower_lip_to_stock_key_margin_mm": 0.019369746530287557,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.33936974653028784,
+    "height_difference_between_lips_mm": 0.03934624861215852
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": -0.44,
+    "two_lip_maxima_z_mm": [
+      10.958716120820604,
+      10.91936952743211
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.058716120820603734,
+    "lower_lip_to_stock_key_margin_mm": 0.019369527432109734,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.33936952743211,
+    "height_difference_between_lips_mm": 0.039346593388494
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": 0.44,
+    "two_lip_maxima_z_mm": [
+      10.958715797930582,
+      10.91936989616615
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.05871579793058146,
+    "lower_lip_to_stock_key_margin_mm": 0.01936989616615037,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.33936989616615065,
+    "height_difference_between_lips_mm": 0.03934590176443109
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": -1.0,
+    "two_lip_maxima_z_mm": [
+      10.958716238741417,
+      10.82605924840743
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.058716238741416404,
+    "lower_lip_to_stock_key_margin_mm": -0.07394075159256985,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.24605924840743043,
+    "height_difference_between_lips_mm": 0.13265699033398626
+  },
+  {
+    "site": "bottom-rear",
+    "washer_od_mm": 13.0,
+    "washer_offset_y_mm": 1.0,
+    "two_lip_maxima_z_mm": [
+      10.826054871973211,
+      10.919370039476622
+    ],
+    "first_lip_to_stock_key_margin_mm": 0.019370039476621415,
+    "lower_lip_to_stock_key_margin_mm": -0.07394512802678932,
+    "lower_lip_to_key_shortened_0_32mm_margin_mm": 0.24605487197321096,
+    "height_difference_between_lips_mm": 0.09331516750341073
+  }
+]

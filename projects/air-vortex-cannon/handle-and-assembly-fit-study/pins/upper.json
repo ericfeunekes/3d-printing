@@ -1,0 +1,122 @@
+[
+  {
+    "id": "top-front",
+    "minimum_shared_head_local_thickness_starting_face_mm": 1.680969115153142,
+    "stock": {
+      "shell_mm3": 23.1474092851478,
+      "rail_mm3": 1.6898876637669662,
+      "outward_travel_to_shell_mm": 0.0,
+      "shell_volume_at_0_02_05_1_2_travel_mm3": [
+        23.1474092851478,
+        26.88620385856284,
+        32.54709751206869,
+        42.122948808747424,
+        61.80552654908217
+      ]
+    },
+    "stock_shifted_inward_0_3": {
+      "shell_mm3": 0.0,
+      "rail_mm3": 4.636957536299082,
+      "outward_travel_to_shell_mm": 0.0285797119140625,
+      "shell_volume_at_0_02_05_1_2_travel_mm3": [
+        0.0,
+        0.0,
+        0.08844302507744939,
+        1.2441373676606375,
+        8.58546688065531
+      ]
+    },
+    "shared_curved": {
+      "shell_mm3": 0.0,
+      "rail_mm3": 1.6898876991682252,
+      "outward_travel_to_shell_mm": 0.04708099365234375,
+      "shell_volume_at_0_02_05_1_2_travel_mm3": [
+        0.0,
+        0.0,
+        0.2384762569729485,
+        8.986263922935313,
+        27.051322919914977
+      ]
+    }
+  },
+  {
+    "id": "top-middle",
+    "minimum_shared_head_local_thickness_starting_face_mm": 1.680969115153142,
+    "stock": {
+      "shell_mm3": 20.297895194028264,
+      "rail_mm3": 1.6114762235983222,
+      "outward_travel_to_shell_mm": 0.0,
+      "shell_volume_at_0_02_05_1_2_travel_mm3": [
+        20.297895194028264,
+        24.00306499980099,
+        29.6129494247793,
+        39.10224658762518,
+        58.607281985591484
+      ]
+    },
+    "stock_shifted_inward_0_3": {
+      "shell_mm3": 0.0,
+      "rail_mm3": 4.558574811807898,
+      "outward_travel_to_shell_mm": 0.060302734375,
+      "shell_volume_at_0_02_05_1_2_travel_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.4116464828360513,
+        6.294890591141188
+      ]
+    },
+    "shared_curved": {
+      "shell_mm3": 0.0,
+      "rail_mm3": 1.6114767846124132,
+      "outward_travel_to_shell_mm": 0.04742431640625,
+      "shell_volume_at_0_02_05_1_2_travel_mm3": [
+        0.0,
+        0.0,
+        0.023841528200274128,
+        6.441312853533743,
+        24.333011947304687
+      ]
+    }
+  },
+  {
+    "id": "top-rear",
+    "minimum_shared_head_local_thickness_starting_face_mm": 1.680969115153142,
+    "stock": {
+      "shell_mm3": 18.64964387742236,
+      "rail_mm3": 1.5795199445291548,
+      "outward_travel_to_shell_mm": 0.0,
+      "shell_volume_at_0_02_05_1_2_travel_mm3": [
+        18.64964387742236,
+        22.335873666034146,
+        27.91712962214724,
+        37.35811905866171,
+        56.7643329896721
+      ]
+    },
+    "stock_shifted_inward_0_3": {
+      "shell_mm3": 0.0,
+      "rail_mm3": 4.531109270949933,
+      "outward_travel_to_shell_mm": 0.07147979736328125,
+      "shell_volume_at_0_02_05_1_2_travel_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.13056662554184603,
+        5.049090550276739
+      ]
+    },
+    "shared_curved": {
+      "shell_mm3": 0.0,
+      "rail_mm3": 1.5795205833451786,
+      "outward_travel_to_shell_mm": 0.04685211181640625,
+      "shell_volume_at_0_02_05_1_2_travel_mm3": [
+        0.0,
+        0.0,
+        0.02034482319996383,
+        5.000023014187485,
+        22.770353220838885
+      ]
+    }
+  }
+]

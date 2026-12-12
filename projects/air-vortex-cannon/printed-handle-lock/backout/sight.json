@@ -1,0 +1,327 @@
+{
+  "scene_sha256": "14d16ed027b77a70d68f45c57d03344aa0c5ce2d4dbea7b5212d4a9c087c1459",
+  "views": {
+    "[0, 0, 1]": {
+      "bottom-front": [
+        [
+          "bottom-front tongue",
+          300.0
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ]
+      ],
+      "bottom-middle": [
+        [
+          "bottom-middle tongue",
+          300.0
+        ],
+        [
+          "bottom-middle slider",
+          300.0
+        ],
+        [
+          "bottom-middle slider",
+          300.0
+        ]
+      ],
+      "bottom-rear": [
+        [
+          "bottom-rear tongue",
+          300.0
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ]
+      ]
+    },
+    "[0.6, 0, 1]": {
+      "bottom-front": [
+        [
+          "bottom-front tongue",
+          300.0
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ]
+      ],
+      "bottom-middle": [
+        [
+          "bottom-middle tongue",
+          300.0
+        ],
+        [
+          "bottom-middle slider",
+          300.0
+        ],
+        [
+          "bottom-middle slider",
+          300.0
+        ]
+      ],
+      "bottom-rear": [
+        [
+          "bottom-rear tongue",
+          300.0
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ]
+      ]
+    },
+    "[-0.6, 0, 1]": {
+      "bottom-front": [
+        [
+          "bottom-front tongue",
+          300.0
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ]
+      ],
+      "bottom-middle": [
+        [
+          "stock-4",
+          226.052
+        ],
+        [
+          "stock-4",
+          223.659
+        ],
+        [
+          "stock-4",
+          224.17
+        ]
+      ],
+      "bottom-rear": [
+        [
+          "bottom-rear tongue",
+          300.0
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ]
+      ]
+    },
+    "[0, -0.4, 1]": {
+      "bottom-front": [
+        [
+          "bottom-front tongue",
+          300.0
+        ],
+        [
+          "stock-4",
+          297.684
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ]
+      ],
+      "bottom-middle": [
+        [
+          "bottom-middle tongue",
+          300.0
+        ],
+        [
+          "stock-4",
+          297.684
+        ],
+        [
+          "bottom-middle slider",
+          300.0
+        ]
+      ],
+      "bottom-rear": [
+        [
+          "bottom-rear tongue",
+          300.0
+        ],
+        [
+          "stock-4",
+          297.684
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ]
+      ]
+    },
+    "[0, 0.4, 1]": {
+      "bottom-front": [
+        [
+          "bottom-front tongue",
+          300.0
+        ],
+        [
+          "bottom-front tongue",
+          296.877
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ]
+      ],
+      "bottom-middle": [
+        [
+          "bottom-middle tongue",
+          300.0
+        ],
+        [
+          "bottom-middle tongue",
+          296.877
+        ],
+        [
+          "bottom-middle slider",
+          300.0
+        ]
+      ],
+      "bottom-rear": [
+        [
+          "bottom-rear tongue",
+          300.0
+        ],
+        [
+          "bottom-rear tongue",
+          296.877
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ]
+      ]
+    },
+    "[1, 0, 0.6]": {
+      "bottom-front": [
+        [
+          "stock-4",
+          215.302
+        ],
+        [
+          "stock-4",
+          216.62
+        ],
+        [
+          "stock-4",
+          217.416
+        ]
+      ],
+      "bottom-middle": [
+        [
+          "bottom-middle tongue",
+          300.0
+        ],
+        [
+          "bottom-middle slider",
+          300.0
+        ],
+        [
+          "bottom-middle slider",
+          300.0
+        ]
+      ],
+      "bottom-rear": [
+        [
+          "bottom-rear tongue",
+          300.0
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ],
+        [
+          "bottom-rear slider",
+          300.0
+        ]
+      ]
+    },
+    "[-1, 0, 0.6]": {
+      "bottom-front": [
+        [
+          "bottom-front tongue",
+          300.0
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ],
+        [
+          "bottom-front slider",
+          300.0
+        ]
+      ],
+      "bottom-middle": [
+        [
+          "stock-4",
+          247.005
+        ],
+        [
+          "stock-4",
+          245.394
+        ],
+        [
+          "stock-4",
+          245.9
+        ]
+      ],
+      "bottom-rear": [
+        [
+          "stock-4",
+          194.09
+        ],
+        [
+          "stock-4",
+          193.178
+        ],
+        [
+          "stock-4",
+          193.643
+        ]
+      ]
+    }
+  },
+  "false_pose_center_crown_first_hit_at_6p41_mm": {
+    "bottom-front": [
+      "bottom-front slider",
+      296.49
+    ],
+    "bottom-middle": [
+      "bottom-middle slider",
+      296.49
+    ],
+    "bottom-rear": [
+      "bottom-rear slider",
+      296.49
+    ]
+  }
+}

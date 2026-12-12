@@ -1,0 +1,506 @@
+[
+  {
+    "degrees": 0,
+    "reverse": false,
+    "head_fork_mm3": 5.307018822725219,
+    "whole_fork_mm3": 5.454092715462232,
+    "whole_ear_mm3": 0.16202423853470868
+  },
+  {
+    "degrees": 0,
+    "reverse": true,
+    "head_fork_mm3": 5.306748327819552,
+    "whole_fork_mm3": 5.4538350092354815,
+    "whole_ear_mm3": 0.16202411737643832
+  },
+  {
+    "degrees": 5,
+    "reverse": false,
+    "head_fork_mm3": 5.122432087441997,
+    "whole_fork_mm3": 5.269611218402035,
+    "whole_ear_mm3": 0.16200363252475028
+  },
+  {
+    "degrees": 5,
+    "reverse": true,
+    "head_fork_mm3": 5.375949815861403,
+    "whole_fork_mm3": 5.523120950644513,
+    "whole_ear_mm3": 0.16200267477550215
+  },
+  {
+    "degrees": 10,
+    "reverse": false,
+    "head_fork_mm3": 4.83072088274734,
+    "whole_fork_mm3": 4.977886432456028,
+    "whole_ear_mm3": 0.16196146534935982
+  },
+  {
+    "degrees": 10,
+    "reverse": true,
+    "head_fork_mm3": 5.326788399389067,
+    "whole_fork_mm3": 5.474087296384569,
+    "whole_ear_mm3": 0.16195984545296557
+  },
+  {
+    "degrees": 15,
+    "reverse": false,
+    "head_fork_mm3": 4.44589864235857,
+    "whole_fork_mm3": 4.593003173257634,
+    "whole_ear_mm3": 0.16195840466435144
+  },
+  {
+    "degrees": 15,
+    "reverse": true,
+    "head_fork_mm3": 5.161297351430101,
+    "whole_fork_mm3": 5.308830194741325,
+    "whole_ear_mm3": 0.16195607295459197
+  },
+  {
+    "degrees": 20,
+    "reverse": false,
+    "head_fork_mm3": 3.9887626047789846,
+    "whole_fork_mm3": 4.1360504156094215,
+    "whole_ear_mm3": 0.1620172873050689
+  },
+  {
+    "degrees": 20,
+    "reverse": true,
+    "head_fork_mm3": 4.886676656136792,
+    "whole_fork_mm3": 5.034308651250637,
+    "whole_ear_mm3": 0.1620142441047062
+  },
+  {
+    "degrees": 25,
+    "reverse": false,
+    "head_fork_mm3": 3.4885642315330294,
+    "whole_fork_mm3": 3.63600235885378,
+    "whole_ear_mm3": 0.16199708843640498
+  },
+  {
+    "degrees": 25,
+    "reverse": true,
+    "head_fork_mm3": 4.515762797293412,
+    "whole_fork_mm3": 4.663490585004631,
+    "whole_ear_mm3": 0.16199328645200975
+  },
+  {
+    "degrees": 30,
+    "reverse": false,
+    "head_fork_mm3": 2.976810601713003,
+    "whole_fork_mm3": 3.12422752337129,
+    "whole_ear_mm3": 0.1619868683844414
+  },
+  {
+    "degrees": 30,
+    "reverse": true,
+    "head_fork_mm3": 4.067932442108583,
+    "whole_fork_mm3": 4.215965459014774,
+    "whole_ear_mm3": 0.1619824209092912
+  },
+  {
+    "degrees": 35,
+    "reverse": false,
+    "head_fork_mm3": 2.4688949980278467,
+    "whole_fork_mm3": 2.616428014780113,
+    "whole_ear_mm3": 0.16200728681012647
+  },
+  {
+    "degrees": 35,
+    "reverse": true,
+    "head_fork_mm3": 3.5706275218284897,
+    "whole_fork_mm3": 3.7189411029208244,
+    "whole_ear_mm3": 0.1620022115411038
+  },
+  {
+    "degrees": 40,
+    "reverse": false,
+    "head_fork_mm3": 1.9772270798119929,
+    "whole_fork_mm3": 2.124958075073471,
+    "whole_ear_mm3": 0.16200859455213898
+  },
+  {
+    "degrees": 40,
+    "reverse": true,
+    "head_fork_mm3": 3.057544347099682,
+    "whole_fork_mm3": 3.206001413056689,
+    "whole_ear_mm3": 0.16200295453635893
+  },
+  {
+    "degrees": 45,
+    "reverse": false,
+    "head_fork_mm3": 1.5144048477254464,
+    "whole_fork_mm3": 1.6621537879957449,
+    "whole_ear_mm3": 0.16196431980233783
+  },
+  {
+    "degrees": 45,
+    "reverse": true,
+    "head_fork_mm3": 2.5474866595110837,
+    "whole_fork_mm3": 2.6961788044795387,
+    "whole_ear_mm3": 0.16195815454487192
+  },
+  {
+    "degrees": 50,
+    "reverse": false,
+    "head_fork_mm3": 1.0930243904725254,
+    "whole_fork_mm3": 1.2407781326227043,
+    "whole_ear_mm3": 0.16197637151762403
+  },
+  {
+    "degrees": 50,
+    "reverse": true,
+    "head_fork_mm3": 2.0525843842669245,
+    "whole_fork_mm3": 2.2016383590630633,
+    "whole_ear_mm3": 0.16196969646582293
+  },
+  {
+    "degrees": 55,
+    "reverse": false,
+    "head_fork_mm3": 0.7254424631118854,
+    "whole_fork_mm3": 0.87317217322164,
+    "whole_ear_mm3": 0.16202833328346045
+  },
+  {
+    "degrees": 55,
+    "reverse": true,
+    "head_fork_mm3": 1.5851475815933842,
+    "whole_fork_mm3": 1.7343689130036515,
+    "whole_ear_mm3": 0.16202121058847022
+  },
+  {
+    "degrees": 60,
+    "reverse": false,
+    "head_fork_mm3": 0.4235015103959425,
+    "whole_fork_mm3": 0.5711544012381202,
+    "whole_ear_mm3": 0.16201033397491402
+  },
+  {
+    "degrees": 60,
+    "reverse": true,
+    "head_fork_mm3": 1.157486126304766,
+    "whole_fork_mm3": 1.3068618787694304,
+    "whole_ear_mm3": 0.16200277534665675
+  },
+  {
+    "degrees": 65,
+    "reverse": false,
+    "head_fork_mm3": 0.19801151058372063,
+    "whole_fork_mm3": 0.34563798289875625,
+    "whole_ear_mm3": 0.1619829346279294
+  },
+  {
+    "degrees": 65,
+    "reverse": true,
+    "head_fork_mm3": 0.7816962720637383,
+    "whole_fork_mm3": 0.9313178138793474,
+    "whole_ear_mm3": 0.16197507280080325
+  },
+  {
+    "degrees": 70,
+    "reverse": false,
+    "head_fork_mm3": 0.057426972693608115,
+    "whole_fork_mm3": 0.2049004412610236,
+    "whole_ear_mm3": 0.16198332430353188
+  },
+  {
+    "degrees": 70,
+    "reverse": true,
+    "head_fork_mm3": 0.46941029540600954,
+    "whole_fork_mm3": 0.6191992247441879,
+    "whole_ear_mm3": 0.16197517914393766
+  },
+  {
+    "degrees": 75,
+    "reverse": false,
+    "head_fork_mm3": 0.0027920266181561725,
+    "whole_fork_mm3": 0.1501298464431854,
+    "whole_ear_mm3": 0.16203166461525106
+  },
+  {
+    "degrees": 75,
+    "reverse": true,
+    "head_fork_mm3": 0.23133515327875223,
+    "whole_fork_mm3": 0.3812507092181735,
+    "whole_ear_mm3": 0.16202332458569685
+  },
+  {
+    "degrees": 80,
+    "reverse": false,
+    "head_fork_mm3": 1.3010426069826053e-18,
+    "whole_fork_mm3": 0.14727525734782837,
+    "whole_ear_mm3": 0.16200478087249642
+  },
+  {
+    "degrees": 80,
+    "reverse": true,
+    "head_fork_mm3": 0.07619986091893503,
+    "whole_fork_mm3": 0.22620504589765164,
+    "whole_ear_mm3": 0.1619962948243288
+  },
+  {
+    "degrees": 85,
+    "reverse": false,
+    "head_fork_mm3": 0.0,
+    "whole_fork_mm3": 0.14719847357253896,
+    "whole_ear_mm3": 0.16201936079296714
+  },
+  {
+    "degrees": 85,
+    "reverse": true,
+    "head_fork_mm3": 0.007034591583887627,
+    "whole_fork_mm3": 0.15715730776821943,
+    "whole_ear_mm3": 0.16201077987350593
+  },
+  {
+    "degrees": 90,
+    "reverse": false,
+    "head_fork_mm3": 0.0,
+    "whole_fork_mm3": 0.14702870819569733,
+    "whole_ear_mm3": 0.162062870674283
+  },
+  {
+    "degrees": 90,
+    "reverse": true,
+    "head_fork_mm3": 0.0,
+    "whole_fork_mm3": 0.15019438814362981,
+    "whole_ear_mm3": 0.16205425266986734
+  },
+  {
+    "degrees": 95,
+    "reverse": false,
+    "head_fork_mm3": 0.007366146568088409,
+    "whole_fork_mm3": 0.1542273294401975,
+    "whole_ear_mm3": 0.16204428117578806
+  },
+  {
+    "degrees": 95,
+    "reverse": true,
+    "head_fork_mm3": 1.8561541192951836e-16,
+    "whole_fork_mm3": 0.15014300479145148,
+    "whole_ear_mm3": 0.16203573227842485
+  },
+  {
+    "degrees": 100,
+    "reverse": false,
+    "head_fork_mm3": 0.07815771571866141,
+    "whole_fork_mm3": 0.22502849781403828,
+    "whole_ear_mm3": 0.16200787947738848
+  },
+  {
+    "degrees": 100,
+    "reverse": true,
+    "head_fork_mm3": 1.0798653637955624e-16,
+    "whole_fork_mm3": 0.15008936074366197,
+    "whole_ear_mm3": 0.1619994422288854
+  },
+  {
+    "degrees": 105,
+    "reverse": false,
+    "head_fork_mm3": 0.2359263146515169,
+    "whole_fork_mm3": 0.3827279525384215,
+    "whole_ear_mm3": 0.16201584405990832
+  },
+  {
+    "degrees": 105,
+    "reverse": true,
+    "head_fork_mm3": 0.002629275476972121,
+    "whole_fork_mm3": 0.15270657337965618,
+    "whole_ear_mm3": 0.16200755871017544
+  },
+  {
+    "degrees": 110,
+    "reverse": false,
+    "head_fork_mm3": 0.47725266820834134,
+    "whole_fork_mm3": 0.6239669022841562,
+    "whole_ear_mm3": 0.16207550884127353
+  },
+  {
+    "degrees": 110,
+    "reverse": true,
+    "head_fork_mm3": 0.055894966160688835,
+    "whole_fork_mm3": 0.20597408568884076,
+    "whole_ear_mm3": 0.1620674489450817
+  },
+  {
+    "degrees": 115,
+    "reverse": false,
+    "head_fork_mm3": 0.7930264108621514,
+    "whole_fork_mm3": 0.9397008473757577,
+    "whole_ear_mm3": 0.16205063778425002
+  },
+  {
+    "degrees": 115,
+    "reverse": true,
+    "head_fork_mm3": 0.19403972666098296,
+    "whole_fork_mm3": 0.3440137250268918,
+    "whole_ear_mm3": 0.162042932170842
+  },
+  {
+    "degrees": 120,
+    "reverse": false,
+    "head_fork_mm3": 1.1721687451211114,
+    "whole_fork_mm3": 1.3188400522540922,
+    "whole_ear_mm3": 0.1620415974025039
+  },
+  {
+    "degrees": 120,
+    "reverse": true,
+    "head_fork_mm3": 0.41640680930635016,
+    "whole_fork_mm3": 0.5663200586200302,
+    "whole_ear_mm3": 0.16203424022808774
+  },
+  {
+    "degrees": 125,
+    "reverse": false,
+    "head_fork_mm3": 1.6026959489880825,
+    "whole_fork_mm3": 1.7494747531707935,
+    "whole_ear_mm3": 0.1620596049062447
+  },
+  {
+    "degrees": 125,
+    "reverse": true,
+    "head_fork_mm3": 0.7149244573530668,
+    "whole_fork_mm3": 0.8647938139259641,
+    "whole_ear_mm3": 0.16205263728102098
+  },
+  {
+    "degrees": 130,
+    "reverse": false,
+    "head_fork_mm3": 2.072181837253427,
+    "whole_fork_mm3": 2.218958714877136,
+    "whole_ear_mm3": 0.16205256092522907
+  },
+  {
+    "degrees": 130,
+    "reverse": true,
+    "head_fork_mm3": 1.0791559334813698,
+    "whole_fork_mm3": 1.2289214783688822,
+    "whole_ear_mm3": 0.16204605707117592
+  },
+  {
+    "degrees": 135,
+    "reverse": false,
+    "head_fork_mm3": 2.56801748856611,
+    "whole_fork_mm3": 2.7148245830101247,
+    "whole_ear_mm3": 0.16200864505378415
+  },
+  {
+    "degrees": 135,
+    "reverse": true,
+    "head_fork_mm3": 1.497595365717175,
+    "whole_fork_mm3": 1.647177234659999,
+    "whole_ear_mm3": 0.16200266222938464
+  },
+  {
+    "degrees": 140,
+    "reverse": false,
+    "head_fork_mm3": 3.077626094063887,
+    "whole_fork_mm3": 3.2247152689856384,
+    "whole_ear_mm3": 0.16201903728333292
+  },
+  {
+    "degrees": 140,
+    "reverse": true,
+    "head_fork_mm3": 1.9582118995923623,
+    "whole_fork_mm3": 2.107704292889542,
+    "whole_ear_mm3": 0.1620136106830501
+  },
+  {
+    "degrees": 145,
+    "reverse": false,
+    "head_fork_mm3": 3.5886547531089605,
+    "whole_fork_mm3": 3.7358907622342414,
+    "whole_ear_mm3": 0.16206815819568107
+  },
+  {
+    "degrees": 145,
+    "reverse": true,
+    "head_fork_mm3": 2.448714322976852,
+    "whole_fork_mm3": 2.5981676693784292,
+    "whole_ear_mm3": 0.16206330367069052
+  },
+  {
+    "degrees": 150,
+    "reverse": false,
+    "head_fork_mm3": 4.083113738914193,
+    "whole_fork_mm3": 4.230334690286429,
+    "whole_ear_mm3": 0.16204588319399452
+  },
+  {
+    "degrees": 150,
+    "reverse": true,
+    "head_fork_mm3": 2.956778694170958,
+    "whole_fork_mm3": 3.10605915812051,
+    "whole_ear_mm3": 0.16204178437467162
+  },
+  {
+    "degrees": 155,
+    "reverse": false,
+    "head_fork_mm3": 4.527982552381792,
+    "whole_fork_mm3": 4.675462128060629,
+    "whole_ear_mm3": 0.16201693378161144
+  },
+  {
+    "degrees": 155,
+    "reverse": true,
+    "head_fork_mm3": 3.4702353707316362,
+    "whole_fork_mm3": 3.6193284294829597,
+    "whole_ear_mm3": 0.1620134576326242
+  },
+  {
+    "degrees": 160,
+    "reverse": false,
+    "head_fork_mm3": 4.895841827093917,
+    "whole_fork_mm3": 5.043621439260554,
+    "whole_ear_mm3": 0.16200676373399653
+  },
+  {
+    "degrees": 160,
+    "reverse": true,
+    "head_fork_mm3": 3.973210460231599,
+    "whole_fork_mm3": 4.1221951584660905,
+    "whole_ear_mm3": 0.16200395036770993
+  },
+  {
+    "degrees": 165,
+    "reverse": false,
+    "head_fork_mm3": 5.1673381669140825,
+    "whole_fork_mm3": 5.315174925070822,
+    "whole_ear_mm3": 0.16204623815984123
+  },
+  {
+    "degrees": 165,
+    "reverse": true,
+    "head_fork_mm3": 4.433250271025614,
+    "whole_fork_mm3": 4.582193916684242,
+    "whole_ear_mm3": 0.16204407817226296
+  },
+  {
+    "degrees": 170,
+    "reverse": false,
+    "head_fork_mm3": 5.329658874472504,
+    "whole_fork_mm3": 5.4776393827762835,
+    "whole_ear_mm3": 0.16201247307882186
+  },
+  {
+    "degrees": 170,
+    "reverse": true,
+    "head_fork_mm3": 4.821072371790549,
+    "whole_fork_mm3": 4.969792804078544,
+    "whole_ear_mm3": 0.16201113338495557
+  },
+  {
+    "degrees": 175,
+    "reverse": false,
+    "head_fork_mm3": 5.375628122642669,
+    "whole_fork_mm3": 5.523955529363587,
+    "whole_ear_mm3": 0.16201637676288902
+  },
+  {
+    "degrees": 175,
+    "reverse": true,
+    "head_fork_mm3": 5.115856658246555,
+    "whole_fork_mm3": 5.264426691282858,
+    "whole_ear_mm3": 0.16201578633010574
+  }
+]

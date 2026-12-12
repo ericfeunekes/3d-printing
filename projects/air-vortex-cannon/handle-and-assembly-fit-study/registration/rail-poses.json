@@ -1,0 +1,1281 @@
+{
+  "units": "millimetres and cubic millimetres",
+  "poses": {
+    "upper: dz 0, outward dy 0": {
+      "6": {
+        "volume": 0.00028178496760597856,
+        "gap": 0.0
+      },
+      "8": {
+        "volume": 9.440838815581012,
+        "gap": 0.0
+      },
+      "7": {
+        "volume": 8.836574605370593,
+        "gap": 0.0
+      }
+    },
+    "upper: dz -0.14, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.029293319654422882
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.0060812377929693184
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.008301391601548858
+      }
+    },
+    "upper: dz -0.18, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.03302560021932416
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.01900447586912844
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.020754934434072773
+      }
+    },
+    "upper: dz -0.2, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.03489174050177447
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.02091869513616415
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.022669185833667355
+      }
+    },
+    "upper: dz -0.22, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.03675788078422544
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.022832914403217937
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.024583437233247844
+      }
+    },
+    "upper: dz -0.25, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.03955709120790147
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.02570424330376596
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.027454814332641003
+      }
+    },
+    "upper: dz -0.2, outward dy 0.2": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.2329398229353972
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.06608123779297159
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.06830139160155113
+      }
+    },
+    "upper: dz -0.25, outward dy 0.2": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.23772535072934692
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.11608123779296875
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.1183013916015625
+      }
+    },
+    "upper: dz 0, outward dy 2.2": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.5
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.020388849740641875
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.02443242181391606
+      }
+    },
+    "lower: dz 0, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.014975610449063308
+      },
+      "8": {
+        "volume": 2.147381887899859,
+        "gap": 0.0
+      },
+      "7": {
+        "volume": 1.9656944459072336,
+        "gap": 0.0
+      }
+    },
+    "lower: dz -0.04, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.018804077901979063
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.0030661010742250028
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.005316772460929542
+      }
+    },
+    "lower: dz -0.08, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.022632545354881444
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.009355640776829367
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.011086144291702961
+      }
+    },
+    "lower: dz -0.1, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.02454677908133839
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.01126986187287686
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.013000392176334533
+      }
+    },
+    "lower: dz -0.12, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.026461012807782066
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.013184082968936618
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.014914640060985161
+      }
+    },
+    "lower: dz -0.15, outward dy 0": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.029332363397476763
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.01605541461299645
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.017786011887933082
+      }
+    },
+    "lower: dz -0.1, outward dy 0.07": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.09378252765612467
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.06306610107421307
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.06531677246093182
+      }
+    },
+    "lower: dz -0.15, outward dy 0.07": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.09856811197226333
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.08535636026466654
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.08718729025710799
+      }
+    },
+    "lower: dz 0, outward dy 2.2": {
+      "6": {
+        "volume": 0.0,
+        "gap": 0.5
+      },
+      "8": {
+        "volume": 0.0,
+        "gap": 0.0891552522975303
+      },
+      "7": {
+        "volume": 0.0,
+        "gap": 0.09319495136350033
+      }
+    }
+  },
+  "holes": {
+    "upper: dz 0, outward dy 0": {
+      "top-front": {
+        "rail_tangent_shift": 0.0,
+        "rail_normal_shift": 0.0,
+        "rail_minus_shell_slot_tangent_center": -0.10219622560943264,
+        "existing_pin_overlap_mm3": 1.689905687415407,
+        "shank_axial_clearance_min_at_fixed_pin": 0.29890188719528366,
+        "max_barb_projection_min_at_fixed_pin": 0.5989018871952837
+      },
+      "top-middle": {
+        "rail_tangent_shift": 0.0,
+        "rail_normal_shift": 0.0,
+        "rail_minus_shell_slot_tangent_center": 0.1361542296669711,
+        "existing_pin_overlap_mm3": 1.6114943093301974,
+        "shank_axial_clearance_min_at_fixed_pin": 0.2819228851665144,
+        "max_barb_projection_min_at_fixed_pin": 0.5819228851665145
+      },
+      "top-rear": {
+        "rail_tangent_shift": 0.0,
+        "rail_normal_shift": 0.0,
+        "rail_minus_shell_slot_tangent_center": -0.03395800405749583,
+        "existing_pin_overlap_mm3": 1.57950805701024,
+        "shank_axial_clearance_min_at_fixed_pin": 0.33302099797125206,
+        "max_barb_projection_min_at_fixed_pin": 0.6330209979712521
+      }
+    },
+    "upper: dz -0.14, outward dy 0": {
+      "top-front": {
+        "rail_tangent_shift": -0.13935726407403937,
+        "rail_normal_shift": 0.013399736930196093,
+        "rail_minus_shell_slot_tangent_center": -0.241553489683472,
+        "existing_pin_overlap_mm3": 2.3131272149775453,
+        "shank_axial_clearance_min_at_fixed_pin": 0.1595446231212443,
+        "max_barb_projection_min_at_fixed_pin": 0.45954462312124433
+      },
+      "top-middle": {
+        "rail_tangent_shift": -0.13935726407403937,
+        "rail_normal_shift": 0.013399736930196093,
+        "rail_minus_shell_slot_tangent_center": -0.0032030344070682615,
+        "existing_pin_overlap_mm3": 1.7508347270975864,
+        "shank_axial_clearance_min_at_fixed_pin": 0.27871985075944616,
+        "max_barb_projection_min_at_fixed_pin": 0.5787198507594462
+      },
+      "top-rear": {
+        "rail_tangent_shift": -0.13935726407403937,
+        "rail_normal_shift": 0.013399736930196093,
+        "rail_minus_shell_slot_tangent_center": -0.1733152681315352,
+        "existing_pin_overlap_mm3": 2.0676992914832555,
+        "shank_axial_clearance_min_at_fixed_pin": 0.1936637338972127,
+        "max_barb_projection_min_at_fixed_pin": 0.49366373389721274
+      }
+    },
+    "upper: dz -0.18, outward dy 0": {
+      "top-front": {
+        "rail_tangent_shift": -0.1791736252380506,
+        "rail_normal_shift": 0.017228233195966402,
+        "rail_minus_shell_slot_tangent_center": -0.2813698508474832,
+        "existing_pin_overlap_mm3": 2.693312925988436,
+        "shank_axial_clearance_min_at_fixed_pin": 0.11972826195723305,
+        "max_barb_projection_min_at_fixed_pin": 0.4197282619572331
+      },
+      "top-middle": {
+        "rail_tangent_shift": -0.1791736252380506,
+        "rail_normal_shift": 0.017228233195966402,
+        "rail_minus_shell_slot_tangent_center": -0.043019395571079505,
+        "existing_pin_overlap_mm3": 1.8914646880585781,
+        "shank_axial_clearance_min_at_fixed_pin": 0.23890348959543492,
+        "max_barb_projection_min_at_fixed_pin": 0.538903489595435
+      },
+      "top-rear": {
+        "rail_tangent_shift": -0.1791736252380506,
+        "rail_normal_shift": 0.017228233195966402,
+        "rail_minus_shell_slot_tangent_center": -0.21313162929554644,
+        "existing_pin_overlap_mm3": 2.3611539126926298,
+        "shank_axial_clearance_min_at_fixed_pin": 0.15384737273320145,
+        "max_barb_projection_min_at_fixed_pin": 0.4538473727332015
+      }
+    },
+    "upper: dz -0.2, outward dy 0": {
+      "top-front": {
+        "rail_tangent_shift": -0.19908180582005625,
+        "rail_normal_shift": 0.01914248132885156,
+        "rail_minus_shell_slot_tangent_center": -0.3012780314294889,
+        "existing_pin_overlap_mm3": 2.8953429581395285,
+        "shank_axial_clearance_min_at_fixed_pin": 0.09982008137522741,
+        "max_barb_projection_min_at_fixed_pin": 0.39982008137522745
+      },
+      "top-middle": {
+        "rail_tangent_shift": -0.19908180582005625,
+        "rail_normal_shift": 0.01914248132885156,
+        "rail_minus_shell_slot_tangent_center": -0.06292757615308514,
+        "existing_pin_overlap_mm3": 1.9785854421159215,
+        "shank_axial_clearance_min_at_fixed_pin": 0.21899530901342928,
+        "max_barb_projection_min_at_fixed_pin": 0.5189953090134294
+      },
+      "top-rear": {
+        "rail_tangent_shift": -0.19908180582005625,
+        "rail_normal_shift": 0.01914248132885156,
+        "rail_minus_shell_slot_tangent_center": -0.23303980987755207,
+        "existing_pin_overlap_mm3": 2.533356306757138,
+        "shank_axial_clearance_min_at_fixed_pin": 0.13393919215119582,
+        "max_barb_projection_min_at_fixed_pin": 0.43393919215119586
+      }
+    },
+    "upper: dz -0.22, outward dy 0": {
+      "top-front": {
+        "rail_tangent_shift": -0.21898998640206185,
+        "rail_normal_shift": 0.021056729461736715,
+        "rail_minus_shell_slot_tangent_center": -0.3211862120114945,
+        "existing_pin_overlap_mm3": 3.103524821749111,
+        "shank_axial_clearance_min_at_fixed_pin": 0.0799119007932218,
+        "max_barb_projection_min_at_fixed_pin": 0.37991190079322185
+      },
+      "top-middle": {
+        "rail_tangent_shift": -0.21898998640206185,
+        "rail_normal_shift": 0.021056729461736715,
+        "rail_minus_shell_slot_tangent_center": -0.08283575673509075,
+        "existing_pin_overlap_mm3": 2.0769089780961165,
+        "shank_axial_clearance_min_at_fixed_pin": 0.19908712843142368,
+        "max_barb_projection_min_at_fixed_pin": 0.4990871284314237
+      },
+      "top-rear": {
+        "rail_tangent_shift": -0.21898998640206185,
+        "rail_normal_shift": 0.021056729461736715,
+        "rail_minus_shell_slot_tangent_center": -0.2529479904595577,
+        "existing_pin_overlap_mm3": 2.719628152628858,
+        "shank_axial_clearance_min_at_fixed_pin": 0.11403101156919021,
+        "max_barb_projection_min_at_fixed_pin": 0.41403101156919025
+      }
+    },
+    "upper: dz -0.25, outward dy 0": {
+      "top-front": {
+        "rail_tangent_shift": -0.2488522572750703,
+        "rail_normal_shift": 0.02392810166106445,
+        "rail_minus_shell_slot_tangent_center": -0.35104848288450297,
+        "existing_pin_overlap_mm3": 3.4273287330072844,
+        "shank_axial_clearance_min_at_fixed_pin": 0.050049629920213334,
+        "max_barb_projection_min_at_fixed_pin": 0.3500496299202134
+      },
+      "top-middle": {
+        "rail_tangent_shift": -0.2488522572750703,
+        "rail_normal_shift": 0.02392810166106445,
+        "rail_minus_shell_slot_tangent_center": -0.11269802760809919,
+        "existing_pin_overlap_mm3": 2.245503373369648,
+        "shank_axial_clearance_min_at_fixed_pin": 0.16922485755841524,
+        "max_barb_projection_min_at_fixed_pin": 0.46922485755841525
+      },
+      "top-rear": {
+        "rail_tangent_shift": -0.2488522572750703,
+        "rail_normal_shift": 0.02392810166106445,
+        "rail_minus_shell_slot_tangent_center": -0.28281026133256615,
+        "existing_pin_overlap_mm3": 3.0216445180570184,
+        "shank_axial_clearance_min_at_fixed_pin": 0.08416874069618174,
+        "max_barb_projection_min_at_fixed_pin": 0.3841687406961818
+      }
+    },
+    "upper: dz -0.2, outward dy 0.2": {
+      "top-front": {
+        "rail_tangent_shift": -0.1799393244912047,
+        "rail_normal_shift": 0.2182242871489078,
+        "rail_minus_shell_slot_tangent_center": -0.28213555010063734,
+        "existing_pin_overlap_mm3": 4.5528424978693405,
+        "shank_axial_clearance_min_at_fixed_pin": 0.11896256270407896,
+        "max_barb_projection_min_at_fixed_pin": 0.418962562704079
+      },
+      "top-middle": {
+        "rail_tangent_shift": -0.1799393244912047,
+        "rail_normal_shift": 0.2182242871489078,
+        "rail_minus_shell_slot_tangent_center": -0.043785094824233595,
+        "existing_pin_overlap_mm3": 3.8684033710464214,
+        "shank_axial_clearance_min_at_fixed_pin": 0.23813779034228083,
+        "max_barb_projection_min_at_fixed_pin": 0.5381377903422808
+      },
+      "top-rear": {
+        "rail_tangent_shift": -0.1799393244912047,
+        "rail_normal_shift": 0.2182242871489078,
+        "rail_minus_shell_slot_tangent_center": -0.21389732854870053,
+        "existing_pin_overlap_mm3": 4.270132146470942,
+        "shank_axial_clearance_min_at_fixed_pin": 0.15308167348004736,
+        "max_barb_projection_min_at_fixed_pin": 0.4530816734800474
+      }
+    },
+    "upper: dz -0.25, outward dy 0.2": {
+      "top-front": {
+        "rail_tangent_shift": -0.22970977594621872,
+        "rail_normal_shift": 0.2230099074811207,
+        "rail_minus_shell_slot_tangent_center": -0.33190600155565136,
+        "existing_pin_overlap_mm3": 4.960282856282981,
+        "shank_axial_clearance_min_at_fixed_pin": 0.06919211124906494,
+        "max_barb_projection_min_at_fixed_pin": 0.369192111249065
+      },
+      "top-middle": {
+        "rail_tangent_shift": -0.22970977594621872,
+        "rail_normal_shift": 0.2230099074811207,
+        "rail_minus_shell_slot_tangent_center": -0.09355554627924761,
+        "existing_pin_overlap_mm3": 4.108282834549953,
+        "shank_axial_clearance_min_at_fixed_pin": 0.1883673388872668,
+        "max_barb_projection_min_at_fixed_pin": 0.48836733888726686
+      },
+      "top-rear": {
+        "rail_tangent_shift": -0.22970977594621872,
+        "rail_normal_shift": 0.2230099074811207,
+        "rail_minus_shell_slot_tangent_center": -0.26366778000371455,
+        "existing_pin_overlap_mm3": 4.629097803128922,
+        "shank_axial_clearance_min_at_fixed_pin": 0.10331122202503334,
+        "max_barb_projection_min_at_fixed_pin": 0.4033112220250334
+      }
+    },
+    "upper: dz 0, outward dy 2.2": {
+      "top-front": {
+        "rail_tangent_shift": 0.21056729461736717,
+        "rail_normal_shift": 2.1898998640206186,
+        "rail_minus_shell_slot_tangent_center": 0.10837106900793453,
+        "existing_pin_overlap_mm3": 23.341848171444692,
+        "shank_axial_clearance_min_at_fixed_pin": 0.19053081818734913,
+        "max_barb_projection_min_at_fixed_pin": 0.49053081818734917
+      },
+      "top-middle": {
+        "rail_tangent_shift": 0.21056729461736717,
+        "rail_normal_shift": 2.1898998640206186,
+        "rail_minus_shell_slot_tangent_center": 0.3467215242843383,
+        "existing_pin_overlap_mm3": 23.838235496318163,
+        "shank_axial_clearance_min_at_fixed_pin": 0.07135559054914725,
+        "max_barb_projection_min_at_fixed_pin": 0.3713555905491473
+      },
+      "top-rear": {
+        "rail_tangent_shift": 0.21056729461736717,
+        "rail_normal_shift": 2.1898998640206186,
+        "rail_minus_shell_slot_tangent_center": 0.17660929055987135,
+        "existing_pin_overlap_mm3": 23.44138296495892,
+        "shank_axial_clearance_min_at_fixed_pin": 0.15641170741138072,
+        "max_barb_projection_min_at_fixed_pin": 0.45641170741138076
+      }
+    },
+    "lower: dz 0, outward dy 0": {
+      "bottom-front": {
+        "rail_tangent_shift": 0.0,
+        "rail_normal_shift": 0.0,
+        "rail_minus_shell_slot_tangent_center": -0.07384640450945312,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7492529463838365
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        }
+      },
+      "bottom-middle": {
+        "rail_tangent_shift": 0.0,
+        "rail_normal_shift": 0.0,
+        "rail_minus_shell_slot_tangent_center": 0.0382379369669934,
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7600262026067793
+        },
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        }
+      },
+      "bottom-rear": {
+        "rail_tangent_shift": 0.0,
+        "rail_normal_shift": 0.0,
+        "rail_minus_shell_slot_tangent_center": 0.03560846754248814,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7412778839317707
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        }
+      }
+    },
+    "lower: dz -0.04, outward dy 0": {
+      "bottom-front": {
+        "rail_tangent_shift": -0.03981636116401125,
+        "rail_normal_shift": 0.0038284962657703123,
+        "rail_minus_shell_slot_tangent_center": -0.11366276567346437,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7454244519551828
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        }
+      },
+      "bottom-middle": {
+        "rail_tangent_shift": -0.03981636116401125,
+        "rail_normal_shift": 0.0038284962657703123,
+        "rail_minus_shell_slot_tangent_center": -0.0015784241970178484,
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7561977035853482
+        },
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        }
+      },
+      "bottom-rear": {
+        "rail_tangent_shift": -0.03981636116401125,
+        "rail_normal_shift": 0.0038284962657703123,
+        "rail_minus_shell_slot_tangent_center": -0.004207893621523108,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7374493812373218
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        }
+      }
+    },
+    "lower: dz -0.08, outward dy 0": {
+      "bottom-front": {
+        "rail_tangent_shift": -0.0796327223280225,
+        "rail_normal_shift": 0.0076569925315406245,
+        "rail_minus_shell_slot_tangent_center": -0.1534791268374756,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7415959575265142
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        }
+      },
+      "bottom-middle": {
+        "rail_tangent_shift": -0.0796327223280225,
+        "rail_normal_shift": 0.0076569925315406245,
+        "rail_minus_shell_slot_tangent_center": -0.0413947853610291,
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7523692045639143
+        },
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        }
+      },
+      "bottom-rear": {
+        "rail_tangent_shift": -0.0796327223280225,
+        "rail_normal_shift": 0.0076569925315406245,
+        "rail_minus_shell_slot_tangent_center": -0.04402425478553436,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7336208785429038
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        }
+      }
+    },
+    "lower: dz -0.1, outward dy 0": {
+      "bottom-front": {
+        "rail_tangent_shift": -0.09954090291002812,
+        "rail_normal_shift": 0.00957124066442578,
+        "rail_minus_shell_slot_tangent_center": -0.17338730741948125,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7396817103121807
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        }
+      },
+      "bottom-middle": {
+        "rail_tangent_shift": -0.09954090291002812,
+        "rail_normal_shift": 0.00957124066442578,
+        "rail_minus_shell_slot_tangent_center": -0.06130296594303472,
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7504549550532057
+        },
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        }
+      },
+      "bottom-rear": {
+        "rail_tangent_shift": -0.09954090291002812,
+        "rail_normal_shift": 0.00957124066442578,
+        "rail_minus_shell_slot_tangent_center": -0.06393243536753998,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7317066271956921
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        }
+      }
+    },
+    "lower: dz -0.12, outward dy 0": {
+      "bottom-front": {
+        "rail_tangent_shift": -0.11944908349203373,
+        "rail_normal_shift": 0.011485488797310936,
+        "rail_minus_shell_slot_tangent_center": -0.19329548800148685,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7377674630978469
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        }
+      },
+      "bottom-middle": {
+        "rail_tangent_shift": -0.11944908349203373,
+        "rail_normal_shift": 0.011485488797310936,
+        "rail_minus_shell_slot_tangent_center": -0.08121114652504033,
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7485407055424973
+        },
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        }
+      },
+      "bottom-rear": {
+        "rail_tangent_shift": -0.11944908349203373,
+        "rail_normal_shift": 0.011485488797310936,
+        "rail_minus_shell_slot_tangent_center": -0.08384061594954559,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.729792375848483
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        }
+      }
+    },
+    "lower: dz -0.15, outward dy 0": {
+      "bottom-front": {
+        "rail_tangent_shift": -0.14931135436504217,
+        "rail_normal_shift": 0.01435686099663867,
+        "rail_minus_shell_slot_tangent_center": -0.2231577588744953,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7348960922763454
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        }
+      },
+      "bottom-middle": {
+        "rail_tangent_shift": -0.14931135436504217,
+        "rail_normal_shift": 0.01435686099663867,
+        "rail_minus_shell_slot_tangent_center": -0.11107341739804877,
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7456693312764304
+        },
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        }
+      },
+      "bottom-rear": {
+        "rail_tangent_shift": -0.14931135436504217,
+        "rail_normal_shift": 0.01435686099663867,
+        "rail_minus_shell_slot_tangent_center": -0.11370288682255403,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.7269209988276103
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        }
+      }
+    },
+    "lower: dz -0.1, outward dy 0.07": {
+      "bottom-front": {
+        "rail_tangent_shift": -0.09284103444493008,
+        "rail_normal_shift": 0.07924987270144546,
+        "rail_minus_shell_slot_tangent_center": -0.1666874389543832,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.6700030779660349
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        }
+      },
+      "bottom-middle": {
+        "rail_tangent_shift": -0.09284103444493008,
+        "rail_normal_shift": 0.07924987270144546,
+        "rail_minus_shell_slot_tangent_center": -0.05460309747793668,
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.6807763234799006
+        },
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        }
+      },
+      "bottom-rear": {
+        "rail_tangent_shift": -0.09284103444493008,
+        "rail_normal_shift": 0.07924987270144546,
+        "rail_minus_shell_slot_tangent_center": -0.05723256690244194,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.6620279962911626
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        }
+      }
+    },
+    "lower: dz -0.15, outward dy 0.07": {
+      "bottom-front": {
+        "rail_tangent_shift": -0.14261148589994413,
+        "rail_normal_shift": 0.08403549303365836,
+        "rail_minus_shell_slot_tangent_center": -0.21645789040939725,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.665217459930214
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        }
+      },
+      "bottom-middle": {
+        "rail_tangent_shift": -0.14261148589994413,
+        "rail_normal_shift": 0.08403549303365836,
+        "rail_minus_shell_slot_tangent_center": -0.10437354893295073,
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.6759906997031279
+        },
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        }
+      },
+      "bottom-rear": {
+        "rail_tangent_shift": -0.14261148589994413,
+        "rail_normal_shift": 0.08403549303365836,
+        "rail_minus_shell_slot_tangent_center": -0.10700301835745599,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 0.6572423679231064
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        }
+      }
+    },
+    "lower: dz 0, outward dy 2.2": {
+      "bottom-front": {
+        "rail_tangent_shift": 0.21056729461736717,
+        "rail_normal_shift": 2.1898998640206186,
+        "rail_minus_shell_slot_tangent_center": 0.13672089010791405,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 0.9599381949336792
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 26.625234288055218,
+          "gap": 0.0
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2999999523162842
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        }
+      },
+      "bottom-middle": {
+        "rail_tangent_shift": 0.21056729461736717,
+        "rail_normal_shift": 2.1898998640206186,
+        "rail_minus_shell_slot_tangent_center": 0.24880523158436058,
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 26.358225461198796,
+          "gap": 0.0
+        },
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 0.9691476862244952
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.2648268708478662
+        }
+      },
+      "bottom-rear": {
+        "rail_tangent_shift": 0.21056729461736717,
+        "rail_normal_shift": 2.1898998640206186,
+        "rail_minus_shell_slot_tangent_center": 0.24617576215985532,
+        "M4-nyloc-envelope-reference": {
+          "volume": 0.0,
+          "gap": 0.968963455614406
+        },
+        "shoulder-bolt-reference": {
+          "volume": 0.0,
+          "gap": 1.5004942417144775
+        },
+        "conforming-keyed-adapter": {
+          "volume": 0.0,
+          "gap": 0.26557565281768236
+        },
+        "outer-M4-wide-washer-reference": {
+          "volume": 26.357511190432206,
+          "gap": 0.0
+        },
+        "inner-M5-wide-washer-reference": {
+          "volume": 0.0,
+          "gap": 2.0
+        }
+      }
+    }
+  },
+  "local_pockets": {
+    "upper_against_shell_6": {
+      "volume": 0.00028178496760597856,
+      "contact_bounds": [
+        -12.5,
+        97.96118243114879,
+        84.12821878465893,
+        12.5,
+        98.7595270570511,
+        84.13391876220703
+      ]
+    },
+    "upper_against_shell_8": {
+      "volume": 9.440838815581012,
+      "contact_bounds": [
+        -12.5,
+        97.9486411134053,
+        84.0,
+        12.5,
+        112.12353180873124,
+        171.13169860839844
+      ]
+    },
+    "upper_against_shell_7": {
+      "volume": 8.836574605370593,
+      "contact_bounds": [
+        -12.5,
+        111.26966511770654,
+        171.0,
+        12.5,
+        116.67839150001136,
+        173.34714220244365
+      ]
+    },
+    "lower_against_shell_8": {
+      "volume": 2.147381887899859,
+      "contact_bounds": [
+        -12.5,
+        -112.006154861949,
+        84.0,
+        12.5,
+        -97.9485832284182,
+        171.03468322753906
+      ]
+    },
+    "lower_against_shell_7": {
+      "volume": 1.9656944459072336,
+      "contact_bounds": [
+        -12.5,
+        -116.66925589665556,
+        171.0,
+        12.5,
+        -111.26958528111984,
+        173.2504009709855
+      ]
+    }
+  },
+  "seam_required_outward_y_vs_axial_z": {
+    "upper": {
+      "-0.4": 0.0,
+      "-0.3": 0.0,
+      "-0.25": 0.0,
+      "-0.2": 0.0,
+      "-0.18": 0.0,
+      "-0.16": 0.0,
+      "-0.14": 0.0,
+      "-0.12": 2.02148,
+      "-0.1": 2.0459,
+      "-0.08": 2.07016,
+      "-0.06": 2.09457,
+      "-0.04": 2.11899,
+      "-0.02": 2.1434,
+      "0": 2.16782,
+      "0.1": 2.28958,
+      "0.2": 2.4115
+    },
+    "lower": {
+      "-0.4": 0.0,
+      "-0.3": 0.0,
+      "-0.25": 0.0,
+      "-0.2": 0.0,
+      "-0.18": 0.0,
+      "-0.16": 0.0,
+      "-0.14": 0.0,
+      "-0.12": 0.0,
+      "-0.1": 0.0,
+      "-0.08": 0.0,
+      "-0.06": 0.0,
+      "-0.04": 0.0,
+      "-0.02": 2.03461,
+      "0": 2.05902,
+      "0.1": 2.18094,
+      "0.2": 2.3027
+    }
+  }
+}

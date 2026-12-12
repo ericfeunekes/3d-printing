@@ -1,0 +1,21 @@
+Base acceleration is local to the fixed finger root and normal to the leaf.
+Normalized E=1000 MPa, density=1 g/cm³. No material, damping or input measured.
+Previous unfavorable -2.5 degree pitch pose intersects revised positive guide by 22.77328 mm³.
+Pure drop 0.249 mm: guide intersection 0.000000 mm³.
+Pure drop 0.251 mm: guide intersection 0.038520 mm³.
+Nominal shoulder top 17.03, fixed edge 16.07, shelf gap 0.25 mm;
+parallel, lower-shelf-supported slider has 0.71 mm tooth/shoulder overlap.
+Maximum element 0.5 mm, 37 elements, finger volume 126.6448 mm³
+  first bending mode 518.99 Hz; next 4159.96 Hz
+  tooth displacement per g at low frequency 0.0007992 mm/g
+  first-mode contribution to static response 0.0007953 mm/g
+  first-mode steady sinusoid at natural frequency, damping ratio 0.02: 0.01988 mm/g (linear, pre-contact)
+  first-mode steady sinusoid at natural frequency, damping ratio 0.05: 0.00795 mm/g (linear, pre-contact)
+  illustrative closure loss relative to worst nominal vertical freeplay: 0.113% of 0.71 mm per g at low frequency
+Maximum element 0.25 mm, 70 elements, finger volume 126.6449 mm³
+  first bending mode 518.85 Hz; next 4155.64 Hz
+  tooth displacement per g at low frequency 0.0007995 mm/g
+  first-mode contribution to static response 0.0007956 mm/g
+  first-mode steady sinusoid at natural frequency, damping ratio 0.02: 0.01989 mm/g (linear, pre-contact)
+  first-mode steady sinusoid at natural frequency, damping ratio 0.05: 0.00796 mm/g (linear, pre-contact)
+  illustrative closure loss relative to worst nominal vertical freeplay: 0.113% of 0.71 mm per g at low frequency

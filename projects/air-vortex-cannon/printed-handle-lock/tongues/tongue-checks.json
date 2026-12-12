@@ -1,0 +1,70 @@
+[
+  {
+    "station": "bottom-front",
+    "source_sha256": "ad467ea5ea5993d4a2992a7f5f42d3f75cc8c7d1b8eef21b02285c3855ec7568",
+    "native_volume_mm3": 4555.655583904318,
+    "print_mesh": {
+      "closed_components": 1,
+      "volume_mm3": 4552.7490234375,
+      "facets": 2386
+    },
+    "bar_to_tongue_min_gap_mm": 0.5,
+    "grip": {
+      "enclosing_prism_minimum_normalized_radius": 1.6639682437017365,
+      "separation_lower_bound_mm": 21.578967920306436,
+      "closest_prism_point_local": [
+        6.5999999999999766,
+        0.0,
+        15.89999999999998
+      ]
+    }
+  },
+  {
+    "station": "bottom-middle",
+    "source_sha256": "5d37d0af5961d2d5ba595e43354dc2cc5f2e08fe41c2d69b0af5f9226bfa7e12",
+    "native_volume_mm3": 4570.982783029331,
+    "print_mesh": {
+      "closed_components": 1,
+      "volume_mm3": 4567.56298828125,
+      "facets": 2382
+    },
+    "bar_to_tongue_min_gap_mm": 0.5,
+    "grip": {
+      "enclosing_prism_minimum_normalized_radius": 1.036138129662761,
+      "separation_lower_bound_mm": 1.1744892140397316,
+      "closest_prism_point_local": [
+        -6.6,
+        0.0,
+        15.90000000000002
+      ]
+    }
+  },
+  {
+    "station": "bottom-rear",
+    "source_sha256": "c2015bfa95ad313ff8b73a10f7c3a6711403a60c6d7a13641c66304d68e3ff03",
+    "native_volume_mm3": 4848.19411910523,
+    "print_mesh": {
+      "closed_components": 1,
+      "volume_mm3": 4846.57470703125,
+      "facets": 2706
+    },
+    "bar_to_tongue_min_gap_mm": 0.5,
+    "grip": {
+      "enclosing_prism_minimum_normalized_radius": 2.297357976071227,
+      "separation_lower_bound_mm": 42.16413422231487,
+      "closest_prism_point_local": [
+        -6.6,
+        -0.24359741253647837,
+        15.900000000000023
+      ]
+    },
+    "old_rear_flange_on_ideal_relief": {
+      "basis": "Available coincident CAD surface after closing the nominal 0.05 mm normal gap. Original flange less collar aperture, then ideal inscribed 256-gon relief at registered Z >=175. Actual pressure, print fit, eccentric loading and carrier motion are untested.",
+      "before_mm2": 535.993195277913,
+      "after_mm2": 245.01513553367448,
+      "retained_percent": 45.71235935311341,
+      "full_land_centroid_local_x_mm": -0.00018775783002428754,
+      "remaining_land_centroid_local_x_mm": 8.82538500936065
+    }
+  }
+]

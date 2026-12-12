@@ -1,0 +1,12 @@
+design-c/joints/reinforced-shells/lower-only-shell-6-assembled.stl a5a8bee7d52a524769c5a9cd3ebffd9d86bca00822911af0bba2cf26f787d3a7 dZ 0.0
+handle-and-assembly-fit-study/registration/socket-relief-middle.stl 88d4c3200e0e21b09353bd61526268924aee30cde7f62a112d143e5d2e173b54 dZ 0.0
+handle-and-assembly-fit-study/registration/socket-relief-rear.stl fb21c7e8d8338095b488c31fe4672280c89806ed04dd1c01e8b241ee3a44a594 dZ -0.12
+No loose hardware or rails. Smaller shell starts behind, approaches final pose along -Z.
+Continuous radial bound across all translations and angles, Z slab width 0.025 mm.
+front inside middle: outer-shell min radius minus swept inner-shell max radius >= 0.2141 mm; limiting receiver world Z slab 86.500..86.525
+middle inside rear: outer-shell min radius minus swept inner-shell max radius >= -1.3385 mm; limiting receiver world Z slab 175.700..175.725
+front inside rear: outer-shell min radius minus swept inner-shell max radius >= 10.3184 mm; limiting receiver world Z slab 170.875..170.900
+Negative bound alone is inconclusive. Verify intersection on the bottom ray (270 degrees).
+middle +2.0 mm behind seated pose, world Z 175.70001: middle radial material [112.0946, 114.7015], rear [113.3823, 116.9136], shared 1.3191 mm
+middle +5.0 mm behind seated pose, world Z 178.44001: middle radial material [111.7793, 114.6785], rear [113.6522, 117.1770], shared 1.0264 mm
+middle +10.0 mm behind seated pose, world Z 183.44001: middle radial material [111.7793, 114.6785], rear [114.1440, 116.9568], shared 0.5345 mm

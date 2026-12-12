@@ -1,0 +1,35 @@
+{
+  "bottom-front": {
+    "free_screw_withdrawal_mm": 33.0,
+    "sample_step_mm": 0.5,
+    "largest_sampled_common_volume_mm3": 4.1665925286245554e-05,
+    "withdrawn_screw_gap_from_adapter_mm": 6.2393686327391835,
+    "positive_thread_capture_assumed": true,
+    "outer_washer_to_handle_first_contact_interval_mm": [
+      0.6312844753265381,
+      0.6312847137451172
+    ]
+  },
+  "bottom-middle": {
+    "free_screw_withdrawal_mm": 33.0,
+    "sample_step_mm": 0.5,
+    "largest_sampled_common_volume_mm3": 2.4800116832787036e-05,
+    "withdrawn_screw_gap_from_adapter_mm": 6.23936614893579,
+    "positive_thread_capture_assumed": true,
+    "outer_washer_to_handle_first_contact_interval_mm": [
+      0.6312844753265381,
+      0.6312847137451172
+    ]
+  },
+  "bottom-rear": {
+    "free_screw_withdrawal_mm": 33.0,
+    "sample_step_mm": 0.5,
+    "largest_sampled_common_volume_mm3": 3.58492129430418e-05,
+    "withdrawn_screw_gap_from_adapter_mm": 6.239365213667036,
+    "positive_thread_capture_assumed": true,
+    "outer_washer_to_handle_first_contact_interval_mm": [
+      0.642768383026123,
+      0.6427686214447021
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "bottom-front": {
+    "short guide": {
+      "normalized_radius": 1.6766457265362946,
+      "clearance_lower_bound_mm": 21.990986112429574,
+      "closest_world_point_mm": [
+        4.199999809265137,
+        -113.62677110686656,
+        65.02629164772966
+      ]
+    },
+    "long guide": {
+      "normalized_radius": 1.6766457265362946,
+      "clearance_lower_bound_mm": 21.990986112429574,
+      "closest_world_point_mm": [
+        -4.199999809265137,
+        -113.62677110686656,
+        65.02629164772966
+      ]
+    },
+    "closed slider": {
+      "normalized_radius": 1.7500711467151713,
+      "clearance_lower_bound_mm": 24.377312268243067,
+      "closest_world_point_mm": [
+        0.0,
+        -111.28086039060635,
+        63.09194377800822
+      ]
+    },
+    "open slider": {
+      "normalized_radius": 1.7582343620289622,
+      "clearance_lower_bound_mm": 24.642616765941273,
+      "closest_world_point_mm": [
+        -5.5,
+        -111.28086039060635,
+        63.09194377800822
+      ]
+    },
+    "tongue": {
+      "normalized_radius": 1.663968250137898,
+      "clearance_lower_bound_mm": 21.578968129481687,
+      "closest_world_point_mm": [
+        0.0,
+        -111.9757320739974,
+        66.13942674714318
+      ]
+    }
+  },
+  "bottom-middle": {
+    "short guide": {
+      "normalized_radius": 1.0353962521990696,
+      "clearance_lower_bound_mm": 1.1503781964697624,
+      "closest_world_point_mm": [
+        4.199999809265137,
+        -125.32304134440338,
+        135.99920067306408
+      ]
+    },
+    "long guide": {
+      "normalized_radius": 1.0353962521990696,
+      "clearance_lower_bound_mm": 1.1503781964697624,
+      "closest_world_point_mm": [
+        -4.199999809265137,
+        -125.32304134440338,
+        135.99920067306408
+      ]
+    },
+    "closed slider": {
+      "normalized_radius": 1.1075435883608733,
+      "clearance_lower_bound_mm": 3.4951666217283823,
+      "closest_world_point_mm": [
+        -8.0,
+        -122.88237497497481,
+        136.73618620422485
+      ]
+    },
+    "open slider": {
+      "normalized_radius": 1.1231426221943746,
+      "clearance_lower_bound_mm": 4.002135221317173,
+      "closest_world_point_mm": [
+        -5.5,
+        -123.38869399496919,
+        138.34511181833304
+      ]
+    },
+    "tongue": {
+      "normalized_radius": 1.0361381382092152,
+      "clearance_lower_bound_mm": 1.1744894917994935,
+      "closest_world_point_mm": [
+        4.0592529337857286e-15,
+        -123.49014877542153,
+        135.22105899690547
+      ]
+    }
+  },
+  "bottom-rear": {
+    "short guide": {
+      "normalized_radius": 2.315552601359419,
+      "clearance_lower_bound_mm": 42.755459544181114,
+      "closest_world_point_mm": [
+        3.9564237592651366,
+        -134.44807484132824,
+        184.07098858699445
+      ]
+    },
+    "long guide": {
+      "normalized_radius": 2.286594373547737,
+      "clearance_lower_bound_mm": 41.81431714030146,
+      "closest_world_point_mm": [
+        -6.793576240734863,
+        -131.93658188794404,
+        182.50417672024966
+      ]
+    },
+    "closed slider": {
+      "normalized_radius": 2.3594712960763875,
+      "clearance_lower_bound_mm": 44.1828171224826,
+      "closest_world_point_mm": [
+        -8.24357605,
+        -132.00740847189965,
+        184.80797411815522
+      ]
+    },
+    "open slider": {
+      "normalized_radius": 2.398283033629811,
+      "clearance_lower_bound_mm": 45.44419859296886,
+      "closest_world_point_mm": [
+        -5.74357605,
+        -132.51372749189403,
+        186.4168997322634
+      ]
+    },
+    "tongue": {
+      "normalized_radius": 2.2221071179626306,
+      "clearance_lower_bound_mm": 39.7184813337855,
+      "closest_world_point_mm": [
+        -1.953124884046531e-10,
+        -114.90091816458799,
+        176.5573994217349
+      ]
+    }
+  }
+}

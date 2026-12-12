@@ -1,0 +1,323 @@
+{
+  "hinge_world_mm": [
+    0.0,
+    109.31366558353591,
+    26.764656946030925
+  ],
+  "stock_pin_rotated_local_bounds_mm": [
+    -6.499999974414067,
+    -1.9999999999999978,
+    -4.499984751562579,
+    8.38847353632812,
+    2.0000000000000036,
+    4.499984730859296
+  ],
+  "bore_sections": {
+    "fork_near": [
+      {
+        "x_mm": -4.45,
+        "bore_radial_min_max_mm": [
+          2.498470340711796,
+          2.5000735842493955
+        ]
+      },
+      {
+        "x_mm": -4.25,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.500072431207201
+        ]
+      },
+      {
+        "x_mm": -4.0,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.5000718486755136
+        ]
+      },
+      {
+        "x_mm": -3.75,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.5000712829846923
+        ]
+      },
+      {
+        "x_mm": -3.5,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.5000707331111744
+        ]
+      },
+      {
+        "x_mm": -3.25,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.500070199567059
+        ]
+      },
+      {
+        "x_mm": -3.0,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.5000696823523554
+        ]
+      },
+      {
+        "x_mm": -2.75,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.500069181467074
+        ]
+      },
+      {
+        "x_mm": -2.55,
+        "bore_radial_min_max_mm": [
+          2.498470341635291,
+          2.5000723952878756
+        ]
+      }
+    ],
+    "leaf": [
+      {
+        "x_mm": -2.1,
+        "bore_radial_min_max_mm": [
+          2.4985346610768584,
+          2.500004796602955
+        ]
+      },
+      {
+        "x_mm": -1.5,
+        "bore_radial_min_max_mm": [
+          2.4985346593966495,
+          2.500004796602955
+        ]
+      },
+      {
+        "x_mm": -1.0,
+        "bore_radial_min_max_mm": [
+          2.4985346581305747,
+          2.500004796602955
+        ]
+      },
+      {
+        "x_mm": -0.5,
+        "bore_radial_min_max_mm": [
+          2.4985346622623097,
+          2.500004796602955
+        ]
+      },
+      {
+        "x_mm": 0,
+        "bore_radial_min_max_mm": [
+          2.4985346610733035,
+          2.500004796602955
+        ]
+      },
+      {
+        "x_mm": 0.5,
+        "bore_radial_min_max_mm": [
+          2.4985346596797595,
+          2.500004796602955
+        ]
+      },
+      {
+        "x_mm": 1.0,
+        "bore_radial_min_max_mm": [
+          2.4985346587286097,
+          2.500004796602955
+        ]
+      },
+      {
+        "x_mm": 1.5,
+        "bore_radial_min_max_mm": [
+          2.4985346580380483,
+          2.500004796602955
+        ]
+      },
+      {
+        "x_mm": 2.1,
+        "bore_radial_min_max_mm": [
+          2.4985346605304932,
+          2.500004796602955
+        ]
+      }
+    ],
+    "fork_far": [
+      {
+        "x_mm": 2.55,
+        "bore_radial_min_max_mm": [
+          2.498470341635291,
+          2.5000723952878756
+        ]
+      },
+      {
+        "x_mm": 2.75,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.500069181467074
+        ]
+      },
+      {
+        "x_mm": 3.0,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.5000696823523554
+        ]
+      },
+      {
+        "x_mm": 3.25,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.500070199567059
+        ]
+      },
+      {
+        "x_mm": 3.5,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.5000707331111744
+        ]
+      },
+      {
+        "x_mm": 3.75,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.5000712829846923
+        ]
+      },
+      {
+        "x_mm": 4.0,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.5000718486755136
+        ]
+      },
+      {
+        "x_mm": 4.25,
+        "bore_radial_min_max_mm": [
+          2.498470341173674,
+          2.500072431207201
+        ]
+      },
+      {
+        "x_mm": 4.45,
+        "bore_radial_min_max_mm": [
+          2.498470340711796,
+          2.5000735842493955
+        ]
+      }
+    ]
+  },
+  "smallest_sampled_bore_inradius_mm": 2.498470340711796,
+  "options": [
+    {
+      "label": "stock",
+      "file": "axle-stock-quarter-turn-world-mm.stl",
+      "full_fork_overlap_mm3": 0.1470145861002179,
+      "full_leaf_overlap_mm3": 0.16204822340738811,
+      "head_fork_overlap_mm3": 0.0,
+      "barb_withdrawal_dx_and_overlap_mm3": [
+        [
+          0,
+          0.0
+        ],
+        [
+          -0.5,
+          0.0
+        ],
+        [
+          -0.6,
+          0.046237391671011256
+        ],
+        [
+          -0.75,
+          0.28537274133598817
+        ],
+        [
+          -1,
+          1.130939813242818
+        ]
+      ],
+      "barb_end_roundtrip_sym_difference_mm3": 5.334046328650795e-05,
+      "section_min_area_mm2": 11.229217789078914,
+      "section_max_area_mm2": 17.582141354554665,
+      "sample_count": 240,
+      "maximum_transverse_shank_radius_sampled_mm": 2.514805640686506,
+      "radial_clearance_lower_bound_in_sampled_bore_sections_mm": -0.01633529997471017,
+      "solid_count": 1
+    },
+    {
+      "label": "R2p49",
+      "file": "axle-R2p49-quarter-turn-world-mm.stl",
+      "full_fork_overlap_mm3": 2.3505503099485736e-16,
+      "full_leaf_overlap_mm3": 0.0,
+      "head_fork_overlap_mm3": 0.0,
+      "barb_withdrawal_dx_and_overlap_mm3": [
+        [
+          0,
+          0.0
+        ],
+        [
+          -0.5,
+          0.0
+        ],
+        [
+          -0.6,
+          0.04623739291125549
+        ],
+        [
+          -0.75,
+          0.28537274261641665
+        ],
+        [
+          -1,
+          1.1309398145232463
+        ]
+      ],
+      "barb_end_roundtrip_sym_difference_mm3": 4.619347810048453e-05,
+      "section_min_area_mm2": 11.138924250843075,
+      "section_max_area_mm2": 17.49151594655288,
+      "sample_count": 240,
+      "maximum_transverse_shank_radius_sampled_mm": 2.49000257007884,
+      "radial_clearance_lower_bound_in_sampled_bore_sections_mm": 0.008467770632955673,
+      "solid_count": 1
+    },
+    {
+      "label": "R2p40",
+      "file": "axle-R2p40-quarter-turn-world-mm.stl",
+      "full_fork_overlap_mm3": 2.8449465006019636e-16,
+      "full_leaf_overlap_mm3": 0.0,
+      "head_fork_overlap_mm3": 0.0,
+      "barb_withdrawal_dx_and_overlap_mm3": [
+        [
+          0,
+          0.0
+        ],
+        [
+          -0.5,
+          0.0
+        ],
+        [
+          -0.6,
+          0.046237391671011256
+        ],
+        [
+          -0.75,
+          0.28537274133598817
+        ],
+        [
+          -1,
+          1.130939813242818
+        ]
+      ],
+      "barb_end_roundtrip_sym_difference_mm3": 4.619175996568262e-05,
+      "section_min_area_mm2": 10.302360346523887,
+      "section_max_area_mm2": 16.65493181920538,
+      "sample_count": 240,
+      "maximum_transverse_shank_radius_sampled_mm": 2.400003488997061,
+      "radial_clearance_lower_bound_in_sampled_bore_sections_mm": 0.0984668517147349,
+      "solid_count": 1
+    }
+  ]
+}

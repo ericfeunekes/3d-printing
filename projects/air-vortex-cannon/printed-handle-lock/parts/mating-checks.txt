@@ -1,0 +1,16 @@
+press at closed and release after passing bridge: 22 sampled states, greatest overlap 0.00000000 mm^3; witness None
+withdraw while pressed then free: 33 sampled states, greatest overlap 0.00000000 mm^3; witness None
+straight closing and first-insertion cam trajectory uses 0.008 mm nominal clearance at active ramp
+reverse travel closing cam: 69 sampled states, greatest overlap 0.00000000 mm^3; witness None
+first insertion past side keeper: 17 sampled states, greatest overlap 0.00000000 mm^3; witness None
+unpressed travel beyond locked stop: 4.2119 mm^3 solid intersection
+pull beyond captive open stop: 1.5013 mm^3 solid intersection
+reverse travel beyond closed stop: 1.7875 mm^3 solid intersection
+shoulder y-gap 0.1999999999999993 mm; open clearance to tongue 2.1 mm; locked tip protrusion 3.9000000000000004 mm
+locked tooth overlap 0.9600000000000009 mm; worst downward toe float 0.25 mm
+pressed tooth clearance centrally 0.4776 mm; after 0.20 mm upward float 0.2776 mm
+maximum required fraction of full button press on sampled cam path 0.6733
+maximum required side deflection on sampled install cam 1.088 mm
+at full button press, rigid toe gap below beam at y25.8 0.0481 mm
+small-deflection rectangular beam nominal peak surface strain: release 1.8 %; initial install keeper at max displayed deflection 1.51 %
+These imposed deformations do not determine force, wear, vibration resistance, printed fit or strength.

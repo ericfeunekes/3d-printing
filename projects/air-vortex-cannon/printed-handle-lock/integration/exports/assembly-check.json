@@ -1,0 +1,36 @@
+{
+  "station_guide_union_mm3": {
+    "bottom-front short": 20.847540652166604,
+    "bottom-front long": 20.85139064719858,
+    "bottom-middle short": 20.84754405338877,
+    "bottom-middle long": 20.851394198323664,
+    "bottom-rear short": 20.53608327621474,
+    "bottom-rear long": 20.538922273607113
+  },
+  "rigid_components": 20,
+  "pairs": 190,
+  "intersections_over_0p001_mm3": [
+    [
+      "c-shell-7",
+      "stock-10",
+      0.008473331021341804
+    ],
+    [
+      "stock-17",
+      "stock-5",
+      0.018254784359024556
+    ]
+  ],
+  "reopened_glb_intersections_over_0p001_mm3": [
+    [
+      "c-shell-7",
+      "stock-10",
+      0.00847333102132759
+    ],
+    [
+      "stock-17",
+      "stock-5",
+      0.018254784359024556
+    ]
+  ]
+}

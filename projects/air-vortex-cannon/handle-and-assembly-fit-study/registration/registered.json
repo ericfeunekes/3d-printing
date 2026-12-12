@@ -1,0 +1,1054 @@
+{
+  "source": "design-c/presentation/selected-rest.glb",
+  "source_sha256": "87330f4ffaab9c0bbc0c228fa8617a730a9a35628e4bdd678737d0875943497e",
+  "description": "Demonstrated nominal pose. Upper and lower rails -0.30 Z, rear shell -0.12 Z, both relative to the original scene. Positive Z is rearward; all mm. Matrices are relative transforms expressed in original world millimetres; postmultiply the existing diagonal GLB scale by the new transform.",
+  "shell_pair_clearances": {
+    "6_8": {
+      "intersection_mm3": 0.0,
+      "distance_mm": 0.010666546811173693
+    },
+    "8_7": {
+      "intersection_mm3": 0.0,
+      "distance_mm": 0.0111645737321639
+    }
+  },
+  "rails_to_shells": {
+    "rail-3": {
+      "6": {
+        "intersection_mm3": 0.0,
+        "distance_mm": 0.044257004604898356
+      },
+      "8": {
+        "intersection_mm3": 0.0,
+        "distance_mm": 0.030489791471366552
+      },
+      "7": {
+        "intersection_mm3": 0.0,
+        "distance_mm": 0.020754934434072773
+      }
+    },
+    "rail-4": {
+      "6": {
+        "intersection_mm3": 0.0,
+        "distance_mm": 0.04368911634587664
+      },
+      "8": {
+        "intersection_mm3": 0.0,
+        "distance_mm": 0.03041207283336373
+      },
+      "7": {
+        "intersection_mm3": 0.0,
+        "distance_mm": 0.020657383714876035
+      }
+    }
+  },
+  "attachment_interfaces": {
+    "top-front": {
+      "rail_minus_shell_tangent_centers_mm": -0.400818934339517,
+      "pin_world_delta_mm": [
+        0.0,
+        -0.014290949065591793,
+        -0.14862587028215465
+      ],
+      "minimum_one_sided_axial_shank_datum_allowance_mm": 0.14959053283024148,
+      "minimum_one_sided_barb_over_throat_datum_projection_mm": 0.44959053283024153,
+      "shank_rail_intersection_mm3": 0.0,
+      "shank_shell_intersection_mm3": 0.0,
+      "shank_rail_min_distance_mm": 0.1490435143438301,
+      "full_undeformed_pin_rail_intersection_mm3": 2.5078286033061845,
+      "full_pin_shell_intersection_mm3": 23.151431978082076
+    },
+    "top-middle": {
+      "rail_minus_shell_tangent_centers_mm": -0.16246847906311324,
+      "pin_world_delta_mm": [
+        0.0,
+        -0.014290949065591793,
+        -0.14862587028215465
+      ],
+      "minimum_one_sided_axial_shank_datum_allowance_mm": 0.26876576046844336,
+      "minimum_one_sided_barb_over_throat_datum_projection_mm": 0.5687657604684434,
+      "shank_rail_intersection_mm3": 0.0,
+      "shank_shell_intersection_mm3": 0.0,
+      "shank_rail_min_distance_mm": 0.2679357232915567,
+      "full_undeformed_pin_rail_intersection_mm3": 1.9228309431740562,
+      "full_pin_shell_intersection_mm3": 20.30100612992421
+    },
+    "top-rear": {
+      "rail_minus_shell_tangent_centers_mm": -0.21313162929554644,
+      "pin_world_delta_mm": [
+        0.0,
+        -0.008574569439355076,
+        -0.2091755221692928
+      ],
+      "minimum_one_sided_axial_shank_datum_allowance_mm": 0.24343418535222677,
+      "minimum_one_sided_barb_over_throat_datum_projection_mm": 0.5434341853522268,
+      "shank_rail_intersection_mm3": 0.0,
+      "shank_shell_intersection_mm3": 0.0,
+      "shank_rail_min_distance_mm": 0.19684352593576127,
+      "full_undeformed_pin_rail_intersection_mm3": 1.905271901394654,
+      "full_pin_shell_intersection_mm3": 18.651250533702225
+    },
+    "bottom-front": {
+      "rail_minus_shell_tangent_centers_mm": -0.37246911323953746,
+      "components": {
+        "M4-nyloc-envelope-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 0.15843401754914374
+        },
+        "inner-M5-wide-washer-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 0.7205392381688409
+        },
+        "shoulder-bolt-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 1.5004942417144775
+        }
+      }
+    },
+    "bottom-middle": {
+      "rail_minus_shell_tangent_centers_mm": -0.26038477176309094,
+      "components": {
+        "M4-nyloc-envelope-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 0.21442349760265197
+        },
+        "inner-M5-wide-washer-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 0.7313124599460673
+        },
+        "shoulder-bolt-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 1.5004942417144775
+        }
+      }
+    },
+    "bottom-rear": {
+      "rail_minus_shell_tangent_centers_mm": -0.14356515769556247,
+      "components": {
+        "M4-nyloc-envelope-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 2.0
+        },
+        "conforming-keyed-adapter": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 0.2999999523162842
+        },
+        "inner-M5-wide-washer-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 2.0
+        },
+        "outer-M4-wide-washer-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 0.7240496218067913
+        },
+        "shoulder-bolt-reference": {
+          "intersection_mm3": 0.0,
+          "distance_at_most_2_mm": 1.5004942417144775
+        }
+      }
+    }
+  },
+  "world_mm_delta_matrices": {
+    "c-shell-6": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "c-shell-8": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "c-shell-7": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-3": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.3
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-11": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -0.014290949065591793
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.14862587028215465
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-12": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -0.014290949065591793
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.14862587028215465
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-13": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -0.008574569439355076
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.2091755221692928
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-4": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.3
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-front--M4-nyloc-envelope-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-front--conforming-keyed-adapter": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-front--inner-M5-wide-washer-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-front--outer-M4-wide-washer-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-front--shoulder-bolt-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-middle--M4-nyloc-envelope-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-middle--conforming-keyed-adapter": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-middle--inner-M5-wide-washer-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-middle--outer-M4-wide-washer-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-middle--shoulder-bolt-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-rear--M4-nyloc-envelope-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-rear--conforming-keyed-adapter": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-rear--inner-M5-wide-washer-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-rear--outer-M4-wide-washer-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "bottom-rear--shoulder-bolt-reference": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-1": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.3
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-2": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.3
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-10": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-5": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-17": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "film-study": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.12
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "stock-9": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.06
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "band-study-0": [
+      [
+        0.9999147198720965,
+        0.0,
+        4.8110891208428336e-05,
+        -0.006397320682154373
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.00035030090930055846,
+        0.0,
+        0.99973221536487,
+        -0.02439259091544077
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "band-study-1": [
+      [
+        0.9999147198720965,
+        0.0,
+        -4.8110891208428336e-05,
+        0.006397320682154373
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.00035030090930055846,
+        0.0,
+        0.99973221536487,
+        -0.02439259091544077
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "band-study-2": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.9995345926671577,
+        0.0018853627782959848
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "band-study-3": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.9995345926671577,
+        0.0018853627782959848
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "glb_sha256": "8fab110b5776881a4e831f75bebc70cca72e4d8d3867d0ef2cffe7cf2a4c0a6c"
+}

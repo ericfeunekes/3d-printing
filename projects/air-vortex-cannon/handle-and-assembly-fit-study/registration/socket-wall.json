@@ -1,0 +1,22 @@
+{
+  "middle": {
+    "source_min_meridional_distance_at_affected_inner_sites_mm": 1.2764327858781315,
+    "candidate_min_meridional_distance_at_affected_inner_sites_mm": 1.2042044665868878,
+    "candidate_location_angle_in_degrees_and_inner_outer_z_mm": [
+      94.34200000000001,
+      86.5200248,
+      85.59094157360369
+    ],
+    "scope": "180 angular sections, 0.02 mm axial sampling, minimum Euclidean distance from affected inner surface samples to exterior wall polylines in the same meridional plane. Open rim end faces excluded. Not full 3D wall certification."
+  },
+  "rear": {
+    "source_min_meridional_distance_at_affected_inner_sites_mm": 1.2765118596622427,
+    "candidate_min_meridional_distance_at_affected_inner_sites_mm": 1.2082201560220651,
+    "candidate_location_angle_in_degrees_and_inner_outer_z_mm": [
+      158.342,
+      172.8000308,
+      171.86785481082651
+    ],
+    "scope": "180 angular sections, 0.02 mm axial sampling, minimum Euclidean distance from affected inner surface samples to exterior wall polylines in the same meridional plane. Open rim end faces excluded. Not full 3D wall certification."
+  }
+}

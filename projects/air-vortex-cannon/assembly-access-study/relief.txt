@@ -1,0 +1,7 @@
+Proposed bore from registered Z 175.0 rearward, vertex radius 115.1, apothem 115.0913.
+Original shell surfaces in active region all have radius >= 115.8395.
+Straight nose-first sweep radial lower bound after cut 0.1926 mm; limiting world Z 173.225.
+In the relieved axial region the bound is 0.3889 mm.
+original rear shell, bottom radii at Z 175.70001: [115.91176982613241, 116.91358123755103]
+rear shell with lower collar, bottom radii at Z 175.70001: [113.3823419111527, 116.91358182130708]
+Scope: ideal Boolean subtraction. The key and upper hardware are fitted later. Washer seat, collar bearing and strength need reevaluation.
